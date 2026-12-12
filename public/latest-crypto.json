@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
-  "scanDate": "2026-12-11",
-  "scanHourUtc": "10",
-  "timestamp": "2026-12-11T10:03:39.827Z",
-  "durationSec": 380,
+  "scanDate": "2026-12-12",
+  "scanHourUtc": "05",
+  "timestamp": "2026-12-12T05:05:55.863Z",
+  "durationSec": 378,
   "regime": {
     "state": "weak",
     "btc": {
-      "price": 46819.7,
-      "ema50": 62407.3,
+      "price": 47571.2,
+      "ema50": 61829.74,
       "above": false,
-      "deltaPct": -0.2498,
+      "deltaPct": -0.2306,
       "ema50Rising": false,
-      "ema50SlopePct": -0.0999
+      "ema50SlopePct": -0.103
     },
     "total3": {
-      "cap": 593880213323,
-      "btcDominancePct": 54.93,
-      "ethDominancePct": 10.36,
-      "totalCap": 1711095472564
+      "cap": 626194171900,
+      "btcDominancePct": 54.35,
+      "ethDominancePct": 10.13,
+      "totalCap": 1763410135863
     },
     "status": "hostile",
     "triggered": [
@@ -26,13 +26,14 @@
     ]
   },
   "stats": {
-    "universeSize": 590,
+    "universeSize": 591,
     "fetched": 588,
-    "failed": 2,
+    "failed": 3,
     "qualified": 2,
     "failedSymbols": [
       "ANTSUSD",
-      "STRNUSD"
+      "STRNUSD",
+      "VERONAUSD"
     ]
   },
   "universe": [
@@ -41,7 +42,7 @@
       "name": "XRP",
       "binanceSymbol": "XRPUSD",
       "rank": 6,
-      "marketCap": 49827881109,
+      "marketCap": 49798831302,
       "scanned": true
     },
     {
@@ -49,7 +50,7 @@
       "name": "Solana",
       "binanceSymbol": "SOLUSD",
       "rank": 7,
-      "marketCap": 34010411290,
+      "marketCap": 34450653834,
       "scanned": true
     },
     {
@@ -57,7 +58,7 @@
       "name": "TRON",
       "binanceSymbol": "TRXUSD",
       "rank": 9,
-      "marketCap": 25648512968,
+      "marketCap": 25569911832,
       "scanned": true
     },
     {
@@ -65,7 +66,7 @@
       "name": "Hyperliquid",
       "binanceSymbol": "HYPEUSD",
       "rank": 10,
-      "marketCap": 14057624284,
+      "marketCap": 14200750211,
       "scanned": true
     },
     {
@@ -73,7 +74,7 @@
       "name": "Zcash",
       "binanceSymbol": "ZECUSD",
       "rank": 11,
-      "marketCap": 12299057934,
+      "marketCap": 12551716610,
       "scanned": true
     },
     {
@@ -81,7 +82,7 @@
       "name": "Dogecoin",
       "binanceSymbol": "XDGUSD",
       "rank": 13,
-      "marketCap": 7433523809,
+      "marketCap": 7517804392,
       "scanned": true
     },
     {
@@ -89,7 +90,7 @@
       "name": "Monero",
       "binanceSymbol": "XMRUSD",
       "rank": 15,
-      "marketCap": 6486698370,
+      "marketCap": 6218698730,
       "scanned": true
     },
     {
@@ -97,7 +98,7 @@
       "name": "Chainlink",
       "binanceSymbol": "LINKUSD",
       "rank": 17,
-      "marketCap": 5439121925,
+      "marketCap": 5577648551,
       "scanned": true
     },
     {
@@ -105,7 +106,7 @@
       "name": "Cardano",
       "binanceSymbol": "ADAUSD",
       "rank": 18,
-      "marketCap": 4703206790,
+      "marketCap": 4746743945,
       "scanned": true
     },
     {
@@ -113,7 +114,7 @@
       "name": "Stellar",
       "binanceSymbol": "XLMUSD",
       "rank": 20,
-      "marketCap": 4269524509,
+      "marketCap": 4393502210,
       "scanned": true
     },
     {
@@ -121,7 +122,7 @@
       "name": "Bitcoin Cash",
       "binanceSymbol": "BCHUSD",
       "rank": 22,
-      "marketCap": 3631635148,
+      "marketCap": 3748800054,
       "scanned": true
     },
     {
@@ -129,39 +130,39 @@
       "name": "NEAR Protocol",
       "binanceSymbol": "NEARUSD",
       "rank": 23,
-      "marketCap": 3411643984,
+      "marketCap": 3390452040,
       "scanned": true
     },
     {
       "symbol": "LTC",
       "name": "Litecoin",
       "binanceSymbol": "LTCUSD",
-      "rank": 27,
-      "marketCap": 2837736260,
+      "rank": 25,
+      "marketCap": 2992302462,
       "scanned": true
     },
     {
       "symbol": "CC",
       "name": "Canton",
       "binanceSymbol": "CCUSD",
-      "rank": 28,
-      "marketCap": 2786321113,
+      "rank": 27,
+      "marketCap": 2798104521,
       "scanned": true
     },
     {
       "symbol": "AVAX",
       "name": "Avalanche",
       "binanceSymbol": "AVAXUSD",
-      "rank": 30,
-      "marketCap": 2501879469,
+      "rank": 29,
+      "marketCap": 2654661302,
       "scanned": true
     },
     {
       "symbol": "SUI",
       "name": "Sui",
       "binanceSymbol": "SUIUSD",
-      "rank": 32,
-      "marketCap": 2385445810,
+      "rank": 33,
+      "marketCap": 2439061808,
       "scanned": true
     },
     {
@@ -169,15 +170,15 @@
       "name": "Uniswap",
       "binanceSymbol": "UNIUSD",
       "rank": 35,
-      "marketCap": 2268206979,
+      "marketCap": 2312770872,
       "scanned": true
     },
     {
       "symbol": "HBAR",
       "name": "Hedera",
       "binanceSymbol": "HBARUSD",
-      "rank": 40,
-      "marketCap": 2065474976,
+      "rank": 38,
+      "marketCap": 2110130989,
       "scanned": true
     },
     {
@@ -185,7 +186,7 @@
       "name": "Shiba Inu",
       "binanceSymbol": "SHIBUSD",
       "rank": 41,
-      "marketCap": 1903008047,
+      "marketCap": 1911580231,
       "scanned": true
     },
     {
@@ -193,7 +194,7 @@
       "name": "Bittensor",
       "binanceSymbol": "TAOUSD",
       "rank": 44,
-      "marketCap": 1690737451,
+      "marketCap": 1734833618,
       "scanned": true
     },
     {
@@ -201,7 +202,7 @@
       "name": "Quant",
       "binanceSymbol": "QNTUSD",
       "rank": 46,
-      "marketCap": 1663219361,
+      "marketCap": 1661611102,
       "scanned": true
     },
     {
@@ -209,7 +210,7 @@
       "name": "Pepe",
       "binanceSymbol": "PEPEUSD",
       "rank": 49,
-      "marketCap": 1512344476,
+      "marketCap": 1538296241,
       "scanned": true
     },
     {
@@ -217,31 +218,31 @@
       "name": "Open USD",
       "binanceSymbol": "OUSDUSD",
       "rank": 50,
-      "marketCap": 1502937148,
-      "scanned": true
-    },
-    {
-      "symbol": "AAVE",
-      "name": "Aave",
-      "binanceSymbol": "AAVEUSD",
-      "rank": 52,
-      "marketCap": 1369296949,
+      "marketCap": 1493830719,
       "scanned": true
     },
     {
       "symbol": "ENA",
       "name": "Ethena",
       "binanceSymbol": "ENAUSD",
-      "rank": 55,
-      "marketCap": 1275686925,
+      "rank": 52,
+      "marketCap": 1390567201,
+      "scanned": true
+    },
+    {
+      "symbol": "AAVE",
+      "name": "Aave",
+      "binanceSymbol": "AAVEUSD",
+      "rank": 53,
+      "marketCap": 1363039622,
       "scanned": true
     },
     {
       "symbol": "PIEVERSE",
       "name": "Pieverse",
       "binanceSymbol": "PIEVERSEUSD",
-      "rank": 56,
-      "marketCap": 1264979957,
+      "rank": 55,
+      "marketCap": 1306808349,
       "scanned": true
     },
     {
@@ -249,7 +250,7 @@
       "name": "JUST",
       "binanceSymbol": "JSTUSD",
       "rank": 58,
-      "marketCap": 1168862260,
+      "marketCap": 1201746482,
       "scanned": true
     },
     {
@@ -257,7 +258,7 @@
       "name": "USDGO",
       "binanceSymbol": "USDGOUSD",
       "rank": 60,
-      "marketCap": 1060543226,
+      "marketCap": 1127461068,
       "scanned": true
     },
     {
@@ -265,7 +266,7 @@
       "name": "Venice Token",
       "binanceSymbol": "VVVUSD",
       "rank": 61,
-      "marketCap": 1058276488,
+      "marketCap": 1108684775,
       "scanned": true
     },
     {
@@ -273,7 +274,7 @@
       "name": "Ondo",
       "binanceSymbol": "ONDOUSD",
       "rank": 62,
-      "marketCap": 1055547138,
+      "marketCap": 1068456791,
       "scanned": true
     },
     {
@@ -281,7 +282,7 @@
       "name": "Aster",
       "binanceSymbol": "ASTERUSD",
       "rank": 63,
-      "marketCap": 990895381,
+      "marketCap": 996126814,
       "scanned": true
     },
     {
@@ -289,7 +290,7 @@
       "name": "Sky",
       "binanceSymbol": "SKYUSD",
       "rank": 64,
-      "marketCap": 938104566,
+      "marketCap": 943382796,
       "scanned": true
     },
     {
@@ -297,23 +298,23 @@
       "name": "Polkadot",
       "binanceSymbol": "DOTUSD",
       "rank": 65,
-      "marketCap": 917616278,
+      "marketCap": 938947539,
       "scanned": true
     },
     {
       "symbol": "MORPHO",
       "name": "Morpho",
       "binanceSymbol": "MORPHOUSD",
-      "rank": 67,
-      "marketCap": 896355196,
+      "rank": 66,
+      "marketCap": 913561491,
       "scanned": true
     },
     {
       "symbol": "ALGO",
       "name": "Algorand",
       "binanceSymbol": "ALGOUSD",
-      "rank": 68,
-      "marketCap": 876083451,
+      "rank": 67,
+      "marketCap": 908067166,
       "scanned": true
     },
     {
@@ -321,7 +322,7 @@
       "name": "Internet Computer",
       "binanceSymbol": "ICPUSD",
       "rank": 69,
-      "marketCap": 862540639,
+      "marketCap": 850524105,
       "scanned": true
     },
     {
@@ -329,7 +330,7 @@
       "name": "Pump.fun",
       "binanceSymbol": "PUMPUSD",
       "rank": 70,
-      "marketCap": 826833384,
+      "marketCap": 823689309,
       "scanned": true
     },
     {
@@ -337,15 +338,15 @@
       "name": "Mantle",
       "binanceSymbol": "MNTUSD",
       "rank": 71,
-      "marketCap": 809181028,
+      "marketCap": 789440327,
       "scanned": true
     },
     {
       "symbol": "WLD",
       "name": "Worldcoin",
       "binanceSymbol": "WLDUSD",
-      "rank": 73,
-      "marketCap": 769657334,
+      "rank": 72,
+      "marketCap": 780079182,
       "scanned": true
     },
     {
@@ -353,7 +354,15 @@
       "name": "Ethereum Classic",
       "binanceSymbol": "ETCUSD",
       "rank": 75,
-      "marketCap": 718778813,
+      "marketCap": 729013322,
+      "scanned": true
+    },
+    {
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "binanceSymbol": "ARBUSD",
+      "rank": 76,
+      "marketCap": 713394111,
       "scanned": true
     },
     {
@@ -361,39 +370,31 @@
       "name": "SoFiUSD",
       "binanceSymbol": "SOFIDUSD",
       "rank": 77,
-      "marketCap": 711626255,
-      "scanned": true
-    },
-    {
-      "symbol": "KAS",
-      "name": "Kaspa",
-      "binanceSymbol": "KASUSD",
-      "rank": 78,
-      "marketCap": 680225575,
-      "scanned": true
-    },
-    {
-      "symbol": "NIGHT",
-      "name": "Midnight",
-      "binanceSymbol": "NIGHTUSD",
-      "rank": 79,
-      "marketCap": 677466727,
-      "scanned": true
-    },
-    {
-      "symbol": "ARB",
-      "name": "Arbitrum",
-      "binanceSymbol": "ARBUSD",
-      "rank": 80,
-      "marketCap": 667137400,
+      "marketCap": 712501555,
       "scanned": true
     },
     {
       "symbol": "POL",
       "name": "POL (ex-MATIC)",
       "binanceSymbol": "POLUSD",
+      "rank": 79,
+      "marketCap": 665070111,
+      "scanned": true
+    },
+    {
+      "symbol": "KAS",
+      "name": "Kaspa",
+      "binanceSymbol": "KASUSD",
+      "rank": 80,
+      "marketCap": 664027312,
+      "scanned": true
+    },
+    {
+      "symbol": "NIGHT",
+      "name": "Midnight",
+      "binanceSymbol": "NIGHTUSD",
       "rank": 81,
-      "marketCap": 655959676,
+      "marketCap": 657113343,
       "scanned": true
     },
     {
@@ -401,47 +402,47 @@
       "name": "Jupiter",
       "binanceSymbol": "JUPUSD",
       "rank": 82,
-      "marketCap": 632373711,
-      "scanned": true
-    },
-    {
-      "symbol": "RENDER",
-      "name": "Render",
-      "binanceSymbol": "RENDERUSD",
-      "rank": 85,
-      "marketCap": 598508732,
+      "marketCap": 655739755,
       "scanned": true
     },
     {
       "symbol": "PEARL",
       "name": "Pearl",
       "binanceSymbol": "PEARLUSD",
-      "rank": 86,
-      "marketCap": 593751528,
+      "rank": 83,
+      "marketCap": 650371862,
       "scanned": true
     },
     {
       "symbol": "PI",
       "name": "Pi Network",
       "binanceSymbol": "PIUSD",
+      "rank": 84,
+      "marketCap": 613590328,
+      "scanned": true
+    },
+    {
+      "symbol": "RENDER",
+      "name": "Render",
+      "binanceSymbol": "RENDERUSD",
       "rank": 87,
-      "marketCap": 567931892,
+      "marketCap": 595343765,
       "scanned": true
     },
     {
       "symbol": "ATOM",
       "name": "Cosmos Hub",
       "binanceSymbol": "ATOMUSD",
-      "rank": 88,
-      "marketCap": 546279955,
+      "rank": 89,
+      "marketCap": 546293478,
       "scanned": true
     },
     {
       "symbol": "NEXO",
       "name": "NEXO",
       "binanceSymbol": "NEXOUSD",
-      "rank": 91,
-      "marketCap": 526062671,
+      "rank": 90,
+      "marketCap": 546232264,
       "scanned": true
     },
     {
@@ -449,31 +450,31 @@
       "name": "EURC",
       "binanceSymbol": "EURCUSD",
       "rank": 92,
-      "marketCap": 521690011,
-      "scanned": true
-    },
-    {
-      "symbol": "LIT",
-      "name": "Lighter",
-      "binanceSymbol": "LITUSD",
-      "rank": 95,
-      "marketCap": 492085360,
+      "marketCap": 520896565,
       "scanned": true
     },
     {
       "symbol": "INJ",
       "name": "Injective",
       "binanceSymbol": "INJUSD",
-      "rank": 97,
-      "marketCap": 483543926,
+      "rank": 93,
+      "marketCap": 495785787,
       "scanned": true
     },
     {
       "symbol": "XDC",
       "name": "XDC Network",
       "binanceSymbol": "XDCUSD",
+      "rank": 95,
+      "marketCap": 488565529,
+      "scanned": true
+    },
+    {
+      "symbol": "LIT",
+      "name": "Lighter",
+      "binanceSymbol": "LITUSD",
       "rank": 98,
-      "marketCap": 478080123,
+      "marketCap": 480064302,
       "scanned": true
     },
     {
@@ -481,7 +482,7 @@
       "name": "PancakeSwap",
       "binanceSymbol": "CAKEUSD",
       "rank": 99,
-      "marketCap": 466543881,
+      "marketCap": 472491299,
       "scanned": true
     },
     {
@@ -489,7 +490,7 @@
       "name": "LayerZero",
       "binanceSymbol": "ZROUSD",
       "rank": 100,
-      "marketCap": 412027908,
+      "marketCap": 427302922,
       "scanned": true
     },
     {
@@ -497,7 +498,7 @@
       "name": "Stacks",
       "binanceSymbol": "STXUSD",
       "rank": 102,
-      "marketCap": 371501487,
+      "marketCap": 373217674,
       "scanned": true
     },
     {
@@ -505,7 +506,7 @@
       "name": "Dash",
       "binanceSymbol": "DASHUSD",
       "rank": 103,
-      "marketCap": 361416281,
+      "marketCap": 368357962,
       "scanned": true
     },
     {
@@ -513,7 +514,7 @@
       "name": "Flare",
       "binanceSymbol": "FLRUSD",
       "rank": 104,
-      "marketCap": 353522242,
+      "marketCap": 359435475,
       "scanned": true
     },
     {
@@ -521,23 +522,23 @@
       "name": "BitTorrent",
       "binanceSymbol": "BTTUSD",
       "rank": 105,
-      "marketCap": 339498083,
-      "scanned": true
-    },
-    {
-      "symbol": "VET",
-      "name": "VeChain",
-      "binanceSymbol": "VETUSD",
-      "rank": 106,
-      "marketCap": 338953742,
+      "marketCap": 354688381,
       "scanned": true
     },
     {
       "symbol": "ETHFI",
       "name": "Ether.fi",
       "binanceSymbol": "ETHFIUSD",
+      "rank": 106,
+      "marketCap": 351391004,
+      "scanned": true
+    },
+    {
+      "symbol": "VET",
+      "name": "VeChain",
+      "binanceSymbol": "VETUSD",
       "rank": 107,
-      "marketCap": 336351705,
+      "marketCap": 340957652,
       "scanned": true
     },
     {
@@ -545,7 +546,7 @@
       "name": "Filecoin",
       "binanceSymbol": "FILUSD",
       "rank": 108,
-      "marketCap": 329517471,
+      "marketCap": 340624565,
       "scanned": true
     },
     {
@@ -553,39 +554,47 @@
       "name": "Pyth Network",
       "binanceSymbol": "PYTHUSD",
       "rank": 109,
-      "marketCap": 320747032,
-      "scanned": true
-    },
-    {
-      "symbol": "STRK",
-      "name": "Starknet",
-      "binanceSymbol": "STRKUSD",
-      "rank": 110,
-      "marketCap": 317067792,
-      "scanned": true
-    },
-    {
-      "symbol": "RAY",
-      "name": "Raydium",
-      "binanceSymbol": "RAYUSD",
-      "rank": 113,
-      "marketCap": 311096347,
-      "scanned": true
-    },
-    {
-      "symbol": "APT",
-      "name": "Aptos",
-      "binanceSymbol": "APTUSD",
-      "rank": 115,
-      "marketCap": 302294454,
+      "marketCap": 332284716,
       "scanned": true
     },
     {
       "symbol": "DRV",
       "name": "Derive",
       "binanceSymbol": "DRVUSD",
+      "rank": 111,
+      "marketCap": 314619792,
+      "scanned": true
+    },
+    {
+      "symbol": "STRK",
+      "name": "Starknet",
+      "binanceSymbol": "STRKUSD",
+      "rank": 112,
+      "marketCap": 313777841,
+      "scanned": true
+    },
+    {
+      "symbol": "RAY",
+      "name": "Raydium",
+      "binanceSymbol": "RAYUSD",
+      "rank": 115,
+      "marketCap": 310832027,
+      "scanned": true
+    },
+    {
+      "symbol": "APT",
+      "name": "Aptos",
+      "binanceSymbol": "APTUSD",
       "rank": 116,
-      "marketCap": 299648451,
+      "marketCap": 300670104,
+      "scanned": true
+    },
+    {
+      "symbol": "AERO",
+      "name": "Aero",
+      "binanceSymbol": "AEROUSD",
+      "rank": 119,
+      "marketCap": 265770717,
       "scanned": true
     },
     {
@@ -593,95 +602,103 @@
       "name": "​​Stable",
       "binanceSymbol": "STABLEUSD",
       "rank": 120,
-      "marketCap": 274022702,
-      "scanned": true
-    },
-    {
-      "symbol": "AERO",
-      "name": "Aero",
-      "binanceSymbol": "AEROUSD",
-      "rank": 121,
-      "marketCap": 259278549,
+      "marketCap": 261391270,
       "scanned": true
     },
     {
       "symbol": "APXUSD",
       "name": "apxUSD",
       "binanceSymbol": "APXUSDUSD",
-      "rank": 122,
-      "marketCap": 255755607,
+      "rank": 121,
+      "marketCap": 256449635,
       "scanned": true
     },
     {
       "symbol": "SUN",
       "name": "Sun Token",
       "binanceSymbol": "SUNUSD",
-      "rank": 125,
-      "marketCap": 249566640,
-      "scanned": true
-    },
-    {
-      "symbol": "TIA",
-      "name": "Celestia",
-      "binanceSymbol": "TIAUSD",
-      "rank": 127,
-      "marketCap": 237320835,
+      "rank": 124,
+      "marketCap": 248939838,
       "scanned": true
     },
     {
       "symbol": "TRUMP",
       "name": "Official Trump",
       "binanceSymbol": "TRUMPUSD",
-      "rank": 129,
-      "marketCap": 229238216,
+      "rank": 125,
+      "marketCap": 243937350,
       "scanned": true
     },
     {
       "symbol": "GRASS",
       "name": "Grass",
       "binanceSymbol": "GRASSUSD",
-      "rank": 132,
-      "marketCap": 223084442,
+      "rank": 126,
+      "marketCap": 242745666,
+      "scanned": true
+    },
+    {
+      "symbol": "TIA",
+      "name": "Celestia",
+      "binanceSymbol": "TIAUSD",
+      "rank": 128,
+      "marketCap": 238910266,
       "scanned": true
     },
     {
       "symbol": "SPX",
       "name": "SPX6900",
       "binanceSymbol": "SPXUSD",
-      "rank": 133,
-      "marketCap": 222337942,
+      "rank": 130,
+      "marketCap": 222929913,
       "scanned": true
     },
     {
       "symbol": "USAT",
       "name": "USAT",
       "binanceSymbol": "USATUSD",
-      "rank": 138,
-      "marketCap": 214510968,
+      "rank": 134,
+      "marketCap": 214552117,
       "scanned": true
     },
     {
       "symbol": "XTZ",
       "name": "Tezos",
       "binanceSymbol": "XTZUSD",
-      "rank": 139,
-      "marketCap": 211552059,
+      "rank": 136,
+      "marketCap": 209690403,
       "scanned": true
     },
     {
       "symbol": "CRV",
       "name": "Curve DAO",
       "binanceSymbol": "CRVUSD",
-      "rank": 141,
-      "marketCap": 203602543,
+      "rank": 139,
+      "marketCap": 205286734,
       "scanned": true
     },
     {
       "symbol": "PENGU",
       "name": "Pudgy Penguins",
       "binanceSymbol": "PENGUUSD",
+      "rank": 140,
+      "marketCap": 205171059,
+      "scanned": true
+    },
+    {
+      "symbol": "CAP",
+      "name": "Cap",
+      "binanceSymbol": "CAPUSD",
       "rank": 142,
-      "marketCap": 202016869,
+      "marketCap": 200411365,
+      "scanned": true
+    },
+    {
+      "symbol": "BEAM",
+      "name": "Beam",
+      "binanceSymbol": "BEAMUSD",
+      "rank": 143,
+      "marketCap": 199953771,
       "scanned": true
     },
     {
@@ -689,23 +706,15 @@
       "name": "Artificial Superintelligence Alliance",
       "binanceSymbol": "FETUSD",
       "rank": 144,
-      "marketCap": 200148272,
-      "scanned": true
-    },
-    {
-      "symbol": "BEAM",
-      "name": "Beam",
-      "binanceSymbol": "BEAMUSD",
-      "rank": 145,
-      "marketCap": 200074339,
+      "marketCap": 199494449,
       "scanned": true
     },
     {
       "symbol": "SEI",
       "name": "Sei",
       "binanceSymbol": "SEIUSD",
-      "rank": 147,
-      "marketCap": 196356038,
+      "rank": 145,
+      "marketCap": 198765772,
       "scanned": true
     },
     {
@@ -713,95 +722,79 @@
       "name": "Gnosis",
       "binanceSymbol": "GNOUSD",
       "rank": 148,
-      "marketCap": 191793050,
-      "scanned": true
-    },
-    {
-      "symbol": "EURCV",
-      "name": "EUR CoinVertible",
-      "binanceSymbol": "EURCVUSD",
-      "rank": 150,
-      "marketCap": 185071232,
+      "marketCap": 192171361,
       "scanned": true
     },
     {
       "symbol": "SENT",
       "name": "Sentient",
       "binanceSymbol": "SENTUSD",
+      "rank": 149,
+      "marketCap": 185815513,
+      "scanned": true
+    },
+    {
+      "symbol": "EURCV",
+      "name": "EUR CoinVertible",
+      "binanceSymbol": "EURCVUSD",
       "rank": 151,
-      "marketCap": 184569579,
+      "marketCap": 184268107,
       "scanned": true
     },
     {
       "symbol": "WLFI",
       "name": "World Liberty Financial",
       "binanceSymbol": "WLFIUSD",
-      "rank": 153,
-      "marketCap": 173093190,
+      "rank": 152,
+      "marketCap": 182852796,
       "scanned": true
     },
     {
       "symbol": "VIRTUAL",
       "name": "Virtuals Protocol",
       "binanceSymbol": "VIRTUALUSD",
-      "rank": 154,
-      "marketCap": 171338177,
-      "scanned": true
-    },
-    {
-      "symbol": "MON",
-      "name": "Monad",
-      "binanceSymbol": "MONUSD",
-      "rank": 157,
-      "marketCap": 167159339,
+      "rank": 155,
+      "marketCap": 174144924,
       "scanned": true
     },
     {
       "symbol": "DCR",
       "name": "Decred",
       "binanceSymbol": "DCRUSD",
-      "rank": 155,
-      "marketCap": 167084641,
-      "scanned": true
-    },
-    {
-      "symbol": "CAP",
-      "name": "Cap",
-      "binanceSymbol": "CAPUSD",
-      "rank": 159,
-      "marketCap": 163215925,
+      "rank": 156,
+      "marketCap": 169104885,
       "scanned": true
     },
     {
       "symbol": "BONK",
       "name": "Bonk",
       "binanceSymbol": "BONKUSD",
-      "rank": 161,
-      "marketCap": 162581189,
+      "rank": 157,
+      "marketCap": 168865187,
+      "scanned": true
+    },
+    {
+      "symbol": "MON",
+      "name": "Monad",
+      "binanceSymbol": "MONUSD",
+      "rank": 158,
+      "marketCap": 165599790,
       "scanned": true
     },
     {
       "symbol": "PENDLE",
       "name": "Pendle",
       "binanceSymbol": "PENDLEUSD",
-      "rank": 162,
-      "marketCap": 159860281,
+      "rank": 159,
+      "marketCap": 164339649,
       "scanned": true
     },
     {
       "symbol": "FF",
       "name": "Falcon Finance",
       "binanceSymbol": "FFUSD",
-      "rank": 163,
-      "marketCap": 159729259,
-      "scanned": true
-    },
-    {
-      "symbol": "GRT",
-      "name": "The Graph",
-      "binanceSymbol": "GRTUSD",
-      "rank": 165,
-      "marketCap": 156499310,
+      "rank": 160,
+      "marketCap": 164111360,
       "scanned": true
     },
     {
@@ -809,7 +802,15 @@
       "name": "Lido DAO",
       "binanceSymbol": "LDOUSD",
       "rank": 166,
-      "marketCap": 154916484,
+      "marketCap": 156964767,
+      "scanned": true
+    },
+    {
+      "symbol": "GRT",
+      "name": "The Graph",
+      "binanceSymbol": "GRTUSD",
+      "rank": 167,
+      "marketCap": 156416292,
       "scanned": true
     },
     {
@@ -817,15 +818,7 @@
       "name": "SOON",
       "binanceSymbol": "SOONUSD",
       "rank": 168,
-      "marketCap": 151075528,
-      "scanned": true
-    },
-    {
-      "symbol": "RUNE",
-      "name": "THORChain",
-      "binanceSymbol": "RUNEUSD",
-      "rank": 172,
-      "marketCap": 148837993,
+      "marketCap": 155056217,
       "scanned": true
     },
     {
@@ -833,159 +826,167 @@
       "name": "AUSD",
       "binanceSymbol": "AUSDUSD",
       "rank": 173,
-      "marketCap": 148152270,
+      "marketCap": 148059094,
+      "scanned": true
+    },
+    {
+      "symbol": "RUNE",
+      "name": "THORChain",
+      "binanceSymbol": "RUNEUSD",
+      "rank": 174,
+      "marketCap": 145181962,
       "scanned": true
     },
     {
       "symbol": "CFX",
       "name": "Conflux",
       "binanceSymbol": "CFXUSD",
-      "rank": 175,
-      "marketCap": 144457241,
+      "rank": 177,
+      "marketCap": 142202605,
       "scanned": true
     },
     {
       "symbol": "OP",
       "name": "Optimism",
       "binanceSymbol": "OPUSD",
-      "rank": 177,
-      "marketCap": 138924808,
-      "scanned": true
-    },
-    {
-      "symbol": "JASMY",
-      "name": "JasmyCoin",
-      "binanceSymbol": "JASMYUSD",
       "rank": 178,
-      "marketCap": 138761100,
-      "scanned": true
-    },
-    {
-      "symbol": "CASH",
-      "name": "CASH",
-      "binanceSymbol": "CASHUSD",
-      "rank": 179,
-      "marketCap": 138420893,
-      "scanned": true
-    },
-    {
-      "symbol": "FLOKI",
-      "name": "FLOKI",
-      "binanceSymbol": "FLOKIUSD",
-      "rank": 180,
-      "marketCap": 135426611,
-      "scanned": true
-    },
-    {
-      "symbol": "GOMINING",
-      "name": "GoMining Token",
-      "binanceSymbol": "GOMININGUSD",
-      "rank": 181,
-      "marketCap": 135151369,
+      "marketCap": 141060248,
       "scanned": true
     },
     {
       "symbol": "VSN",
       "name": "Vision",
       "binanceSymbol": "VSNUSD",
+      "rank": 180,
+      "marketCap": 140017922,
+      "scanned": true
+    },
+    {
+      "symbol": "FLOKI",
+      "name": "FLOKI",
+      "binanceSymbol": "FLOKIUSD",
+      "rank": 181,
+      "marketCap": 137138084,
+      "scanned": true
+    },
+    {
+      "symbol": "JASMY",
+      "name": "JasmyCoin",
+      "binanceSymbol": "JASMYUSD",
       "rank": 182,
-      "marketCap": 134732589,
+      "marketCap": 136080955,
       "scanned": true
     },
     {
       "symbol": "ZBCN",
       "name": "Zebec Network",
       "binanceSymbol": "ZBCNUSD",
-      "rank": 186,
-      "marketCap": 132190645,
+      "rank": 183,
+      "marketCap": 135551593,
       "scanned": true
     },
     {
-      "symbol": "AR",
-      "name": "Arweave",
-      "binanceSymbol": "ARUSD",
-      "rank": 187,
-      "marketCap": 125749908,
+      "symbol": "CASH",
+      "name": "CASH",
+      "binanceSymbol": "CASHUSD",
+      "rank": 184,
+      "marketCap": 135438854,
       "scanned": true
     },
     {
-      "symbol": "Q",
-      "name": "Quack AI",
-      "binanceSymbol": "QUSD",
-      "rank": 193,
-      "marketCap": 121068394,
-      "scanned": true
-    },
-    {
-      "symbol": "AKT",
-      "name": "Akash Network",
-      "binanceSymbol": "AKTUSD",
-      "rank": 201,
-      "marketCap": 115694740,
-      "scanned": true
-    },
-    {
-      "symbol": "WIF",
-      "name": "dogwifhat",
-      "binanceSymbol": "WIFUSD",
-      "rank": 202,
-      "marketCap": 114950473,
-      "scanned": true
-    },
-    {
-      "symbol": "ENS",
-      "name": "Ethereum Name Service",
-      "binanceSymbol": "ENSUSD",
-      "rank": 206,
-      "marketCap": 114645186,
-      "scanned": true
-    },
-    {
-      "symbol": "DGAI",
-      "name": "DGrid AI",
-      "binanceSymbol": "DGAIUSD",
-      "rank": 208,
-      "marketCap": 114047925,
+      "symbol": "GOMINING",
+      "name": "GoMining Token",
+      "binanceSymbol": "GOMININGUSD",
+      "rank": 185,
+      "marketCap": 134817995,
       "scanned": true
     },
     {
       "symbol": "XPL",
       "name": "Plasma",
       "binanceSymbol": "XPLUSD",
-      "rank": 209,
-      "marketCap": 113850636,
+      "rank": 190,
+      "marketCap": 129658974,
       "scanned": true
     },
     {
-      "symbol": "KMNO",
-      "name": "Kamino",
-      "binanceSymbol": "KMNOUSD",
-      "rank": 212,
-      "marketCap": 111718035,
+      "symbol": "AR",
+      "name": "Arweave",
+      "binanceSymbol": "ARUSD",
+      "rank": 192,
+      "marketCap": 127255596,
+      "scanned": true
+    },
+    {
+      "symbol": "Q",
+      "name": "Quack AI",
+      "binanceSymbol": "QUSD",
+      "rank": 197,
+      "marketCap": 123547873,
+      "scanned": true
+    },
+    {
+      "symbol": "ENS",
+      "name": "Ethereum Name Service",
+      "binanceSymbol": "ENSUSD",
+      "rank": 204,
+      "marketCap": 117409760,
+      "scanned": true
+    },
+    {
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "binanceSymbol": "DGAIUSD",
+      "rank": 205,
+      "marketCap": 116954908,
       "scanned": true
     },
     {
       "symbol": "COMP",
       "name": "Compound",
       "binanceSymbol": "COMPUSD",
-      "rank": 214,
-      "marketCap": 108603951,
+      "rank": 206,
+      "marketCap": 116487054,
+      "scanned": true
+    },
+    {
+      "symbol": "AKT",
+      "name": "Akash Network",
+      "binanceSymbol": "AKTUSD",
+      "rank": 207,
+      "marketCap": 116162234,
+      "scanned": true
+    },
+    {
+      "symbol": "WIF",
+      "name": "dogwifhat",
+      "binanceSymbol": "WIFUSD",
+      "rank": 209,
+      "marketCap": 114768930,
+      "scanned": true
+    },
+    {
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "binanceSymbol": "KMNOUSD",
+      "rank": 213,
+      "marketCap": 114277776,
       "scanned": true
     },
     {
       "symbol": "S",
       "name": "Sonic",
       "binanceSymbol": "SUSD",
-      "rank": 217,
-      "marketCap": 106341701,
+      "rank": 218,
+      "marketCap": 109044281,
       "scanned": true
     },
     {
       "symbol": "XCN",
       "name": "Onyxcoin",
       "binanceSymbol": "XCNUSD",
-      "rank": 222,
-      "marketCap": 101296328,
+      "rank": 221,
+      "marketCap": 103615982,
       "scanned": true
     },
     {
@@ -993,87 +994,103 @@
       "name": "Decentraland",
       "binanceSymbol": "MANAUSD",
       "rank": 228,
-      "marketCap": 98692277,
-      "scanned": true
-    },
-    {
-      "symbol": "SOSO",
-      "name": "SoSoValue",
-      "binanceSymbol": "SOSOUSD",
-      "rank": 231,
-      "marketCap": 95202452,
-      "scanned": true
-    },
-    {
-      "symbol": "NEO",
-      "name": "NEO",
-      "binanceSymbol": "NEOUSD",
-      "rank": 232,
-      "marketCap": 95059122,
-      "scanned": true
-    },
-    {
-      "symbol": "MET",
-      "name": "Meteora",
-      "binanceSymbol": "METUSD",
-      "rank": 233,
-      "marketCap": 94661390,
-      "scanned": true
-    },
-    {
-      "symbol": "ZAMA",
-      "name": "Zama",
-      "binanceSymbol": "ZAMAUSD",
-      "rank": 234,
-      "marketCap": 94095776,
+      "marketCap": 99486899,
       "scanned": true
     },
     {
       "symbol": "PROS",
       "name": "Pharos",
       "binanceSymbol": "PROSUSD",
+      "rank": 229,
+      "marketCap": 97381483,
+      "scanned": true
+    },
+    {
+      "symbol": "NEO",
+      "name": "NEO",
+      "binanceSymbol": "NEOUSD",
+      "rank": 233,
+      "marketCap": 96364076,
+      "scanned": true
+    },
+    {
+      "symbol": "MET",
+      "name": "Meteora",
+      "binanceSymbol": "METUSD",
+      "rank": 234,
+      "marketCap": 95840347,
+      "scanned": true
+    },
+    {
+      "symbol": "SOSO",
+      "name": "SoSoValue",
+      "binanceSymbol": "SOSOUSD",
       "rank": 235,
-      "marketCap": 93978175,
+      "marketCap": 95776281,
+      "scanned": true
+    },
+    {
+      "symbol": "ZAMA",
+      "name": "Zama",
+      "binanceSymbol": "ZAMAUSD",
+      "rank": 237,
+      "marketCap": 94330815,
       "scanned": true
     },
     {
       "symbol": "GENIUS",
       "name": "Genius",
       "binanceSymbol": "GENIUSUSD",
-      "rank": 236,
-      "marketCap": 91478338,
-      "scanned": true
-    },
-    {
-      "symbol": "A",
-      "name": "Vaulta",
-      "binanceSymbol": "AUSD",
-      "rank": 238,
-      "marketCap": 89726141,
-      "scanned": true
-    },
-    {
-      "symbol": "TRAC",
-      "name": "OriginTrail",
-      "binanceSymbol": "TRACUSD",
-      "rank": 241,
-      "marketCap": 89238188,
+      "rank": 239,
+      "marketCap": 91027022,
       "scanned": true
     },
     {
       "symbol": "AXS",
       "name": "Axie Infinity",
       "binanceSymbol": "AXSUSD",
+      "rank": 241,
+      "marketCap": 90806726,
+      "scanned": true
+    },
+    {
+      "symbol": "A",
+      "name": "Vaulta",
+      "binanceSymbol": "AUSD",
       "rank": 242,
-      "marketCap": 88985124,
+      "marketCap": 90381232,
+      "scanned": true
+    },
+    {
+      "symbol": "PONS",
+      "name": "Pons",
+      "binanceSymbol": "PONSUSD",
+      "rank": 243,
+      "marketCap": 90026398,
+      "scanned": true
+    },
+    {
+      "symbol": "TRAC",
+      "name": "OriginTrail",
+      "binanceSymbol": "TRACUSD",
+      "rank": 244,
+      "marketCap": 89889301,
       "scanned": true
     },
     {
       "symbol": "DBR",
       "name": "deBridge",
       "binanceSymbol": "DBRUSD",
-      "rank": 246,
-      "marketCap": 86258469,
+      "rank": 248,
+      "marketCap": 87358612,
+      "scanned": true
+    },
+    {
+      "symbol": "JTO",
+      "name": "Jito",
+      "binanceSymbol": "JTOUSD",
+      "rank": 250,
+      "marketCap": 85649240,
       "scanned": true
     },
     {
@@ -2685,14 +2702,6 @@
       "scanned": true
     },
     {
-      "symbol": "JTO",
-      "name": "JTO",
-      "binanceSymbol": "JTOUSD",
-      "rank": null,
-      "marketCap": 0,
-      "scanned": true
-    },
-    {
       "symbol": "KAITO",
       "name": "KAITO",
       "binanceSymbol": "KAITOUSD",
@@ -3408,14 +3417,6 @@
       "symbol": "PONKE",
       "name": "PONKE",
       "binanceSymbol": "PONKEUSD",
-      "rank": null,
-      "marketCap": 0,
-      "scanned": true
-    },
-    {
-      "symbol": "PONS",
-      "name": "PONS",
-      "binanceSymbol": "PONSUSD",
       "rank": null,
       "marketCap": 0,
       "scanned": true
@@ -4405,6 +4406,14 @@
       "scanned": true
     },
     {
+      "symbol": "VERONA",
+      "name": "VERONA",
+      "binanceSymbol": "VERONAUSD",
+      "rank": null,
+      "marketCap": 0,
+      "scanned": false
+    },
+    {
       "symbol": "VFY",
       "name": "VFY",
       "binanceSymbol": "VFYUSD",
@@ -4767,17 +4776,17 @@
       "tvSymbol": "KRAKEN:XBTUSD",
       "tier": "major",
       "context": {
-        "price": 46819.7,
-        "change24h": -0.0292,
-        "ema10": 47348.01,
-        "ema20": 47658.11,
-        "ema50": 49298.31,
+        "price": 47571.2,
+        "change24h": 0.0286,
+        "ema10": 47229.03,
+        "ema20": 47442.9,
+        "ema50": 48896.64,
         "ema50Rising": false,
         "aboveEma50": false,
         "stack": "bearish",
-        "direction": "flat",
-        "distAbove20Ema": -0.0176,
-        "asOf": "2026-12-11T08:00:00.000Z"
+        "direction": "ascending",
+        "distAbove20Ema": 0.0027,
+        "asOf": "2026-12-12T04:00:00.000Z"
       },
       "flag": null,
       "score": null,
@@ -4792,17 +4801,17 @@
       "tvSymbol": "KRAKEN:ETHUSD",
       "tier": "major",
       "context": {
-        "price": 1452.58,
-        "change24h": -0.0134,
-        "ema10": 1456.31,
-        "ema20": 1458.35,
-        "ema50": 1486.5,
+        "price": 1459.32,
+        "change24h": 0.0188,
+        "ema10": 1453.51,
+        "ema20": 1455.48,
+        "ema50": 1479.99,
         "ema50Rising": false,
         "aboveEma50": false,
         "stack": "bearish",
         "direction": "flat",
-        "distAbove20Ema": -0.004,
-        "asOf": "2026-12-11T08:00:00.000Z"
+        "distAbove20Ema": 0.0026,
+        "asOf": "2026-12-12T04:00:00.000Z"
       },
       "flag": null,
       "score": null,
@@ -4811,116 +4820,116 @@
   ],
   "candidates": [
     {
-      "id": "bananas31usd",
-      "symbol": "BANANAS31",
-      "name": "BANANAS31",
-      "binanceSymbol": "BANANAS31USD",
+      "id": "xyousd",
+      "symbol": "XYO",
+      "name": "XYO",
+      "binanceSymbol": "XYOUSD",
       "marketCap": 0,
       "rank": null,
       "image": null,
-      "price": 0.005128,
-      "score": 79,
+      "price": 0.002311,
+      "score": 75,
       "subscores": {
-        "pole": 40,
+        "pole": 36,
         "flag": 24,
         "structure": 15
       },
       "breakdown": {
-        "poleMagnitude": 15,
+        "poleMagnitude": 11,
         "poleVelocity": 10,
         "poleVolume": 15,
         "flagPullback": 7,
-        "flagContraction": 15,
-        "flagEntry": 2,
+        "flagContraction": 12,
+        "flagEntry": 5,
         "stack": 10,
         "regime": 5
       },
-      "stage": "prime",
-      "barsInFlag": 10,
+      "stage": "forming",
+      "barsInFlag": 7,
       "pattern": {
-        "polePct": 0.2759,
-        "poleBars": 8,
-        "poleStartDate": "2026-12-08T08:00:00.000Z",
-        "poleStartPrice": 0.004328,
-        "recentHigh": 0.005522,
-        "recentHighDate": "2026-12-09T16:00:00.000Z",
-        "pullbackPctAbsolute": 0.0714,
-        "pullbackFracOfPole": 0.33,
-        "flagLow": 0.004892,
-        "flagHigh": 0.005522,
-        "volumeContraction": 0.31,
-        "cumulativePoleVolumeRatio": 4.23,
-        "maxBarVolumeRatio": 17.12,
-        "highsSlope": -0.0024,
-        "lowsSlope": 0.0036,
-        "distAbove20Ema": 0.0497,
-        "direction": "ascending"
+        "polePct": 0.222,
+        "poleBars": 6,
+        "poleStartDate": "2026-12-10T00:00:00.000Z",
+        "poleStartPrice": 0.002,
+        "recentHigh": 0.002444,
+        "recentHighDate": "2026-12-11T00:00:00.000Z",
+        "pullbackPctAbsolute": 0.0544,
+        "pullbackFracOfPole": 0.2995,
+        "flagLow": 0.002157,
+        "flagHigh": 0.002444,
+        "volumeContraction": 0.52,
+        "cumulativePoleVolumeRatio": 7.02,
+        "maxBarVolumeRatio": 12.96,
+        "highsSlope": -0.001,
+        "lowsSlope": 0.0081,
+        "distAbove20Ema": 0.0492,
+        "direction": "descending"
       },
       "ema": {
-        "ema10": 0.00504083,
-        "ema20": 0.00488498,
-        "ema50": 0.0046739,
+        "ema10": 0.00226519,
+        "ema20": 0.00220265,
+        "ema50": 0.0021557,
         "ema50Rising": true
       },
-      "return60bars": 0.076,
-      "chartUrl": "https://www.tradingview.com/symbols/BANANAS31USD/?exchange=KRAKEN",
-      "tvSymbol": "KRAKEN:BANANAS31USD"
+      "return60bars": -0.0017,
+      "chartUrl": "https://www.tradingview.com/symbols/XYOUSD/?exchange=KRAKEN",
+      "tvSymbol": "KRAKEN:XYOUSD"
     },
     {
-      "id": "treadusd",
-      "symbol": "TREAD",
-      "name": "TREAD",
-      "binanceSymbol": "TREADUSD",
+      "id": "rlcusd",
+      "symbol": "RLC",
+      "name": "RLC",
+      "binanceSymbol": "RLCUSD",
       "marketCap": 0,
       "rank": null,
       "image": null,
-      "price": 1.499,
-      "score": 67,
+      "price": 0.296,
+      "score": 74,
       "subscores": {
-        "pole": 28,
-        "flag": 24,
+        "pole": 30,
+        "flag": 29,
         "structure": 15
       },
       "breakdown": {
         "poleMagnitude": 7,
         "poleVelocity": 10,
-        "poleVolume": 11,
-        "flagPullback": 7,
+        "poleVolume": 13,
+        "flagPullback": 9,
         "flagContraction": 15,
-        "flagEntry": 2,
+        "flagEntry": 5,
         "stack": 10,
         "regime": 5
       },
-      "stage": "early",
-      "barsInFlag": 4,
+      "stage": "prime",
+      "barsInFlag": 11,
       "pattern": {
-        "polePct": 0.1766,
-        "poleBars": 8,
-        "poleStartDate": "2026-12-09T08:00:00.000Z",
-        "poleStartPrice": 1.3557,
-        "recentHigh": 1.5951,
-        "recentHighDate": "2026-12-10T16:00:00.000Z",
-        "pullbackPctAbsolute": 0.0602,
-        "pullbackFracOfPole": 0.4014,
-        "flagLow": 1.38,
-        "flagHigh": 1.5951,
-        "volumeContraction": 0.3,
-        "cumulativePoleVolumeRatio": 1.51,
-        "maxBarVolumeRatio": 4.88,
-        "highsSlope": -0.0039,
-        "lowsSlope": 0.0034,
-        "distAbove20Ema": 0.0417,
-        "direction": "ascending"
+        "polePct": 0.121,
+        "poleBars": 2,
+        "poleStartDate": "2026-12-10T00:00:00.000Z",
+        "poleStartPrice": 0.2776,
+        "recentHigh": 0.3112,
+        "recentHighDate": "2026-12-10T08:00:00.000Z",
+        "pullbackPctAbsolute": 0.0488,
+        "pullbackFracOfPole": 0.4524,
+        "flagLow": 0.2824,
+        "flagHigh": 0.3112,
+        "volumeContraction": 0.2,
+        "cumulativePoleVolumeRatio": 2.75,
+        "maxBarVolumeRatio": 7.24,
+        "highsSlope": 0.0028,
+        "lowsSlope": 0.0044,
+        "distAbove20Ema": 0.028,
+        "direction": "flat"
       },
       "ema": {
-        "ema10": 1.4799,
-        "ema20": 1.4391,
-        "ema50": 1.3769,
+        "ema10": 0.291863,
+        "ema20": 0.287945,
+        "ema50": 0.284628,
         "ema50Rising": true
       },
-      "return60bars": 0.0149,
-      "chartUrl": "https://www.tradingview.com/symbols/TREADUSD/?exchange=KRAKEN",
-      "tvSymbol": "KRAKEN:TREADUSD"
+      "return60bars": -0.0295,
+      "chartUrl": "https://www.tradingview.com/symbols/RLCUSD/?exchange=KRAKEN",
+      "tvSymbol": "KRAKEN:RLCUSD"
     }
   ]
 }
