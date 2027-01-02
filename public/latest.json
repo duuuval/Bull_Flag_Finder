@@ -1,27 +1,27 @@
 {
   "schemaVersion": 3,
-  "scanDate": "2027-01-01",
-  "timestamp": "2027-01-01T02:38:00.492Z",
-  "durationSec": 386,
+  "scanDate": "2027-01-02",
+  "timestamp": "2027-01-02T02:37:30.193Z",
+  "durationSec": 481,
   "market": {
     "state": "weak",
     "vix": 17.69,
     "vixHostile": false,
     "vixElevated": false,
-    "spyPrice": 729.61,
-    "spy50ma": 734.61,
+    "spyPrice": 723.41,
+    "spy50ma": 734.17,
     "spyAbove50ma": false,
     "spy50maRising": false,
-    "spy50maSlopePct": -0.0036
+    "spy50maSlopePct": -0.002
   },
   "stats": {
     "universeSize": 1501,
     "fetched": 1493,
     "failed": 8,
-    "qualified": 73,
+    "qualified": 72,
     "htfCount": 0,
-    "continuationCount": 22,
-    "firstStageCount": 51
+    "continuationCount": 23,
+    "firstStageCount": 49
   },
   "htfCandidates": [],
   "continuationCandidates": [
@@ -29,27 +29,27 @@
       "ticker": "EPAM",
       "name": "EPAM Systems, Inc.",
       "exchange": "NYSE",
-      "price": 159.65,
+      "price": 159.62,
       "setupType": "continuation",
-      "score": 71,
+      "score": 81,
       "subscores": {
         "pole": 23.5,
-        "flag": 22,
+        "flag": 32,
         "context": 25
       },
       "breakdown": {
         "poleMagnitude": 9.5,
         "poleVelocity": 4,
         "poleVolume": 10,
-        "flagPullback": 14,
+        "flagPullback": 20,
         "flagContraction": 7,
-        "flagEntry": 1,
+        "flagEntry": 5,
         "ctxRs": 15,
         "ctxTrend": 10,
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.3181,
         "poleDays": 29,
@@ -57,32 +57,32 @@
         "poleStartPrice": 130.99,
         "recentHigh": 172.66,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0754,
+        "pullbackPct": 0.0755,
         "flagLow": 143.47,
         "flagHigh": null,
-        "volumeContraction": 0.69,
+        "volumeContraction": 0.68,
         "poleVolumeRatio": 3.35,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0202,
-        "direction": "ascending",
+        "distAbove20Ema": 0.0181,
+        "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 156.9,
-        "ema20": 156.48,
-        "ema50": 149.9,
+        "ema10": 157.39,
+        "ema20": 156.78,
+        "ema50": 150.28,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 156.48,
-        "stop": 149.9,
-        "target": 181.38,
-        "riskPct": 0.0421,
+        "entry": 156.78,
+        "stop": 150.28,
+        "target": 181.72,
+        "riskPct": 0.0415,
         "rewardPct": 0.1591,
         "rr": 3.8
       },
-      "rsPercentile": 0.9041,
-      "return60dPct": 0.452,
+      "rsPercentile": 0.9028,
+      "return60dPct": 0.4603,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-EPAM/",
       "base": {
         "baseDays": 90,
@@ -90,6 +90,72 @@
         "prePoleSlope": 0.2051
       },
       "rankChange": 0
+    },
+    {
+      "ticker": "BOX",
+      "name": "Box, Inc.",
+      "exchange": "NYSE",
+      "price": 46.59,
+      "setupType": "continuation",
+      "score": 72,
+      "subscores": {
+        "pole": 24.5,
+        "flag": 27,
+        "context": 20
+      },
+      "breakdown": {
+        "poleMagnitude": 7.5,
+        "poleVelocity": 7,
+        "poleVolume": 10,
+        "flagPullback": 20,
+        "flagContraction": 4,
+        "flagEntry": 3,
+        "ctxRs": 10,
+        "ctxTrend": 10,
+        "ctxMarket": 0
+      },
+      "stage": "late",
+      "daysInFlag": 18,
+      "pattern": {
+        "polePct": 0.2491,
+        "poleDays": 17,
+        "poleStartDate": "2026-11-10",
+        "poleStartPrice": 40.9,
+        "recentHigh": 51.09,
+        "recentHighDate": "2026-12-04",
+        "pullbackPct": 0.0881,
+        "flagLow": 44.25,
+        "flagHigh": null,
+        "volumeContraction": 0.78,
+        "poleVolumeRatio": 2.64,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0146,
+        "direction": "ascending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 46.01,
+        "ema20": 45.92,
+        "ema50": 44.12,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 45.92,
+        "stop": 44.12,
+        "target": 51.64,
+        "riskPct": 0.0393,
+        "rewardPct": 0.1246,
+        "rr": 3.2
+      },
+      "rsPercentile": 0.75,
+      "return60dPct": 0.321,
+      "chartUrl": "https://www.tradingview.com/symbols/NYSE-BOX/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.642,
+        "prePoleSlope": 0.293
+      },
+      "rankChange": 2
     },
     {
       "ticker": "REGN",
@@ -147,7 +213,7 @@
         "rewardPct": 0.1657,
         "rr": 4.8
       },
-      "rsPercentile": 0.8493,
+      "rsPercentile": 0.8611,
       "return60dPct": 0.3899,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-REGN/",
       "base": {
@@ -155,7 +221,73 @@
         "baseRange": 0.4445,
         "prePoleSlope": 0.1502
       },
-      "rankChange": 7
+      "rankChange": -1
+    },
+    {
+      "ticker": "AZTA",
+      "name": "Azenta, Inc.",
+      "exchange": "NASDAQ",
+      "price": 48.95,
+      "setupType": "continuation",
+      "score": 70,
+      "subscores": {
+        "pole": 22.9,
+        "flag": 32,
+        "context": 15
+      },
+      "breakdown": {
+        "poleMagnitude": 11.9,
+        "poleVelocity": 4,
+        "poleVolume": 7,
+        "flagPullback": 20,
+        "flagContraction": 7,
+        "flagEntry": 5,
+        "ctxRs": 5,
+        "ctxTrend": 10,
+        "ctxMarket": 0
+      },
+      "stage": "prime",
+      "daysInFlag": 7,
+      "pattern": {
+        "polePct": 0.3962,
+        "poleDays": 30,
+        "poleStartDate": "2026-11-06",
+        "poleStartPrice": 37.23,
+        "recentHigh": 51.98,
+        "recentHighDate": "2026-12-21",
+        "pullbackPct": 0.0583,
+        "flagLow": 48.39,
+        "flagHigh": null,
+        "volumeContraction": 0.53,
+        "poleVolumeRatio": 2.43,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0019,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 49.62,
+        "ema20": 48.86,
+        "ema50": 45.55,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 48.86,
+        "stop": 45.44,
+        "target": 58.54,
+        "riskPct": 0.07,
+        "rewardPct": 0.1981,
+        "rr": 2.8
+      },
+      "rsPercentile": 0.5139,
+      "return60dPct": 0.244,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-AZTA/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.9138,
+        "prePoleSlope": 0.2991
+      },
+      "rankChange": 10
     },
     {
       "ticker": "GKOS",
@@ -213,7 +345,7 @@
         "rewardPct": 0.1079,
         "rr": 1.5
       },
-      "rsPercentile": 0.9726,
+      "rsPercentile": 0.9722,
       "return60dPct": 0.6906,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-GKOS/",
       "base": {
@@ -221,73 +353,7 @@
         "baseRange": 0.7505,
         "prePoleSlope": 0.2351
       },
-      "rankChange": null
-    },
-    {
-      "ticker": "BOX",
-      "name": "Box, Inc.",
-      "exchange": "NYSE",
-      "price": 46.54,
-      "setupType": "continuation",
-      "score": 69,
-      "subscores": {
-        "pole": 24.5,
-        "flag": 29,
-        "context": 15
-      },
-      "breakdown": {
-        "poleMagnitude": 7.5,
-        "poleVelocity": 7,
-        "poleVolume": 10,
-        "flagPullback": 20,
-        "flagContraction": 4,
-        "flagEntry": 5,
-        "ctxRs": 5,
-        "ctxTrend": 10,
-        "ctxMarket": 0
-      },
-      "stage": "late",
-      "daysInFlag": 17,
-      "pattern": {
-        "polePct": 0.2491,
-        "poleDays": 17,
-        "poleStartDate": "2026-11-10",
-        "poleStartPrice": 40.9,
-        "recentHigh": 51.09,
-        "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0891,
-        "flagLow": 44.25,
-        "flagHigh": null,
-        "volumeContraction": 0.8,
-        "poleVolumeRatio": 2.64,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.015,
-        "direction": "flat",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 45.89,
-        "ema20": 45.85,
-        "ema50": 44.02,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 45.85,
-        "stop": 44.02,
-        "target": 51.56,
-        "riskPct": 0.04,
-        "rewardPct": 0.1246,
-        "rr": 3.1
-      },
-      "rsPercentile": 0.6986,
-      "return60dPct": 0.3169,
-      "chartUrl": "https://www.tradingview.com/symbols/NYSE-BOX/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.642,
-        "prePoleSlope": 0.293
-      },
-      "rankChange": 1
+      "rankChange": -2
     },
     {
       "ticker": "SN",
@@ -345,7 +411,7 @@
         "rewardPct": 0.2001,
         "rr": 3.7
       },
-      "rsPercentile": 0.6712,
+      "rsPercentile": 0.6806,
       "return60dPct": 0.2977,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-SN/",
       "base": {
@@ -353,7 +419,7 @@
         "baseRange": 0.5039,
         "prePoleSlope": 0.2734
       },
-      "rankChange": -3
+      "rankChange": -1
     },
     {
       "ticker": "OLLI",
@@ -411,7 +477,7 @@
         "rewardPct": 0.102,
         "rr": 4.6
       },
-      "rsPercentile": 0.137,
+      "rsPercentile": 0.1111,
       "return60dPct": 0.1167,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-OLLI/",
       "base": {
@@ -419,7 +485,7 @@
         "baseRange": 0.4233,
         "prePoleSlope": 0.2066
       },
-      "rankChange": null
+      "rankChange": -1
     },
     {
       "ticker": "QNST",
@@ -477,7 +543,7 @@
         "rewardPct": 0.1807,
         "rr": 4
       },
-      "rsPercentile": 0.7534,
+      "rsPercentile": 0.7778,
       "return60dPct": 0.3256,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-QNST/",
       "base": {
@@ -485,13 +551,13 @@
         "baseRange": 0.7266,
         "prePoleSlope": 0.1099
       },
-      "rankChange": -3
+      "rankChange": -1
     },
     {
       "ticker": "BIIB",
       "name": "Biogen Inc.",
       "exchange": "NASDAQ",
-      "price": 304.38,
+      "price": 302.69,
       "setupType": "continuation",
       "score": 63,
       "subscores": {
@@ -511,7 +577,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2952,
         "poleDays": 19,
@@ -519,39 +585,39 @@
         "poleStartPrice": 240,
         "recentHigh": 310.84,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0208,
+        "pullbackPct": 0.0262,
         "flagLow": 288.32,
         "flagHigh": null,
-        "volumeContraction": 0.92,
+        "volumeContraction": 0.89,
         "poleVolumeRatio": 5.08,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0342,
+        "distAbove20Ema": 0.0257,
         "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 301.15,
-        "ema20": 294.3,
-        "ema50": 274.4,
+        "ema10": 301.43,
+        "ema20": 295.1,
+        "ema50": 275.51,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 294.3,
+        "entry": 295.1,
         "stop": 285.44,
-        "target": 337.74,
-        "riskPct": 0.0301,
+        "target": 338.65,
+        "riskPct": 0.0327,
         "rewardPct": 0.1476,
-        "rr": 4.9
+        "rr": 4.5
       },
-      "rsPercentile": 0.8082,
-      "return60dPct": 0.3613,
+      "rsPercentile": 0.8056,
+      "return60dPct": 0.358,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-BIIB/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.3911,
         "prePoleSlope": 0.1501
       },
-      "rankChange": 5
+      "rankChange": -1
     },
     {
       "ticker": "TYL",
@@ -609,7 +675,7 @@
         "rewardPct": 0.1275,
         "rr": 5.4
       },
-      "rsPercentile": 0.5753,
+      "rsPercentile": 0.5694,
       "return60dPct": 0.2563,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-TYL/",
       "base": {
@@ -618,6 +684,72 @@
         "prePoleSlope": 0.123
       },
       "rankChange": -1
+    },
+    {
+      "ticker": "ANF",
+      "name": "Abercrombie & Fitch Co.",
+      "exchange": "NYSE",
+      "price": 185.14,
+      "setupType": "continuation",
+      "score": 62,
+      "subscores": {
+        "pole": 21.8,
+        "flag": 25,
+        "context": 15
+      },
+      "breakdown": {
+        "poleMagnitude": 7.8,
+        "poleVelocity": 4,
+        "poleVolume": 10,
+        "flagPullback": 14,
+        "flagContraction": 7,
+        "flagEntry": 4,
+        "ctxRs": 5,
+        "ctxTrend": 10,
+        "ctxMarket": 0
+      },
+      "stage": "early",
+      "daysInFlag": 3,
+      "pattern": {
+        "polePct": 0.2614,
+        "poleDays": 22,
+        "poleStartDate": "2026-11-24",
+        "poleStartPrice": 156.58,
+        "recentHigh": 197.51,
+        "recentHighDate": "2026-12-28",
+        "pullbackPct": 0.0626,
+        "flagLow": 182.21,
+        "flagHigh": null,
+        "volumeContraction": 0.52,
+        "poleVolumeRatio": 4.04,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0217,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 184.97,
+        "ema20": 181.21,
+        "ema50": 169.64,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 181.21,
+        "stop": 168.53,
+        "target": 204.89,
+        "riskPct": 0.07,
+        "rewardPct": 0.1307,
+        "rr": 1.9
+      },
+      "rsPercentile": 0.6944,
+      "return60dPct": 0.3094,
+      "chartUrl": "https://www.tradingview.com/symbols/NYSE-ANF/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.9096,
+        "prePoleSlope": 0.369
+      },
+      "rankChange": null
     },
     {
       "ticker": "SONO",
@@ -675,7 +807,7 @@
         "rewardPct": 0.1414,
         "rr": 5.1
       },
-      "rsPercentile": 0.1096,
+      "rsPercentile": 0.0833,
       "return60dPct": 0.1079,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-SONO/",
       "base": {
@@ -683,73 +815,7 @@
         "baseRange": 0.3735,
         "prePoleSlope": 0.1039
       },
-      "rankChange": 4
-    },
-    {
-      "ticker": "CHYM",
-      "name": "Chime Financial, Inc.",
-      "exchange": "NASDAQ",
-      "price": 32.97,
-      "setupType": "continuation",
-      "score": 60,
-      "subscores": {
-        "pole": 22.3,
-        "flag": 28,
-        "context": 10
-      },
-      "breakdown": {
-        "poleMagnitude": 8.3,
-        "poleVelocity": 4,
-        "poleVolume": 10,
-        "flagPullback": 20,
-        "flagContraction": 7,
-        "flagEntry": 1,
-        "ctxRs": 0,
-        "ctxTrend": 10,
-        "ctxMarket": 0
-      },
-      "stage": "prime",
-      "daysInFlag": 14,
-      "pattern": {
-        "polePct": 0.2756,
-        "poleDays": 24,
-        "poleStartDate": "2026-11-04",
-        "poleStartPrice": 28.96,
-        "recentHigh": 36.94,
-        "recentHighDate": "2026-12-09",
-        "pullbackPct": 0.1075,
-        "flagLow": 31.89,
-        "flagHigh": null,
-        "volumeContraction": 0.65,
-        "poleVolumeRatio": 7.33,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0174,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 33.45,
-        "ema20": 33.55,
-        "ema50": 32.59,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 33.55,
-        "stop": 32.59,
-        "target": 38.18,
-        "riskPct": 0.0286,
-        "rewardPct": 0.1378,
-        "rr": 4.8
-      },
-      "rsPercentile": 0.2877,
-      "return60dPct": 0.1654,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CHYM/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.8133,
-        "prePoleSlope": 0.285
-      },
-      "rankChange": null
+      "rankChange": -2
     },
     {
       "ticker": "NABL",
@@ -807,7 +873,7 @@
         "rewardPct": 0.1471,
         "rr": 3.9
       },
-      "rsPercentile": 0.4658,
+      "rsPercentile": 0.4306,
       "return60dPct": 0.2195,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-NABL/",
       "base": {
@@ -815,13 +881,13 @@
         "baseRange": 0.7819,
         "prePoleSlope": 0.108
       },
-      "rankChange": 0
+      "rankChange": -1
     },
     {
       "ticker": "G",
       "name": "Genpact Limited",
       "exchange": "NYSE",
-      "price": 43.27,
+      "price": 43.35,
       "setupType": "continuation",
       "score": 59,
       "subscores": {
@@ -841,7 +907,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.224,
         "poleDays": 26,
@@ -849,111 +915,111 @@
         "poleStartPrice": 38.35,
         "recentHigh": 46.94,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0782,
+        "pullbackPct": 0.0765,
         "flagLow": 40.72,
         "flagHigh": null,
-        "volumeContraction": 0.91,
+        "volumeContraction": 0.89,
         "poleVolumeRatio": 1.87,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0009,
+        "distAbove20Ema": 0.0025,
         "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 43.19,
-        "ema20": 43.23,
-        "ema50": 41.97,
+        "ema10": 43.22,
+        "ema20": 43.24,
+        "ema50": 42.02,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 43.23,
-        "stop": 41.97,
-        "target": 48.07,
-        "riskPct": 0.0292,
+        "entry": 43.24,
+        "stop": 42.02,
+        "target": 48.08,
+        "riskPct": 0.0282,
         "rewardPct": 0.112,
-        "rr": 3.8
+        "rr": 4
       },
-      "rsPercentile": 0.6575,
-      "return60dPct": 0.2909,
+      "rsPercentile": 0.6667,
+      "return60dPct": 0.296,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-G/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.5609,
         "prePoleSlope": 0.1227
       },
-      "rankChange": -3
+      "rankChange": -1
     },
     {
-      "ticker": "AZTA",
-      "name": "Azenta, Inc.",
+      "ticker": "CDW",
+      "name": "CDW Corporation",
       "exchange": "NASDAQ",
-      "price": 49.85,
+      "price": 186.96,
       "setupType": "continuation",
-      "score": 58,
+      "score": 57,
       "subscores": {
-        "pole": 22.9,
-        "flag": 25,
-        "context": 10
+        "pole": 16,
+        "flag": 21,
+        "context": 20
       },
       "breakdown": {
-        "poleMagnitude": 11.9,
+        "poleMagnitude": 8,
         "poleVelocity": 4,
-        "poleVolume": 7,
-        "flagPullback": 14,
+        "poleVolume": 4,
+        "flagPullback": 10,
         "flagContraction": 7,
         "flagEntry": 4,
-        "ctxRs": 0,
+        "ctxRs": 10,
         "ctxTrend": 10,
         "ctxMarket": 0
       },
-      "stage": "forming",
-      "daysInFlag": 6,
+      "stage": "prime",
+      "daysInFlag": 8,
       "pattern": {
-        "polePct": 0.3962,
-        "poleDays": 30,
-        "poleStartDate": "2026-11-06",
-        "poleStartPrice": 37.23,
-        "recentHigh": 51.98,
-        "recentHighDate": "2026-12-21",
-        "pullbackPct": 0.041,
-        "flagLow": 49.05,
+        "polePct": 0.2669,
+        "poleDays": 28,
+        "poleStartDate": "2026-11-09",
+        "poleStartPrice": 151.04,
+        "recentHigh": 191.35,
+        "recentHighDate": "2026-12-18",
+        "pullbackPct": 0.0229,
+        "flagLow": 179.22,
         "flagHigh": null,
-        "volumeContraction": 0.54,
-        "poleVolumeRatio": 2.43,
+        "volumeContraction": 0.51,
+        "poleVolumeRatio": 1.85,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0205,
+        "distAbove20Ema": 0.0306,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 49.76,
-        "ema20": 48.85,
-        "ema50": 45.42,
+        "ema10": 185.28,
+        "ema20": 181.41,
+        "ema50": 172.05,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 48.85,
-        "stop": 45.43,
-        "target": 58.52,
-        "riskPct": 0.07,
-        "rewardPct": 0.1981,
-        "rr": 2.8
+        "entry": 181.41,
+        "stop": 177.43,
+        "target": 205.62,
+        "riskPct": 0.022,
+        "rewardPct": 0.1334,
+        "rr": 6.1
       },
-      "rsPercentile": 0.3014,
-      "return60dPct": 0.1666,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-AZTA/",
+      "rsPercentile": 0.8333,
+      "return60dPct": 0.378,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CDW/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.9138,
-        "prePoleSlope": 0.2991
+        "baseRange": 0.5263,
+        "prePoleSlope": 0.1061
       },
-      "rankChange": -3
+      "rankChange": 3
     },
     {
       "ticker": "DOCU",
       "name": "DocuSign, Inc.",
       "exchange": "NASDAQ",
-      "price": 82.49,
+      "price": 82.63,
       "setupType": "continuation",
       "score": 57,
       "subscores": {
@@ -973,7 +1039,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2588,
         "poleDays": 9,
@@ -981,39 +1047,39 @@
         "poleStartPrice": 74.15,
         "recentHigh": 93.34,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.1162,
+        "pullbackPct": 0.1147,
         "flagLow": 77.74,
         "flagHigh": null,
-        "volumeContraction": 0.76,
+        "volumeContraction": 0.74,
         "poleVolumeRatio": 3.71,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0204,
+        "distAbove20Ema": 0.02,
         "direction": "ascending",
         "atr14": null
       },
       "ema": {
-        "ema10": 80.95,
-        "ema20": 80.84,
-        "ema50": 78.83,
+        "ema10": 81.26,
+        "ema20": 81.01,
+        "ema50": 78.97,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 80.84,
-        "stop": 78.83,
-        "target": 91.3,
-        "riskPct": 0.0249,
+        "entry": 81.01,
+        "stop": 78.97,
+        "target": 91.49,
+        "riskPct": 0.0251,
         "rewardPct": 0.1294,
         "rr": 5.2
       },
-      "rsPercentile": 0.3425,
-      "return60dPct": 0.1779,
+      "rsPercentile": 0.4028,
+      "return60dPct": 0.2112,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-DOCU/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.8445,
         "prePoleSlope": 0.3486
       },
-      "rankChange": -9
+      "rankChange": -1
     },
     {
       "ticker": "SAIC",
@@ -1071,7 +1137,7 @@
         "rewardPct": 0.1621,
         "rr": 8
       },
-      "rsPercentile": 0.4384,
+      "rsPercentile": 0.3889,
       "return60dPct": 0.2058,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-SAIC/",
       "base": {
@@ -1079,13 +1145,13 @@
         "baseRange": 0.4507,
         "prePoleSlope": 0.165
       },
-      "rankChange": 0
+      "rankChange": -1
     },
     {
       "ticker": "CERT",
       "name": "Certara, Inc.",
       "exchange": "NASDAQ",
-      "price": 10.72,
+      "price": 10.64,
       "setupType": "continuation",
       "score": 54,
       "subscores": {
@@ -1105,7 +1171,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 19,
+      "daysInFlag": 20,
       "pattern": {
         "polePct": 0.2668,
         "poleDays": 30,
@@ -1113,103 +1179,169 @@
         "poleStartPrice": 9.37,
         "recentHigh": 11.87,
         "recentHighDate": "2026-12-02",
-        "pullbackPct": 0.0969,
+        "pullbackPct": 0.1036,
         "flagLow": 9.85,
         "flagHigh": null,
-        "volumeContraction": 0.81,
+        "volumeContraction": 0.79,
         "poleVolumeRatio": 2.22,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0062,
+        "distAbove20Ema": -0.0123,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 10.76,
-        "ema20": 10.79,
-        "ema50": 10.58,
+        "ema10": 10.74,
+        "ema20": 10.77,
+        "ema50": 10.59,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 10.79,
-        "stop": 10.03,
-        "target": 12.23,
+        "entry": 10.77,
+        "stop": 10.02,
+        "target": 12.21,
         "riskPct": 0.07,
         "rewardPct": 0.1334,
         "rr": 1.9
       },
-      "rsPercentile": 0.0685,
-      "return60dPct": 0.0645,
+      "rsPercentile": 0.2083,
+      "return60dPct": 0.1478,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CERT/",
       "base": {
         "baseDays": 90,
         "baseRange": 1.0524,
         "prePoleSlope": 0.349
       },
-      "rankChange": -2
+      "rankChange": -1
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
+      "ticker": "CHYM",
+      "name": "Chime Financial, Inc.",
       "exchange": "NASDAQ",
-      "price": 189.61,
+      "price": 32.75,
       "setupType": "continuation",
-      "score": 52,
+      "score": 54,
       "subscores": {
-        "pole": 16,
-        "flag": 16,
-        "context": 20
+        "pole": 22.3,
+        "flag": 22,
+        "context": 10
       },
       "breakdown": {
-        "poleMagnitude": 8,
+        "poleMagnitude": 8.3,
         "poleVelocity": 4,
+        "poleVolume": 10,
+        "flagPullback": 14,
+        "flagContraction": 7,
+        "flagEntry": 1,
+        "ctxRs": 0,
+        "ctxTrend": 10,
+        "ctxMarket": 0
+      },
+      "stage": "late",
+      "daysInFlag": 15,
+      "pattern": {
+        "polePct": 0.2756,
+        "poleDays": 24,
+        "poleStartDate": "2026-11-04",
+        "poleStartPrice": 28.96,
+        "recentHigh": 36.94,
+        "recentHighDate": "2026-12-09",
+        "pullbackPct": 0.1134,
+        "flagLow": 31.89,
+        "flagHigh": null,
+        "volumeContraction": 0.63,
+        "poleVolumeRatio": 7.33,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": -0.0217,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 33.32,
+        "ema20": 33.48,
+        "ema50": 32.6,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 33.48,
+        "stop": 32.6,
+        "target": 38.09,
+        "riskPct": 0.0262,
+        "rewardPct": 0.1378,
+        "rr": 5.3
+      },
+      "rsPercentile": 0.3194,
+      "return60dPct": 0.1844,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CHYM/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.8133,
+        "prePoleSlope": 0.285
+      },
+      "rankChange": -8
+    },
+    {
+      "ticker": "DUOL",
+      "name": "Duolingo, Inc.",
+      "exchange": "NASDAQ",
+      "price": 173.78,
+      "setupType": "continuation",
+      "score": 54,
+      "subscores": {
+        "pole": 19.5,
+        "flag": 24,
+        "context": 10
+      },
+      "breakdown": {
+        "poleMagnitude": 8.5,
+        "poleVelocity": 7,
         "poleVolume": 4,
-        "flagPullback": 6,
+        "flagPullback": 14,
         "flagContraction": 7,
         "flagEntry": 3,
-        "ctxRs": 10,
+        "ctxRs": 0,
         "ctxTrend": 10,
         "ctxMarket": 0
       },
       "stage": "prime",
-      "daysInFlag": 7,
+      "daysInFlag": 8,
       "pattern": {
-        "polePct": 0.2669,
-        "poleDays": 28,
-        "poleStartDate": "2026-11-09",
-        "poleStartPrice": 151.04,
-        "recentHigh": 191.35,
+        "polePct": 0.2823,
+        "poleDays": 16,
+        "poleStartDate": "2026-11-25",
+        "poleStartPrice": 141.93,
+        "recentHigh": 182,
         "recentHighDate": "2026-12-18",
-        "pullbackPct": 0.0091,
-        "flagLow": 179.22,
+        "pullbackPct": 0.0452,
+        "flagLow": 166.26,
         "flagHigh": null,
-        "volumeContraction": 0.52,
-        "poleVolumeRatio": 1.85,
+        "volumeContraction": 0.69,
+        "poleVolumeRatio": 1.59,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0486,
+        "distAbove20Ema": 0.0386,
         "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 184.91,
-        "ema20": 180.83,
-        "ema50": 171.44,
+        "ema10": 170.61,
+        "ema20": 167.31,
+        "ema50": 159.63,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 180.83,
-        "stop": 168.17,
-        "target": 204.96,
+        "entry": 167.31,
+        "stop": 155.6,
+        "target": 190.93,
         "riskPct": 0.07,
-        "rewardPct": 0.1334,
-        "rr": 1.9
+        "rewardPct": 0.1412,
+        "rr": 2
       },
-      "rsPercentile": 0.8767,
-      "return60dPct": 0.4158,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CDW/",
+      "rsPercentile": 0.2917,
+      "return60dPct": 0.1732,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-DUOL/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.5263,
-        "prePoleSlope": 0.1061
+        "baseRange": 0.5672,
+        "prePoleSlope": 0.1003
       },
       "rankChange": 0
     },
@@ -1217,7 +1349,7 @@
       "ticker": "CRVL",
       "name": "CorVel Corporation",
       "exchange": "NASDAQ",
-      "price": 86.1,
+      "price": 85.17,
       "setupType": "continuation",
       "score": 52,
       "subscores": {
@@ -1237,7 +1369,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2003,
         "poleDays": 22,
@@ -1245,105 +1377,39 @@
         "poleStartPrice": 79.19,
         "recentHigh": 95.05,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0942,
+        "pullbackPct": 0.1039,
         "flagLow": 83.32,
         "flagHigh": null,
-        "volumeContraction": 0.93,
+        "volumeContraction": 0.92,
         "poleVolumeRatio": 2.37,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0037,
-        "direction": "ascending",
+        "distAbove20Ema": -0.0131,
+        "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 85.61,
-        "ema20": 86.42,
-        "ema50": 84.92,
+        "ema10": 85.53,
+        "ema20": 86.3,
+        "ema50": 84.93,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 86.42,
-        "stop": 80.37,
-        "target": 95.08,
+        "entry": 86.3,
+        "stop": 80.26,
+        "target": 94.95,
         "riskPct": 0.07,
         "rewardPct": 0.1001,
         "rr": 1.4
       },
-      "rsPercentile": 0.1918,
-      "return60dPct": 0.1329,
+      "rsPercentile": 0.1389,
+      "return60dPct": 0.1232,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CRVL/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.4558,
         "prePoleSlope": 0.2495
       },
-      "rankChange": 0
-    },
-    {
-      "ticker": "DUOL",
-      "name": "Duolingo, Inc.",
-      "exchange": "NASDAQ",
-      "price": 171.07,
-      "setupType": "continuation",
-      "score": 51,
-      "subscores": {
-        "pole": 19.5,
-        "flag": 21,
-        "context": 10
-      },
-      "breakdown": {
-        "poleMagnitude": 8.5,
-        "poleVelocity": 7,
-        "poleVolume": 4,
-        "flagPullback": 14,
-        "flagContraction": 4,
-        "flagEntry": 3,
-        "ctxRs": 0,
-        "ctxTrend": 10,
-        "ctxMarket": 0
-      },
-      "stage": "prime",
-      "daysInFlag": 7,
-      "pattern": {
-        "polePct": 0.2823,
-        "poleDays": 16,
-        "poleStartDate": "2026-11-25",
-        "poleStartPrice": 141.93,
-        "recentHigh": 182,
-        "recentHighDate": "2026-12-18",
-        "pullbackPct": 0.0601,
-        "flagLow": 166.26,
-        "flagHigh": null,
-        "volumeContraction": 0.71,
-        "poleVolumeRatio": 1.59,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0266,
-        "direction": "flat",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 169.91,
-        "ema20": 166.63,
-        "ema50": 159.05,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 166.63,
-        "stop": 154.97,
-        "target": 190.16,
-        "riskPct": 0.07,
-        "rewardPct": 0.1412,
-        "rr": 2
-      },
-      "rsPercentile": 0.2603,
-      "return60dPct": 0.163,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-DUOL/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.5672,
-        "prePoleSlope": 0.1003
-      },
-      "rankChange": -3
+      "rankChange": -2
     },
     {
       "ticker": "LFST",
@@ -1401,7 +1467,7 @@
         "rewardPct": 0.1124,
         "rr": 3.2
       },
-      "rsPercentile": 0.2329,
+      "rsPercentile": 0.2361,
       "return60dPct": 0.1617,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-LFST/",
       "base": {
@@ -1409,7 +1475,7 @@
         "baseRange": 0.5536,
         "prePoleSlope": 0.164
       },
-      "rankChange": -14
+      "rankChange": -1
     },
     {
       "ticker": "LNG",
@@ -1467,7 +1533,7 @@
         "rewardPct": 0.103,
         "rr": 4.5
       },
-      "rsPercentile": 0.1781,
+      "rsPercentile": 0.1806,
       "return60dPct": 0.1327,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-LNG/",
       "base": {
@@ -1475,7 +1541,7 @@
         "baseRange": 0.3716,
         "prePoleSlope": 0.1112
       },
-      "rankChange": -2
+      "rankChange": -1
     }
   ],
   "firstStageCandidates": [
@@ -1537,7 +1603,7 @@
         "rewardPct": 0.333,
         "rr": 4.8
       },
-      "rsPercentile": 0.863,
+      "rsPercentile": 0.875,
       "return60dPct": 0.4115,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-MBGL/",
       "base": {
@@ -1605,13 +1671,149 @@
         "rewardPct": 0.242,
         "rr": 3.5
       },
-      "rsPercentile": 0.0548,
+      "rsPercentile": 0.0556,
       "return60dPct": 0.0616,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-RAL/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.2485,
         "prePoleSlope": 0.0369
+      },
+      "rankChange": 0
+    },
+    {
+      "ticker": "ARLO",
+      "name": "Arlo Technologies, Inc.",
+      "exchange": "NYSE",
+      "price": 14.46,
+      "setupType": "first-stage",
+      "score": 67,
+      "subscores": {
+        "pole": 18.5,
+        "flag": 30,
+        "base": 18,
+        "context": 0
+      },
+      "breakdown": {
+        "poleMagnitude": 7.5,
+        "poleVelocity": 7,
+        "poleVolume": 4,
+        "flagContraction": 15,
+        "flagEntry": 10,
+        "flagPullback": 5,
+        "baseLength": 15,
+        "baseTightness": 2,
+        "basePoleRatio": 1,
+        "ctxMarket": 0
+      },
+      "stage": "prime",
+      "daysInFlag": 7,
+      "pattern": {
+        "polePct": 0.249,
+        "poleDays": 15,
+        "poleStartDate": "2026-11-30",
+        "poleStartPrice": 12.49,
+        "recentHigh": 15.6,
+        "recentHighDate": "2026-12-21",
+        "pullbackPct": 0.0731,
+        "flagLow": 14.21,
+        "flagHigh": null,
+        "volumeContraction": 0.4,
+        "poleVolumeRatio": 2.47,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0131,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 14.55,
+        "ema20": 14.27,
+        "ema50": 13.73,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 14.27,
+        "stop": 13.27,
+        "target": 17.83,
+        "riskPct": 0.07,
+        "rewardPct": 0.249,
+        "rr": 3.6
+      },
+      "rsPercentile": 0.1667,
+      "return60dPct": 0.1297,
+      "chartUrl": "https://www.tradingview.com/symbols/NYSE-ARLO/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.4294,
+        "prePoleSlope": -0.0534
+      },
+      "rankChange": 5
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise, Inc.",
+      "exchange": "NASDAQ",
+      "price": 423.08,
+      "setupType": "first-stage",
+      "score": 67,
+      "subscores": {
+        "pole": 20.5,
+        "flag": 28,
+        "base": 18,
+        "context": 0
+      },
+      "breakdown": {
+        "poleMagnitude": 6.5,
+        "poleVelocity": 10,
+        "poleVolume": 4,
+        "flagContraction": 15,
+        "flagEntry": 8,
+        "flagPullback": 5,
+        "baseLength": 15,
+        "baseTightness": 2,
+        "basePoleRatio": 1,
+        "ctxMarket": 0
+      },
+      "stage": "prime",
+      "daysInFlag": 7,
+      "pattern": {
+        "polePct": 0.2183,
+        "poleDays": 3,
+        "poleStartDate": "2026-12-16",
+        "poleStartPrice": 376.48,
+        "recentHigh": 458.67,
+        "recentHighDate": "2026-12-21",
+        "pullbackPct": 0.0776,
+        "flagLow": 415.05,
+        "flagHigh": null,
+        "volumeContraction": 0.44,
+        "poleVolumeRatio": 2.26,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0327,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 424.34,
+        "ema20": 409.7,
+        "ema50": 400.18,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 409.7,
+        "stop": 381.02,
+        "target": 499.14,
+        "riskPct": 0.07,
+        "rewardPct": 0.2183,
+        "rr": 3.1
+      },
+      "rsPercentile": 0.0139,
+      "return60dPct": 0.0107,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-AXON/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 1.2493,
+        "prePoleSlope": -0.2642
       },
       "rankChange": null
     },
@@ -1673,7 +1875,7 @@
         "rewardPct": 0.2814,
         "rr": 7.9
       },
-      "rsPercentile": 0.5068,
+      "rsPercentile": 0.4861,
       "return60dPct": 0.2362,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-GXO/",
       "base": {
@@ -1681,7 +1883,7 @@
         "baseRange": 0.2561,
         "prePoleSlope": -0.0855
       },
-      "rankChange": 33
+      "rankChange": -2
     },
     {
       "ticker": "WING",
@@ -1741,7 +1943,7 @@
         "rewardPct": 0.481,
         "rr": 11.6
       },
-      "rsPercentile": 0.8904,
+      "rsPercentile": 0.8889,
       "return60dPct": 0.4383,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-WING/",
       "base": {
@@ -1749,7 +1951,7 @@
         "baseRange": 0.8757,
         "prePoleSlope": -0.2069
       },
-      "rankChange": 12
+      "rankChange": -2
     },
     {
       "ticker": "IBM",
@@ -1809,7 +2011,7 @@
         "rewardPct": 0.2505,
         "rr": 5.3
       },
-      "rsPercentile": 0.589,
+      "rsPercentile": 0.5833,
       "return60dPct": 0.2618,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-IBM/",
       "base": {
@@ -1817,7 +2019,7 @@
         "baseRange": 0.3046,
         "prePoleSlope": -0.0022
       },
-      "rankChange": 32
+      "rankChange": -2
     },
     {
       "ticker": "NXST",
@@ -1877,7 +2079,7 @@
         "rewardPct": 0.403,
         "rr": 9.8
       },
-      "rsPercentile": 0.7945,
+      "rsPercentile": 0.7917,
       "return60dPct": 0.3486,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-NXST/",
       "base": {
@@ -1885,7 +2087,7 @@
         "baseRange": 0.2989,
         "prePoleSlope": -0.0897
       },
-      "rankChange": 32
+      "rankChange": -2
     },
     {
       "ticker": "VCEL",
@@ -1945,7 +2147,7 @@
         "rewardPct": 0.2707,
         "rr": 3.9
       },
-      "rsPercentile": 0.9452,
+      "rsPercentile": 0.9444,
       "return60dPct": 0.5493,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-VCEL/",
       "base": {
@@ -1953,81 +2155,13 @@
         "baseRange": 0.4886,
         "prePoleSlope": -0.0265
       },
-      "rankChange": 12
-    },
-    {
-      "ticker": "ARLO",
-      "name": "Arlo Technologies, Inc.",
-      "exchange": "NYSE",
-      "price": 14.72,
-      "setupType": "first-stage",
-      "score": 62,
-      "subscores": {
-        "pole": 18.5,
-        "flag": 25,
-        "base": 18,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 7.5,
-        "poleVelocity": 7,
-        "poleVolume": 4,
-        "flagContraction": 15,
-        "flagEntry": 5,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 2,
-        "basePoleRatio": 1,
-        "ctxMarket": 0
-      },
-      "stage": "forming",
-      "daysInFlag": 6,
-      "pattern": {
-        "polePct": 0.249,
-        "poleDays": 15,
-        "poleStartDate": "2026-11-30",
-        "poleStartPrice": 12.49,
-        "recentHigh": 15.6,
-        "recentHighDate": "2026-12-21",
-        "pullbackPct": 0.0564,
-        "flagLow": 14.34,
-        "flagHigh": null,
-        "volumeContraction": 0.37,
-        "poleVolumeRatio": 2.47,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0327,
-        "direction": "flat",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 14.57,
-        "ema20": 14.25,
-        "ema50": 13.7,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 14.25,
-        "stop": 13.26,
-        "target": 17.8,
-        "riskPct": 0.07,
-        "rewardPct": 0.249,
-        "rr": 3.6
-      },
-      "rsPercentile": 0.3151,
-      "return60dPct": 0.1692,
-      "chartUrl": "https://www.tradingview.com/symbols/NYSE-ARLO/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.4294,
-        "prePoleSlope": -0.0534
-      },
-      "rankChange": 2
+      "rankChange": -2
     },
     {
       "ticker": "FCN",
       "name": "FTI Consulting, Inc.",
       "exchange": "NYSE",
-      "price": 204.74,
+      "price": 203.92,
       "setupType": "first-stage",
       "score": 62,
       "subscores": {
@@ -2049,7 +2183,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.4423,
         "poleDays": 30,
@@ -2057,39 +2191,39 @@
         "poleStartPrice": 150.95,
         "recentHigh": 217.72,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0596,
-        "flagLow": 202.67,
+        "pullbackPct": 0.0634,
+        "flagLow": 201.24,
         "flagHigh": null,
-        "volumeContraction": 0.65,
+        "volumeContraction": 0.64,
         "poleVolumeRatio": 3.03,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0081,
+        "distAbove20Ema": -0.0109,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 206.63,
-        "ema20": 206.41,
-        "ema50": 195.85,
+        "ema10": 206.14,
+        "ema20": 206.17,
+        "ema50": 196.16,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 206.41,
-        "stop": 200.64,
-        "target": 297.71,
-        "riskPct": 0.0279,
+        "entry": 206.17,
+        "stop": 199.23,
+        "target": 297.37,
+        "riskPct": 0.0337,
         "rewardPct": 0.4423,
-        "rr": 15.8
+        "rr": 13.1
       },
-      "rsPercentile": 0.9178,
-      "return60dPct": 0.4834,
+      "rsPercentile": 0.9167,
+      "return60dPct": 0.4819,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-FCN/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.3553,
         "prePoleSlope": -0.0821
       },
-      "rankChange": 3
+      "rankChange": -1
     },
     {
       "ticker": "TFX",
@@ -2149,7 +2283,7 @@
         "rewardPct": 0.309,
         "rr": 8.6
       },
-      "rsPercentile": 0.6438,
+      "rsPercentile": 0.6389,
       "return60dPct": 0.273,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-TFX/",
       "base": {
@@ -2157,13 +2291,13 @@
         "baseRange": 0.2256,
         "prePoleSlope": -0.0063
       },
-      "rankChange": 4
+      "rankChange": -1
     },
     {
       "ticker": "EW",
       "name": "Edwards Lifesciences Corporation",
       "exchange": "NYSE",
-      "price": 104.26,
+      "price": 103.63,
       "setupType": "first-stage",
       "score": 61,
       "subscores": {
@@ -2185,7 +2319,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2394,
         "poleDays": 23,
@@ -2193,39 +2327,39 @@
         "poleStartPrice": 87.9,
         "recentHigh": 108.94,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.043,
-        "flagLow": 103.91,
+        "pullbackPct": 0.0487,
+        "flagLow": 102.92,
         "flagHigh": null,
-        "volumeContraction": 0.69,
+        "volumeContraction": 0.67,
         "poleVolumeRatio": 3.58,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0095,
+        "distAbove20Ema": -0.014,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 105.45,
-        "ema20": 105.26,
-        "ema50": 101.96,
+        "ema10": 105.12,
+        "ema20": 105.1,
+        "ema50": 102.03,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 105.26,
-        "stop": 102.87,
-        "target": 130.45,
-        "riskPct": 0.0227,
+        "entry": 105.1,
+        "stop": 102.03,
+        "target": 130.26,
+        "riskPct": 0.0293,
         "rewardPct": 0.2394,
-        "rr": 10.6
+        "rr": 8.2
       },
-      "rsPercentile": 0.3836,
-      "return60dPct": 0.1952,
+      "rsPercentile": 0.3611,
+      "return60dPct": 0.1983,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-EW/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.1864,
         "prePoleSlope": 0.0164
       },
-      "rankChange": 29
+      "rankChange": -1
     },
     {
       "ticker": "MIR",
@@ -2285,7 +2419,7 @@
         "rewardPct": 0.2856,
         "rr": 4.1
       },
-      "rsPercentile": 0.411,
+      "rsPercentile": 0.3472,
       "return60dPct": 0.1967,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-MIR/",
       "base": {
@@ -2293,7 +2427,7 @@
         "baseRange": 0.401,
         "prePoleSlope": 0.0467
       },
-      "rankChange": 15
+      "rankChange": -1
     },
     {
       "ticker": "MRCY",
@@ -2353,7 +2487,7 @@
         "rewardPct": 0.207,
         "rr": 8.9
       },
-      "rsPercentile": 0.0411,
+      "rsPercentile": 0.0417,
       "return60dPct": 0.0435,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-MRCY/",
       "base": {
@@ -2361,7 +2495,7 @@
         "baseRange": 0.7924,
         "prePoleSlope": -0.1864
       },
-      "rankChange": -9
+      "rankChange": -1
     },
     {
       "ticker": "TKO",
@@ -2421,7 +2555,7 @@
         "rewardPct": 0.2387,
         "rr": 3.4
       },
-      "rsPercentile": 0.5479,
+      "rsPercentile": 0.5417,
       "return60dPct": 0.2474,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-TKO/",
       "base": {
@@ -2429,7 +2563,7 @@
         "baseRange": 0.1934,
         "prePoleSlope": -0.0283
       },
-      "rankChange": null
+      "rankChange": -1
     },
     {
       "ticker": "TRUP",
@@ -2489,7 +2623,7 @@
         "rewardPct": 0.2417,
         "rr": 3.5
       },
-      "rsPercentile": 0.9589,
+      "rsPercentile": 0.9583,
       "return60dPct": 0.566,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-TRUP/",
       "base": {
@@ -2497,75 +2631,7 @@
         "baseRange": 0.7628,
         "prePoleSlope": 0.0965
       },
-      "rankChange": 26
-    },
-    {
-      "ticker": "CAR",
-      "name": "Avis Budget Group, Inc.",
-      "exchange": "NASDAQ",
-      "price": 140.5,
-      "setupType": "first-stage",
-      "score": 60,
-      "subscores": {
-        "pole": 21.5,
-        "flag": 20,
-        "base": 18,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 10.5,
-        "poleVelocity": 7,
-        "poleVolume": 4,
-        "flagContraction": 5,
-        "flagEntry": 10,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 2,
-        "basePoleRatio": 1,
-        "ctxMarket": 0
-      },
-      "stage": "late",
-      "daysInFlag": 20,
-      "pattern": {
-        "polePct": 0.3503,
-        "poleDays": 18,
-        "poleStartDate": "2026-11-04",
-        "poleStartPrice": 110.74,
-        "recentHigh": 149.53,
-        "recentHighDate": "2026-12-01",
-        "pullbackPct": 0.0604,
-        "flagLow": 128.52,
-        "flagHigh": null,
-        "volumeContraction": 0.99,
-        "poleVolumeRatio": 2.31,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0127,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 140.89,
-        "ema20": 138.74,
-        "ema50": 132.51,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 138.74,
-        "stop": 132.51,
-        "target": 187.34,
-        "riskPct": 0.0449,
-        "rewardPct": 0.3503,
-        "rr": 7.8
-      },
-      "rsPercentile": 0.6849,
-      "return60dPct": 0.3012,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CAR/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.7587,
-        "prePoleSlope": -0.2788
-      },
-      "rankChange": 1
+      "rankChange": -1
     },
     {
       "ticker": "VSTS",
@@ -2625,7 +2691,7 @@
         "rewardPct": 0.2839,
         "rr": 8.6
       },
-      "rsPercentile": 0.274,
+      "rsPercentile": 0.2639,
       "return60dPct": 0.1638,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-VSTS/",
       "base": {
@@ -2633,13 +2699,13 @@
         "baseRange": 0.3426,
         "prePoleSlope": 0.0538
       },
-      "rankChange": -2
+      "rankChange": 0
     },
     {
       "ticker": "AAON",
       "name": "AAON, Inc.",
       "exchange": "NASDAQ",
-      "price": 83.62,
+      "price": 82.03,
       "setupType": "first-stage",
       "score": 59,
       "subscores": {
@@ -2660,8 +2726,8 @@
         "basePoleRatio": 1,
         "ctxMarket": 0
       },
-      "stage": "prime",
-      "daysInFlag": 14,
+      "stage": "late",
+      "daysInFlag": 15,
       "pattern": {
         "polePct": 0.2456,
         "poleDays": 3,
@@ -2669,59 +2735,59 @@
         "poleStartPrice": 74.6,
         "recentHigh": 92.92,
         "recentHighDate": "2026-12-09",
-        "pullbackPct": 0.1001,
-        "flagLow": 81.36,
+        "pullbackPct": 0.1172,
+        "flagLow": 80.91,
         "flagHigh": null,
-        "volumeContraction": 0.42,
+        "volumeContraction": 0.41,
         "poleVolumeRatio": 1.87,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0104,
+        "distAbove20Ema": -0.0265,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 85.75,
-        "ema20": 84.5,
+        "ema10": 85.07,
+        "ema20": 84.26,
         "ema50": 81.88,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 84.5,
+        "entry": 84.26,
         "stop": 81.88,
-        "target": 105.25,
-        "riskPct": 0.031,
+        "target": 104.96,
+        "riskPct": 0.0282,
         "rewardPct": 0.2456,
-        "rr": 7.9
+        "rr": 8.7
       },
       "rsPercentile": 0,
-      "return60dPct": -0.0087,
+      "return60dPct": -0.0686,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-AAON/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.8361,
         "prePoleSlope": -0.1446
       },
-      "rankChange": -16
+      "rankChange": 0
     },
     {
-      "ticker": "AHCO",
-      "name": "AdaptHealth Corp.",
-      "exchange": "NCM",
-      "price": 7.64,
+      "ticker": "ACHC",
+      "name": "Acadia Healthcare Company, Inc.",
+      "exchange": "NASDAQ",
+      "price": 35.22,
       "setupType": "first-stage",
       "score": 59,
       "subscores": {
-        "pole": 15.7,
-        "flag": 25,
+        "pole": 18.7,
+        "flag": 22,
         "base": 18,
         "context": 0
       },
       "breakdown": {
-        "poleMagnitude": 7.7,
+        "poleMagnitude": 9.7,
         "poleVelocity": 4,
-        "poleVolume": 4,
-        "flagContraction": 10,
-        "flagEntry": 10,
+        "poleVolume": 5,
+        "flagContraction": 15,
+        "flagEntry": 2,
         "flagPullback": 5,
         "baseLength": 15,
         "baseTightness": 2,
@@ -2729,45 +2795,45 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
-        "polePct": 0.2563,
-        "poleDays": 21,
-        "poleStartDate": "2026-11-04",
-        "poleStartPrice": 6.36,
-        "recentHigh": 7.99,
+        "polePct": 0.3229,
+        "poleDays": 24,
+        "poleStartDate": "2026-10-30",
+        "poleStartPrice": 29.02,
+        "recentHigh": 38.39,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0438,
-        "flagLow": 7.05,
+        "pullbackPct": 0.0826,
+        "flagLow": 32.42,
         "flagHigh": null,
-        "volumeContraction": 0.58,
-        "poleVolumeRatio": 2.45,
+        "volumeContraction": 0.48,
+        "poleVolumeRatio": 3.66,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0071,
+        "distAbove20Ema": -0.0114,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 7.67,
-        "ema20": 7.59,
-        "ema50": 7.31,
+        "ema10": 35.86,
+        "ema20": 35.63,
+        "ema50": 34.54,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 7.59,
-        "stop": 7.31,
-        "target": 9.53,
-        "riskPct": 0.0363,
-        "rewardPct": 0.2563,
-        "rr": 7.1
+        "entry": 35.63,
+        "stop": 34.54,
+        "target": 47.13,
+        "riskPct": 0.0306,
+        "rewardPct": 0.3229,
+        "rr": 10.5
       },
-      "rsPercentile": 0.7671,
-      "return60dPct": 0.331,
-      "chartUrl": "https://www.tradingview.com/symbols/NCM-AHCO/",
+      "rsPercentile": 0.4167,
+      "return60dPct": 0.2128,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-ACHC/",
       "base": {
         "baseDays": 90,
-        "baseRange": 1.2457,
-        "prePoleSlope": -0.3426
+        "baseRange": 0.4911,
+        "prePoleSlope": 0.0038
       },
       "rankChange": null
     },
@@ -2829,7 +2895,7 @@
         "rewardPct": 0.2809,
         "rr": 9.3
       },
-      "rsPercentile": 0.6164,
+      "rsPercentile": 0.625,
       "return60dPct": 0.2665,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-LIVN/",
       "base": {
@@ -2837,13 +2903,13 @@
         "baseRange": 0.1572,
         "prePoleSlope": 0.0025
       },
-      "rankChange": -17
+      "rankChange": 0
     },
     {
       "ticker": "BMRN",
       "name": "BioMarin Pharmaceutical Inc.",
       "exchange": "NASDAQ",
-      "price": 63.71,
+      "price": 63.79,
       "setupType": "first-stage",
       "score": 58,
       "subscores": {
@@ -2865,7 +2931,7 @@
         "ctxMarket": 0
       },
       "stage": "prime",
-      "daysInFlag": 11,
+      "daysInFlag": 12,
       "pattern": {
         "polePct": 0.2166,
         "poleDays": 18,
@@ -2873,45 +2939,45 @@
         "poleStartPrice": 57.33,
         "recentHigh": 69.75,
         "recentHighDate": "2026-12-14",
-        "pullbackPct": 0.0866,
+        "pullbackPct": 0.0854,
         "flagLow": 62.72,
         "flagHigh": null,
-        "volumeContraction": 0.56,
+        "volumeContraction": 0.54,
         "poleVolumeRatio": 2.87,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0109,
+        "distAbove20Ema": -0.0087,
         "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 64.34,
-        "ema20": 64.41,
-        "ema50": 62.94,
+        "ema10": 64.24,
+        "ema20": 64.35,
+        "ema50": 62.97,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 64.41,
-        "stop": 62.94,
-        "target": 78.36,
-        "riskPct": 0.0229,
+        "entry": 64.35,
+        "stop": 62.97,
+        "target": 78.29,
+        "riskPct": 0.0215,
         "rewardPct": 0.2166,
-        "rr": 9.5
+        "rr": 10.1
       },
-      "rsPercentile": 0.0959,
-      "return60dPct": 0.1072,
+      "rsPercentile": 0.1944,
+      "return60dPct": 0.1346,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-BMRN/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.365,
         "prePoleSlope": -0.058
       },
-      "rankChange": -1
+      "rankChange": 0
     },
     {
       "ticker": "GEO",
       "name": "The GEO Group, Inc.",
       "exchange": "NYSE",
-      "price": 32.4,
+      "price": 32.32,
       "setupType": "first-stage",
       "score": 58,
       "subscores": {
@@ -2933,7 +2999,7 @@
         "ctxMarket": 0
       },
       "stage": "prime",
-      "daysInFlag": 8,
+      "daysInFlag": 9,
       "pattern": {
         "polePct": 0.2275,
         "poleDays": 15,
@@ -2941,39 +3007,39 @@
         "poleStartPrice": 28.66,
         "recentHigh": 35.18,
         "recentHighDate": "2026-12-17",
-        "pullbackPct": 0.079,
+        "pullbackPct": 0.0813,
         "flagLow": 32.14,
         "flagHigh": null,
-        "volumeContraction": 0.63,
+        "volumeContraction": 0.61,
         "poleVolumeRatio": 4.39,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0246,
+        "distAbove20Ema": -0.0245,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 33.42,
-        "ema20": 33.22,
+        "ema10": 33.22,
+        "ema20": 33.13,
         "ema50": 32.16,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 33.22,
+        "entry": 33.13,
         "stop": 32.16,
-        "target": 40.77,
-        "riskPct": 0.0318,
+        "target": 40.67,
+        "riskPct": 0.0291,
         "rewardPct": 0.2275,
-        "rr": 7.1
+        "rr": 7.8
       },
-      "rsPercentile": 0.0137,
-      "return60dPct": 0.0019,
+      "rsPercentile": 0.0694,
+      "return60dPct": 0.0795,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-GEO/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.3612,
         "prePoleSlope": 0.0006
       },
-      "rankChange": -15
+      "rankChange": 0
     },
     {
       "ticker": "TPC",
@@ -3033,7 +3099,7 @@
         "rewardPct": 0.2245,
         "rr": 3.2
       },
-      "rsPercentile": 0.1644,
+      "rsPercentile": 0.125,
       "return60dPct": 0.1197,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-TPC/",
       "base": {
@@ -3041,7 +3107,7 @@
         "baseRange": 0.3675,
         "prePoleSlope": 0.0134
       },
-      "rankChange": null
+      "rankChange": 0
     },
     {
       "ticker": "SPHR",
@@ -3101,7 +3167,7 @@
         "rewardPct": 0.2485,
         "rr": 7.8
       },
-      "rsPercentile": 0.726,
+      "rsPercentile": 0.7361,
       "return60dPct": 0.3204,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-SPHR/",
       "base": {
@@ -3109,7 +3175,7 @@
         "baseRange": 0.8483,
         "prePoleSlope": -0.188
       },
-      "rankChange": 18
+      "rankChange": 0
     },
     {
       "ticker": "UPS",
@@ -3169,7 +3235,7 @@
         "rewardPct": 0.2256,
         "rr": 9.7
       },
-      "rsPercentile": 0.4795,
+      "rsPercentile": 0.4583,
       "return60dPct": 0.2249,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-UPS/",
       "base": {
@@ -3177,13 +3243,13 @@
         "baseRange": 0.2934,
         "prePoleSlope": -0.0938
       },
-      "rankChange": 26
+      "rankChange": 0
     },
     {
       "ticker": "ACM",
       "name": "AECOM",
       "exchange": "NYSE",
-      "price": 79.7,
+      "price": 79,
       "setupType": "first-stage",
       "score": 56,
       "subscores": {
@@ -3205,7 +3271,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 15,
+      "daysInFlag": 16,
       "pattern": {
         "polePct": 0.4208,
         "poleDays": 28,
@@ -3213,45 +3279,45 @@
         "poleStartPrice": 61.19,
         "recentHigh": 86.94,
         "recentHighDate": "2026-12-08",
-        "pullbackPct": 0.0833,
-        "flagLow": 79.23,
+        "pullbackPct": 0.0913,
+        "flagLow": 78.42,
         "flagHigh": null,
-        "volumeContraction": 0.76,
+        "volumeContraction": 0.73,
         "poleVolumeRatio": 2.38,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0163,
+        "distAbove20Ema": -0.0226,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 81.16,
-        "ema20": 81.02,
-        "ema50": 76.92,
+        "ema10": 80.77,
+        "ema20": 80.83,
+        "ema50": 77,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 81.02,
-        "stop": 78.44,
-        "target": 115.12,
-        "riskPct": 0.0319,
+        "entry": 80.83,
+        "stop": 77.64,
+        "target": 114.85,
+        "riskPct": 0.0395,
         "rewardPct": 0.4208,
-        "rr": 13.2
+        "rr": 10.6
       },
-      "rsPercentile": 0.7808,
-      "return60dPct": 0.3337,
+      "rsPercentile": 0.7083,
+      "return60dPct": 0.3132,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-ACM/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.3628,
         "prePoleSlope": -0.1354
       },
-      "rankChange": 4
+      "rankChange": 0
     },
     {
       "ticker": "DD",
       "name": "DuPont de Nemours, Inc.",
       "exchange": "NYSE",
-      "price": 151.81,
+      "price": 150.28,
       "setupType": "first-stage",
       "score": 56,
       "subscores": {
@@ -3273,7 +3339,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.239,
         "poleDays": 30,
@@ -3281,39 +3347,39 @@
         "poleStartPrice": 131.23,
         "recentHigh": 162.6,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0664,
+        "pullbackPct": 0.0758,
         "flagLow": 147.35,
         "flagHigh": null,
-        "volumeContraction": 0.78,
+        "volumeContraction": 0.76,
         "poleVolumeRatio": 3.22,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0038,
-        "direction": "flat",
+        "distAbove20Ema": -0.0126,
+        "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 152.3,
-        "ema20": 152.39,
-        "ema50": 149.19,
+        "ema10": 151.93,
+        "ema20": 152.19,
+        "ema50": 149.23,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 152.39,
-        "stop": 149.19,
-        "target": 188.82,
-        "riskPct": 0.021,
+        "entry": 152.19,
+        "stop": 141.54,
+        "target": 188.57,
+        "riskPct": 0.07,
         "rewardPct": 0.239,
-        "rr": 11.4
+        "rr": 3.4
       },
-      "rsPercentile": 0.2192,
-      "return60dPct": 0.1616,
+      "rsPercentile": 0.1528,
+      "return60dPct": 0.1276,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-DD/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.2168,
         "prePoleSlope": -0.0463
       },
-      "rankChange": -21
+      "rankChange": 0
     },
     {
       "ticker": "PI",
@@ -3373,7 +3439,7 @@
         "rewardPct": 0.3272,
         "rr": 9.1
       },
-      "rsPercentile": 0.0274,
+      "rsPercentile": 0.0278,
       "return60dPct": 0.0401,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-PI/",
       "base": {
@@ -3381,7 +3447,7 @@
         "baseRange": 0.6113,
         "prePoleSlope": 0.0766
       },
-      "rankChange": -15
+      "rankChange": 0
     },
     {
       "ticker": "SIRI",
@@ -3441,7 +3507,7 @@
         "rewardPct": 0.2656,
         "rr": 8.3
       },
-      "rsPercentile": 0.5616,
+      "rsPercentile": 0.5556,
       "return60dPct": 0.2557,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-SIRI/",
       "base": {
@@ -3449,143 +3515,7 @@
         "baseRange": 0.2904,
         "prePoleSlope": -0.0637
       },
-      "rankChange": 17
-    },
-    {
-      "ticker": "CELH",
-      "name": "Celsius Holdings, Inc.",
-      "exchange": "NCM",
-      "price": 32.68,
-      "setupType": "first-stage",
-      "score": 55,
-      "subscores": {
-        "pole": 20.3,
-        "flag": 17,
-        "base": 18,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 8.3,
-        "poleVelocity": 7,
-        "poleVolume": 5,
-        "flagContraction": 10,
-        "flagEntry": 2,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 2,
-        "basePoleRatio": 1,
-        "ctxMarket": 0
-      },
-      "stage": "prime",
-      "daysInFlag": 11,
-      "pattern": {
-        "polePct": 0.2766,
-        "poleDays": 11,
-        "poleStartDate": "2026-11-27",
-        "poleStartPrice": 29.14,
-        "recentHigh": 37.2,
-        "recentHighDate": "2026-12-14",
-        "pullbackPct": 0.1215,
-        "flagLow": 32.56,
-        "flagHigh": null,
-        "volumeContraction": 0.61,
-        "poleVolumeRatio": 2.91,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0307,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 33.89,
-        "ema20": 33.71,
-        "ema50": 32.38,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 33.71,
-        "stop": 32.38,
-        "target": 43.04,
-        "riskPct": 0.0396,
-        "rewardPct": 0.2766,
-        "rr": 7
-      },
-      "rsPercentile": 0.3699,
-      "return60dPct": 0.1875,
-      "chartUrl": "https://www.tradingview.com/symbols/NCM-CELH/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.5344,
-        "prePoleSlope": -0.0312
-      },
-      "rankChange": 5
-    },
-    {
-      "ticker": "FTV",
-      "name": "Fortive Corporation",
-      "exchange": "NYSE",
-      "price": 64.19,
-      "setupType": "first-stage",
-      "score": 55,
-      "subscores": {
-        "pole": 15.1,
-        "flag": 12,
-        "base": 28,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 6.1,
-        "poleVelocity": 4,
-        "poleVolume": 5,
-        "flagContraction": 5,
-        "flagEntry": 2,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 11,
-        "basePoleRatio": 2,
-        "ctxMarket": 0
-      },
-      "stage": "late",
-      "daysInFlag": 17,
-      "pattern": {
-        "polePct": 0.2017,
-        "poleDays": 30,
-        "poleStartDate": "2026-10-22",
-        "poleStartPrice": 57.32,
-        "recentHigh": 68.88,
-        "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0681,
-        "flagLow": 61.52,
-        "flagHigh": null,
-        "volumeContraction": 0.78,
-        "poleVolumeRatio": 3.02,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0093,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 64.58,
-        "ema20": 64.79,
-        "ema50": 64.13,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 64.79,
-        "stop": 60.26,
-        "target": 77.86,
-        "riskPct": 0.07,
-        "rewardPct": 0.2017,
-        "rr": 2.9
-      },
-      "rsPercentile": 0.1507,
-      "return60dPct": 0.1187,
-      "chartUrl": "https://www.tradingview.com/symbols/NYSE-FTV/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.1926,
-        "prePoleSlope": -0.0521
-      },
-      "rankChange": -23
+      "rankChange": 0
     },
     {
       "ticker": "KD",
@@ -3645,7 +3575,7 @@
         "rewardPct": 0.251,
         "rr": 4.8
       },
-      "rsPercentile": 0.9315,
+      "rsPercentile": 0.9306,
       "return60dPct": 0.507,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-KD/",
       "base": {
@@ -3653,7 +3583,7 @@
         "baseRange": 0.42,
         "prePoleSlope": 0.0304
       },
-      "rankChange": 20
+      "rankChange": 2
     },
     {
       "ticker": "UNFI",
@@ -3713,7 +3643,7 @@
         "rewardPct": 0.2424,
         "rr": 7.5
       },
-      "rsPercentile": 0.3562,
+      "rsPercentile": 0.3056,
       "return60dPct": 0.1829,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-UNFI/",
       "base": {
@@ -3721,7 +3651,7 @@
         "baseRange": 0.2569,
         "prePoleSlope": 0.0099
       },
-      "rankChange": -24
+      "rankChange": 2
     },
     {
       "ticker": "ICE",
@@ -3781,7 +3711,7 @@
         "rewardPct": 0.2018,
         "rr": 7.5
       },
-      "rsPercentile": 0.3288,
+      "rsPercentile": 0.2778,
       "return60dPct": 0.1709,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-ICE/",
       "base": {
@@ -3789,7 +3719,7 @@
         "baseRange": 0.3522,
         "prePoleSlope": 0.0808
       },
-      "rankChange": 25
+      "rankChange": 2
     },
     {
       "ticker": "LOAR",
@@ -3849,7 +3779,7 @@
         "rewardPct": 0.2221,
         "rr": 6.2
       },
-      "rsPercentile": 0.5205,
+      "rsPercentile": 0.5,
       "return60dPct": 0.2369,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-LOAR/",
       "base": {
@@ -3857,7 +3787,7 @@
         "baseRange": 0.3646,
         "prePoleSlope": -0.0526
       },
-      "rankChange": null
+      "rankChange": 2
     },
     {
       "ticker": "VNT",
@@ -3917,7 +3847,7 @@
         "rewardPct": 0.4157,
         "rr": 9.3
       },
-      "rsPercentile": 0.7123,
+      "rsPercentile": 0.7222,
       "return60dPct": 0.32,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-VNT/",
       "base": {
@@ -3925,7 +3855,75 @@
         "baseRange": 0.3158,
         "prePoleSlope": 0.0606
       },
-      "rankChange": -7
+      "rankChange": 2
+    },
+    {
+      "ticker": "AHCO",
+      "name": "AdaptHealth Corp.",
+      "exchange": "NCM",
+      "price": 7.4,
+      "setupType": "first-stage",
+      "score": 51,
+      "subscores": {
+        "pole": 15.7,
+        "flag": 17,
+        "base": 18,
+        "context": 0
+      },
+      "breakdown": {
+        "poleMagnitude": 7.7,
+        "poleVelocity": 4,
+        "poleVolume": 4,
+        "flagContraction": 10,
+        "flagEntry": 2,
+        "flagPullback": 5,
+        "baseLength": 15,
+        "baseTightness": 2,
+        "basePoleRatio": 1,
+        "ctxMarket": 0
+      },
+      "stage": "late",
+      "daysInFlag": 18,
+      "pattern": {
+        "polePct": 0.2563,
+        "poleDays": 21,
+        "poleStartDate": "2026-11-04",
+        "poleStartPrice": 6.36,
+        "recentHigh": 7.99,
+        "recentHighDate": "2026-12-04",
+        "pullbackPct": 0.0738,
+        "flagLow": 7.05,
+        "flagHigh": null,
+        "volumeContraction": 0.57,
+        "poleVolumeRatio": 2.45,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": -0.0223,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 7.62,
+        "ema20": 7.57,
+        "ema50": 7.31,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 7.57,
+        "stop": 7.31,
+        "target": 9.51,
+        "riskPct": 0.0335,
+        "rewardPct": 0.2563,
+        "rr": 7.6
+      },
+      "rsPercentile": 0.6528,
+      "return60dPct": 0.2825,
+      "chartUrl": "https://www.tradingview.com/symbols/NCM-AHCO/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 1.2457,
+        "prePoleSlope": -0.3426
+      },
+      "rankChange": -16
     },
     {
       "ticker": "PRVA",
@@ -3985,7 +3983,7 @@
         "rewardPct": 0.2366,
         "rr": 6.2
       },
-      "rsPercentile": 0.6027,
+      "rsPercentile": 0.5972,
       "return60dPct": 0.2618,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-PRVA/",
       "base": {
@@ -3993,7 +3991,7 @@
         "baseRange": 0.5237,
         "prePoleSlope": -0.1064
       },
-      "rankChange": 8
+      "rankChange": 1
     },
     {
       "ticker": "TGTX",
@@ -4053,7 +4051,7 @@
         "rewardPct": 0.3835,
         "rr": 14.1
       },
-      "rsPercentile": 0.5342,
+      "rsPercentile": 0.5278,
       "return60dPct": 0.2456,
       "chartUrl": "https://www.tradingview.com/symbols/NCM-TGTX/",
       "base": {
@@ -4061,13 +4059,13 @@
         "baseRange": 0.3072,
         "prePoleSlope": 0.0735
       },
-      "rankChange": 9
+      "rankChange": 1
     },
     {
       "ticker": "GEHC",
       "name": "GE HealthCare Technologies Inc.",
       "exchange": "NASDAQ",
-      "price": 79.27,
+      "price": 79.07,
       "setupType": "first-stage",
       "score": 50,
       "subscores": {
@@ -4089,7 +4087,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2309,
         "poleDays": 30,
@@ -4097,39 +4095,39 @@
         "poleStartPrice": 69.31,
         "recentHigh": 85.32,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0709,
+        "pullbackPct": 0.0732,
         "flagLow": 75.06,
         "flagHigh": null,
-        "volumeContraction": 0.8,
+        "volumeContraction": 0.79,
         "poleVolumeRatio": 2.96,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0026,
-        "direction": "flat",
+        "distAbove20Ema": -0.0046,
+        "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 79.23,
-        "ema20": 79.47,
-        "ema50": 78.23,
+        "ema10": 79.2,
+        "ema20": 79.44,
+        "ema50": 78.27,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 79.47,
-        "stop": 73.91,
-        "target": 97.83,
+        "entry": 79.44,
+        "stop": 73.88,
+        "target": 97.78,
         "riskPct": 0.07,
         "rewardPct": 0.2309,
         "rr": 3.3
       },
-      "rsPercentile": 0.4521,
-      "return60dPct": 0.2058,
+      "rsPercentile": 0.4444,
+      "return60dPct": 0.2208,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-GEHC/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.2615,
         "prePoleSlope": 0.0474
       },
-      "rankChange": -18
+      "rankChange": 1
     },
     {
       "ticker": "ITRI",
@@ -4189,7 +4187,7 @@
         "rewardPct": 0.2503,
         "rr": 3.6
       },
-      "rsPercentile": 0.1233,
+      "rsPercentile": 0.0972,
       "return60dPct": 0.1127,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-ITRI/",
       "base": {
@@ -4197,7 +4195,7 @@
         "baseRange": 0.3615,
         "prePoleSlope": 0.0227
       },
-      "rankChange": -18
+      "rankChange": 1
     },
     {
       "ticker": "OMC",
@@ -4257,7 +4255,7 @@
         "rewardPct": 0.2358,
         "rr": 10.6
       },
-      "rsPercentile": 0.3973,
+      "rsPercentile": 0.3333,
       "return60dPct": 0.196,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-OMC/",
       "base": {
@@ -4265,7 +4263,7 @@
         "baseRange": 0.2524,
         "prePoleSlope": 0.009
       },
-      "rankChange": 15
+      "rankChange": 1
     },
     {
       "ticker": "UPBD",
@@ -4325,7 +4323,7 @@
         "rewardPct": 0.4772,
         "rr": 15
       },
-      "rsPercentile": 0.9863,
+      "rsPercentile": 0.9861,
       "return60dPct": 0.9564,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-UPBD/",
       "base": {
@@ -4333,7 +4331,7 @@
         "baseRange": 0.5481,
         "prePoleSlope": -0.0995
       },
-      "rankChange": 7
+      "rankChange": 1
     },
     {
       "ticker": "WD",
@@ -4393,7 +4391,7 @@
         "rewardPct": 0.3203,
         "rr": 4.6
       },
-      "rsPercentile": 0.8219,
+      "rsPercentile": 0.8194,
       "return60dPct": 0.3675,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-WD/",
       "base": {
@@ -4401,73 +4399,73 @@
         "baseRange": 0.6771,
         "prePoleSlope": -0.1989
       },
-      "rankChange": null
+      "rankChange": 1
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets, Inc.",
-      "exchange": "BTS",
-      "price": 382.36,
+      "ticker": "CMCSA",
+      "name": "Comcast Corporation",
+      "exchange": "NASDAQ",
+      "price": 27.28,
       "setupType": "first-stage",
       "score": 49,
       "subscores": {
-        "pole": 15.9,
-        "flag": 15,
-        "base": 18,
+        "pole": 12.8,
+        "flag": 14,
+        "base": 22,
         "context": 0
       },
       "breakdown": {
-        "poleMagnitude": 7.9,
+        "poleMagnitude": 6.8,
         "poleVelocity": 4,
-        "poleVolume": 4,
-        "flagContraction": 10,
-        "flagEntry": 2,
-        "flagPullback": 3,
+        "poleVolume": 2,
+        "flagContraction": 5,
+        "flagEntry": 8,
+        "flagPullback": 1,
         "baseLength": 15,
-        "baseTightness": 2,
+        "baseTightness": 6,
         "basePoleRatio": 1,
         "ctxMarket": 0
       },
-      "stage": "prime",
-      "daysInFlag": 14,
+      "stage": "late",
+      "daysInFlag": 15,
       "pattern": {
-        "polePct": 0.2636,
-        "poleDays": 28,
-        "poleStartDate": "2026-10-29",
-        "poleStartPrice": 309.72,
-        "recentHigh": 391.37,
+        "polePct": 0.2252,
+        "poleDays": 27,
+        "poleStartDate": "2026-10-30",
+        "poleStartPrice": 22.6,
+        "recentHigh": 27.69,
         "recentHighDate": "2026-12-09",
-        "pullbackPct": 0.023,
-        "flagLow": 360.11,
+        "pullbackPct": 0.0148,
+        "flagLow": 24.94,
         "flagHigh": null,
-        "volumeContraction": 0.67,
-        "poleVolumeRatio": 2.07,
+        "volumeContraction": 0.91,
+        "poleVolumeRatio": 1.84,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0292,
-        "direction": "ascending",
+        "distAbove20Ema": 0.0283,
+        "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 375.01,
-        "ema20": 371.51,
-        "ema50": 355.73,
+        "ema10": 27.01,
+        "ema20": 26.53,
+        "ema50": 25.5,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 371.51,
-        "stop": 356.51,
-        "target": 469.45,
-        "riskPct": 0.0404,
-        "rewardPct": 0.2636,
-        "rr": 6.5
+        "entry": 26.53,
+        "stop": 25.5,
+        "target": 32.5,
+        "riskPct": 0.0388,
+        "rewardPct": 0.2252,
+        "rr": 5.8
       },
-      "rsPercentile": 0.8356,
-      "return60dPct": 0.378,
-      "chartUrl": "https://www.tradingview.com/symbols/BTS-CBOE/",
+      "rsPercentile": 0.6111,
+      "return60dPct": 0.2653,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CMCSA/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.5024,
-        "prePoleSlope": 0.0416
+        "baseRange": 0.3354,
+        "prePoleSlope": -0.0567
       },
       "rankChange": 6
     },
@@ -4529,7 +4527,7 @@
         "rewardPct": 0.2076,
         "rr": 3
       },
-      "rsPercentile": 0.2055,
+      "rsPercentile": 0.2222,
       "return60dPct": 0.1608,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-JLL/",
       "base": {
@@ -4537,75 +4535,7 @@
         "baseRange": 0.3747,
         "prePoleSlope": -0.0087
       },
-      "rankChange": -19
-    },
-    {
-      "ticker": "EYE",
-      "name": "National Vision Holdings, Inc.",
-      "exchange": "NASDAQ",
-      "price": 18.18,
-      "setupType": "first-stage",
-      "score": 48,
-      "subscores": {
-        "pole": 18.1,
-        "flag": 12,
-        "base": 18,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 6.1,
-        "poleVelocity": 10,
-        "poleVolume": 2,
-        "flagContraction": 5,
-        "flagEntry": 2,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 2,
-        "basePoleRatio": 1,
-        "ctxMarket": 0
-      },
-      "stage": "prime",
-      "daysInFlag": 11,
-      "pattern": {
-        "polePct": 0.2038,
-        "poleDays": 8,
-        "poleStartDate": "2026-12-02",
-        "poleStartPrice": 16.43,
-        "recentHigh": 19.78,
-        "recentHighDate": "2026-12-14",
-        "pullbackPct": 0.0809,
-        "flagLow": 16.75,
-        "flagHigh": null,
-        "volumeContraction": 0.82,
-        "poleVolumeRatio": 1.79,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0093,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 18.45,
-        "ema20": 18.35,
-        "ema50": 18.06,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 18.35,
-        "stop": 17.07,
-        "target": 22.09,
-        "riskPct": 0.07,
-        "rewardPct": 0.2038,
-        "rr": 2.9
-      },
-      "rsPercentile": 0.0822,
-      "return60dPct": 0.1005,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-EYE/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.6019,
-        "prePoleSlope": -0.0847
-      },
-      "rankChange": -15
+      "rankChange": 1
     },
     {
       "ticker": "RELY",
@@ -4665,7 +4595,7 @@
         "rewardPct": 0.2601,
         "rr": 3.7
       },
-      "rsPercentile": 0.2466,
+      "rsPercentile": 0.25,
       "return60dPct": 0.1629,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-RELY/",
       "base": {
@@ -4673,7 +4603,7 @@
         "baseRange": 0.4341,
         "prePoleSlope": -0.0614
       },
-      "rankChange": null
+      "rankChange": 2
     },
     {
       "ticker": "RYAN",
@@ -4733,7 +4663,7 @@
         "rewardPct": 0.2317,
         "rr": 3.3
       },
-      "rsPercentile": 0.4932,
+      "rsPercentile": 0.4722,
       "return60dPct": 0.2256,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-RYAN/",
       "base": {
@@ -4741,75 +4671,75 @@
         "baseRange": 0.4209,
         "prePoleSlope": 0.017
       },
-      "rankChange": -5
+      "rankChange": 2
     },
     {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation",
-      "exchange": "NASDAQ",
-      "price": 27.37,
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets, Inc.",
+      "exchange": "BTS",
+      "price": 384.87,
       "setupType": "first-stage",
-      "score": 46,
+      "score": 47,
       "subscores": {
-        "pole": 12.8,
-        "flag": 11,
-        "base": 22,
+        "pole": 15.9,
+        "flag": 13,
+        "base": 18,
         "context": 0
       },
       "breakdown": {
-        "poleMagnitude": 6.8,
+        "poleMagnitude": 7.9,
         "poleVelocity": 4,
-        "poleVolume": 2,
-        "flagContraction": 5,
-        "flagEntry": 5,
+        "poleVolume": 4,
+        "flagContraction": 10,
+        "flagEntry": 2,
         "flagPullback": 1,
         "baseLength": 15,
-        "baseTightness": 6,
+        "baseTightness": 2,
         "basePoleRatio": 1,
         "ctxMarket": 0
       },
-      "stage": "prime",
-      "daysInFlag": 14,
+      "stage": "late",
+      "daysInFlag": 15,
       "pattern": {
-        "polePct": 0.2252,
-        "poleDays": 27,
-        "poleStartDate": "2026-10-30",
-        "poleStartPrice": 22.6,
-        "recentHigh": 27.69,
+        "polePct": 0.2636,
+        "poleDays": 28,
+        "poleStartDate": "2026-10-29",
+        "poleStartPrice": 309.72,
+        "recentHigh": 391.37,
         "recentHighDate": "2026-12-09",
-        "pullbackPct": 0.0116,
-        "flagLow": 24.94,
+        "pullbackPct": 0.0166,
+        "flagLow": 360.11,
         "flagHigh": null,
-        "volumeContraction": 0.94,
-        "poleVolumeRatio": 1.84,
+        "volumeContraction": 0.66,
+        "poleVolumeRatio": 2.07,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0348,
-        "direction": "flat",
+        "distAbove20Ema": 0.0324,
+        "direction": "ascending",
         "atr14": null
       },
       "ema": {
-        "ema10": 26.95,
-        "ema20": 26.45,
-        "ema50": 25.43,
+        "ema10": 376.8,
+        "ema20": 372.78,
+        "ema50": 356.87,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 26.45,
-        "stop": 25.43,
-        "target": 32.41,
-        "riskPct": 0.0386,
-        "rewardPct": 0.2252,
-        "rr": 5.8
+        "entry": 372.78,
+        "stop": 356.87,
+        "target": 471.06,
+        "riskPct": 0.0427,
+        "rewardPct": 0.2636,
+        "rr": 6.2
       },
-      "rsPercentile": 0.6301,
-      "return60dPct": 0.2689,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CMCSA/",
+      "rsPercentile": 0.8472,
+      "return60dPct": 0.3834,
+      "chartUrl": "https://www.tradingview.com/symbols/BTS-CBOE/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.3354,
-        "prePoleSlope": -0.0567
+        "baseRange": 0.5024,
+        "prePoleSlope": 0.0416
       },
-      "rankChange": 12
+      "rankChange": -3
     },
     {
       "ticker": "ROIV",
@@ -4869,7 +4799,7 @@
         "rewardPct": 0.3397,
         "rr": 9.6
       },
-      "rsPercentile": 0.4247,
+      "rsPercentile": 0.375,
       "return60dPct": 0.2032,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-ROIV/",
       "base": {
@@ -4877,7 +4807,7 @@
         "baseRange": 0.3089,
         "prePoleSlope": 0.0817
       },
-      "rankChange": 7
+      "rankChange": 2
     },
     {
       "ticker": "SARO",
@@ -4937,7 +4867,7 @@
         "rewardPct": 0.3399,
         "rr": 8.6
       },
-      "rsPercentile": 0.7397,
+      "rsPercentile": 0.7639,
       "return60dPct": 0.3219,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-SARO/",
       "base": {
@@ -4945,7 +4875,7 @@
         "baseRange": 0.6176,
         "prePoleSlope": -0.1868
       },
-      "rankChange": 11
+      "rankChange": 2
     }
   ],
   "flagCandidates": [
@@ -4953,27 +4883,27 @@
       "ticker": "EPAM",
       "name": "EPAM Systems, Inc.",
       "exchange": "NYSE",
-      "price": 159.65,
+      "price": 159.62,
       "setupType": "continuation",
-      "score": 71,
+      "score": 81,
       "subscores": {
         "pole": 23.5,
-        "flag": 22,
+        "flag": 32,
         "context": 25
       },
       "breakdown": {
         "poleMagnitude": 9.5,
         "poleVelocity": 4,
         "poleVolume": 10,
-        "flagPullback": 14,
+        "flagPullback": 20,
         "flagContraction": 7,
-        "flagEntry": 1,
+        "flagEntry": 5,
         "ctxRs": 15,
         "ctxTrend": 10,
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.3181,
         "poleDays": 29,
@@ -4981,32 +4911,32 @@
         "poleStartPrice": 130.99,
         "recentHigh": 172.66,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0754,
+        "pullbackPct": 0.0755,
         "flagLow": 143.47,
         "flagHigh": null,
-        "volumeContraction": 0.69,
+        "volumeContraction": 0.68,
         "poleVolumeRatio": 3.35,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0202,
-        "direction": "ascending",
+        "distAbove20Ema": 0.0181,
+        "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 156.9,
-        "ema20": 156.48,
-        "ema50": 149.9,
+        "ema10": 157.39,
+        "ema20": 156.78,
+        "ema50": 150.28,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 156.48,
-        "stop": 149.9,
-        "target": 181.38,
-        "riskPct": 0.0421,
+        "entry": 156.78,
+        "stop": 150.28,
+        "target": 181.72,
+        "riskPct": 0.0415,
         "rewardPct": 0.1591,
         "rr": 3.8
       },
-      "rsPercentile": 0.9041,
-      "return60dPct": 0.452,
+      "rsPercentile": 0.9028,
+      "return60dPct": 0.4603,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-EPAM/",
       "base": {
         "baseDays": 90,
@@ -5014,6 +4944,72 @@
         "prePoleSlope": 0.2051
       },
       "rankChange": 0
+    },
+    {
+      "ticker": "BOX",
+      "name": "Box, Inc.",
+      "exchange": "NYSE",
+      "price": 46.59,
+      "setupType": "continuation",
+      "score": 72,
+      "subscores": {
+        "pole": 24.5,
+        "flag": 27,
+        "context": 20
+      },
+      "breakdown": {
+        "poleMagnitude": 7.5,
+        "poleVelocity": 7,
+        "poleVolume": 10,
+        "flagPullback": 20,
+        "flagContraction": 4,
+        "flagEntry": 3,
+        "ctxRs": 10,
+        "ctxTrend": 10,
+        "ctxMarket": 0
+      },
+      "stage": "late",
+      "daysInFlag": 18,
+      "pattern": {
+        "polePct": 0.2491,
+        "poleDays": 17,
+        "poleStartDate": "2026-11-10",
+        "poleStartPrice": 40.9,
+        "recentHigh": 51.09,
+        "recentHighDate": "2026-12-04",
+        "pullbackPct": 0.0881,
+        "flagLow": 44.25,
+        "flagHigh": null,
+        "volumeContraction": 0.78,
+        "poleVolumeRatio": 2.64,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0146,
+        "direction": "ascending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 46.01,
+        "ema20": 45.92,
+        "ema50": 44.12,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 45.92,
+        "stop": 44.12,
+        "target": 51.64,
+        "riskPct": 0.0393,
+        "rewardPct": 0.1246,
+        "rr": 3.2
+      },
+      "rsPercentile": 0.75,
+      "return60dPct": 0.321,
+      "chartUrl": "https://www.tradingview.com/symbols/NYSE-BOX/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.642,
+        "prePoleSlope": 0.293
+      },
+      "rankChange": 2
     },
     {
       "ticker": "REGN",
@@ -5071,7 +5067,7 @@
         "rewardPct": 0.1657,
         "rr": 4.8
       },
-      "rsPercentile": 0.8493,
+      "rsPercentile": 0.8611,
       "return60dPct": 0.3899,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-REGN/",
       "base": {
@@ -5079,7 +5075,73 @@
         "baseRange": 0.4445,
         "prePoleSlope": 0.1502
       },
-      "rankChange": 7
+      "rankChange": -1
+    },
+    {
+      "ticker": "AZTA",
+      "name": "Azenta, Inc.",
+      "exchange": "NASDAQ",
+      "price": 48.95,
+      "setupType": "continuation",
+      "score": 70,
+      "subscores": {
+        "pole": 22.9,
+        "flag": 32,
+        "context": 15
+      },
+      "breakdown": {
+        "poleMagnitude": 11.9,
+        "poleVelocity": 4,
+        "poleVolume": 7,
+        "flagPullback": 20,
+        "flagContraction": 7,
+        "flagEntry": 5,
+        "ctxRs": 5,
+        "ctxTrend": 10,
+        "ctxMarket": 0
+      },
+      "stage": "prime",
+      "daysInFlag": 7,
+      "pattern": {
+        "polePct": 0.3962,
+        "poleDays": 30,
+        "poleStartDate": "2026-11-06",
+        "poleStartPrice": 37.23,
+        "recentHigh": 51.98,
+        "recentHighDate": "2026-12-21",
+        "pullbackPct": 0.0583,
+        "flagLow": 48.39,
+        "flagHigh": null,
+        "volumeContraction": 0.53,
+        "poleVolumeRatio": 2.43,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0019,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 49.62,
+        "ema20": 48.86,
+        "ema50": 45.55,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 48.86,
+        "stop": 45.44,
+        "target": 58.54,
+        "riskPct": 0.07,
+        "rewardPct": 0.1981,
+        "rr": 2.8
+      },
+      "rsPercentile": 0.5139,
+      "return60dPct": 0.244,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-AZTA/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.9138,
+        "prePoleSlope": 0.2991
+      },
+      "rankChange": 10
     },
     {
       "ticker": "GKOS",
@@ -5137,7 +5199,7 @@
         "rewardPct": 0.1079,
         "rr": 1.5
       },
-      "rsPercentile": 0.9726,
+      "rsPercentile": 0.9722,
       "return60dPct": 0.6906,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-GKOS/",
       "base": {
@@ -5145,7 +5207,7 @@
         "baseRange": 0.7505,
         "prePoleSlope": 0.2351
       },
-      "rankChange": null
+      "rankChange": -2
     },
     {
       "ticker": "MBGL",
@@ -5205,7 +5267,7 @@
         "rewardPct": 0.333,
         "rr": 4.8
       },
-      "rsPercentile": 0.863,
+      "rsPercentile": 0.875,
       "return60dPct": 0.4115,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-MBGL/",
       "base": {
@@ -5214,72 +5276,6 @@
         "prePoleSlope": 0
       },
       "rankChange": 0
-    },
-    {
-      "ticker": "BOX",
-      "name": "Box, Inc.",
-      "exchange": "NYSE",
-      "price": 46.54,
-      "setupType": "continuation",
-      "score": 69,
-      "subscores": {
-        "pole": 24.5,
-        "flag": 29,
-        "context": 15
-      },
-      "breakdown": {
-        "poleMagnitude": 7.5,
-        "poleVelocity": 7,
-        "poleVolume": 10,
-        "flagPullback": 20,
-        "flagContraction": 4,
-        "flagEntry": 5,
-        "ctxRs": 5,
-        "ctxTrend": 10,
-        "ctxMarket": 0
-      },
-      "stage": "late",
-      "daysInFlag": 17,
-      "pattern": {
-        "polePct": 0.2491,
-        "poleDays": 17,
-        "poleStartDate": "2026-11-10",
-        "poleStartPrice": 40.9,
-        "recentHigh": 51.09,
-        "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0891,
-        "flagLow": 44.25,
-        "flagHigh": null,
-        "volumeContraction": 0.8,
-        "poleVolumeRatio": 2.64,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.015,
-        "direction": "flat",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 45.89,
-        "ema20": 45.85,
-        "ema50": 44.02,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 45.85,
-        "stop": 44.02,
-        "target": 51.56,
-        "riskPct": 0.04,
-        "rewardPct": 0.1246,
-        "rr": 3.1
-      },
-      "rsPercentile": 0.6986,
-      "return60dPct": 0.3169,
-      "chartUrl": "https://www.tradingview.com/symbols/NYSE-BOX/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.642,
-        "prePoleSlope": 0.293
-      },
-      "rankChange": 1
     },
     {
       "ticker": "RAL",
@@ -5339,13 +5335,149 @@
         "rewardPct": 0.242,
         "rr": 3.5
       },
-      "rsPercentile": 0.0548,
+      "rsPercentile": 0.0556,
       "return60dPct": 0.0616,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-RAL/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.2485,
         "prePoleSlope": 0.0369
+      },
+      "rankChange": 0
+    },
+    {
+      "ticker": "ARLO",
+      "name": "Arlo Technologies, Inc.",
+      "exchange": "NYSE",
+      "price": 14.46,
+      "setupType": "first-stage",
+      "score": 67,
+      "subscores": {
+        "pole": 18.5,
+        "flag": 30,
+        "base": 18,
+        "context": 0
+      },
+      "breakdown": {
+        "poleMagnitude": 7.5,
+        "poleVelocity": 7,
+        "poleVolume": 4,
+        "flagContraction": 15,
+        "flagEntry": 10,
+        "flagPullback": 5,
+        "baseLength": 15,
+        "baseTightness": 2,
+        "basePoleRatio": 1,
+        "ctxMarket": 0
+      },
+      "stage": "prime",
+      "daysInFlag": 7,
+      "pattern": {
+        "polePct": 0.249,
+        "poleDays": 15,
+        "poleStartDate": "2026-11-30",
+        "poleStartPrice": 12.49,
+        "recentHigh": 15.6,
+        "recentHighDate": "2026-12-21",
+        "pullbackPct": 0.0731,
+        "flagLow": 14.21,
+        "flagHigh": null,
+        "volumeContraction": 0.4,
+        "poleVolumeRatio": 2.47,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0131,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 14.55,
+        "ema20": 14.27,
+        "ema50": 13.73,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 14.27,
+        "stop": 13.27,
+        "target": 17.83,
+        "riskPct": 0.07,
+        "rewardPct": 0.249,
+        "rr": 3.6
+      },
+      "rsPercentile": 0.1667,
+      "return60dPct": 0.1297,
+      "chartUrl": "https://www.tradingview.com/symbols/NYSE-ARLO/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.4294,
+        "prePoleSlope": -0.0534
+      },
+      "rankChange": 5
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise, Inc.",
+      "exchange": "NASDAQ",
+      "price": 423.08,
+      "setupType": "first-stage",
+      "score": 67,
+      "subscores": {
+        "pole": 20.5,
+        "flag": 28,
+        "base": 18,
+        "context": 0
+      },
+      "breakdown": {
+        "poleMagnitude": 6.5,
+        "poleVelocity": 10,
+        "poleVolume": 4,
+        "flagContraction": 15,
+        "flagEntry": 8,
+        "flagPullback": 5,
+        "baseLength": 15,
+        "baseTightness": 2,
+        "basePoleRatio": 1,
+        "ctxMarket": 0
+      },
+      "stage": "prime",
+      "daysInFlag": 7,
+      "pattern": {
+        "polePct": 0.2183,
+        "poleDays": 3,
+        "poleStartDate": "2026-12-16",
+        "poleStartPrice": 376.48,
+        "recentHigh": 458.67,
+        "recentHighDate": "2026-12-21",
+        "pullbackPct": 0.0776,
+        "flagLow": 415.05,
+        "flagHigh": null,
+        "volumeContraction": 0.44,
+        "poleVolumeRatio": 2.26,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0327,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 424.34,
+        "ema20": 409.7,
+        "ema50": 400.18,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 409.7,
+        "stop": 381.02,
+        "target": 499.14,
+        "riskPct": 0.07,
+        "rewardPct": 0.2183,
+        "rr": 3.1
+      },
+      "rsPercentile": 0.0139,
+      "return60dPct": 0.0107,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-AXON/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 1.2493,
+        "prePoleSlope": -0.2642
       },
       "rankChange": null
     },
@@ -5405,7 +5537,7 @@
         "rewardPct": 0.2001,
         "rr": 3.7
       },
-      "rsPercentile": 0.6712,
+      "rsPercentile": 0.6806,
       "return60dPct": 0.2977,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-SN/",
       "base": {
@@ -5413,7 +5545,7 @@
         "baseRange": 0.5039,
         "prePoleSlope": 0.2734
       },
-      "rankChange": -3
+      "rankChange": -1
     },
     {
       "ticker": "OLLI",
@@ -5471,7 +5603,7 @@
         "rewardPct": 0.102,
         "rr": 4.6
       },
-      "rsPercentile": 0.137,
+      "rsPercentile": 0.1111,
       "return60dPct": 0.1167,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-OLLI/",
       "base": {
@@ -5479,7 +5611,7 @@
         "baseRange": 0.4233,
         "prePoleSlope": 0.2066
       },
-      "rankChange": null
+      "rankChange": -1
     },
     {
       "ticker": "GXO",
@@ -5539,7 +5671,7 @@
         "rewardPct": 0.2814,
         "rr": 7.9
       },
-      "rsPercentile": 0.5068,
+      "rsPercentile": 0.4861,
       "return60dPct": 0.2362,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-GXO/",
       "base": {
@@ -5547,7 +5679,7 @@
         "baseRange": 0.2561,
         "prePoleSlope": -0.0855
       },
-      "rankChange": 33
+      "rankChange": -2
     },
     {
       "ticker": "QNST",
@@ -5605,7 +5737,7 @@
         "rewardPct": 0.1807,
         "rr": 4
       },
-      "rsPercentile": 0.7534,
+      "rsPercentile": 0.7778,
       "return60dPct": 0.3256,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-QNST/",
       "base": {
@@ -5613,7 +5745,7 @@
         "baseRange": 0.7266,
         "prePoleSlope": 0.1099
       },
-      "rankChange": -3
+      "rankChange": -1
     },
     {
       "ticker": "WING",
@@ -5673,7 +5805,7 @@
         "rewardPct": 0.481,
         "rr": 11.6
       },
-      "rsPercentile": 0.8904,
+      "rsPercentile": 0.8889,
       "return60dPct": 0.4383,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-WING/",
       "base": {
@@ -5681,13 +5813,13 @@
         "baseRange": 0.8757,
         "prePoleSlope": -0.2069
       },
-      "rankChange": 12
+      "rankChange": -2
     },
     {
       "ticker": "BIIB",
       "name": "Biogen Inc.",
       "exchange": "NASDAQ",
-      "price": 304.38,
+      "price": 302.69,
       "setupType": "continuation",
       "score": 63,
       "subscores": {
@@ -5707,7 +5839,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2952,
         "poleDays": 19,
@@ -5715,39 +5847,39 @@
         "poleStartPrice": 240,
         "recentHigh": 310.84,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0208,
+        "pullbackPct": 0.0262,
         "flagLow": 288.32,
         "flagHigh": null,
-        "volumeContraction": 0.92,
+        "volumeContraction": 0.89,
         "poleVolumeRatio": 5.08,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0342,
+        "distAbove20Ema": 0.0257,
         "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 301.15,
-        "ema20": 294.3,
-        "ema50": 274.4,
+        "ema10": 301.43,
+        "ema20": 295.1,
+        "ema50": 275.51,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 294.3,
+        "entry": 295.1,
         "stop": 285.44,
-        "target": 337.74,
-        "riskPct": 0.0301,
+        "target": 338.65,
+        "riskPct": 0.0327,
         "rewardPct": 0.1476,
-        "rr": 4.9
+        "rr": 4.5
       },
-      "rsPercentile": 0.8082,
-      "return60dPct": 0.3613,
+      "rsPercentile": 0.8056,
+      "return60dPct": 0.358,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-BIIB/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.3911,
         "prePoleSlope": 0.1501
       },
-      "rankChange": 5
+      "rankChange": -1
     },
     {
       "ticker": "TYL",
@@ -5805,7 +5937,7 @@
         "rewardPct": 0.1275,
         "rr": 5.4
       },
-      "rsPercentile": 0.5753,
+      "rsPercentile": 0.5694,
       "return60dPct": 0.2563,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-TYL/",
       "base": {
@@ -5873,7 +6005,7 @@
         "rewardPct": 0.2505,
         "rr": 5.3
       },
-      "rsPercentile": 0.589,
+      "rsPercentile": 0.5833,
       "return60dPct": 0.2618,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-IBM/",
       "base": {
@@ -5881,7 +6013,7 @@
         "baseRange": 0.3046,
         "prePoleSlope": -0.0022
       },
-      "rankChange": 32
+      "rankChange": -2
     },
     {
       "ticker": "NXST",
@@ -5941,7 +6073,7 @@
         "rewardPct": 0.403,
         "rr": 9.8
       },
-      "rsPercentile": 0.7945,
+      "rsPercentile": 0.7917,
       "return60dPct": 0.3486,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-NXST/",
       "base": {
@@ -5949,7 +6081,7 @@
         "baseRange": 0.2989,
         "prePoleSlope": -0.0897
       },
-      "rankChange": 32
+      "rankChange": -2
     },
     {
       "ticker": "VCEL",
@@ -6009,7 +6141,7 @@
         "rewardPct": 0.2707,
         "rr": 3.9
       },
-      "rsPercentile": 0.9452,
+      "rsPercentile": 0.9444,
       "return60dPct": 0.5493,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-VCEL/",
       "base": {
@@ -6017,81 +6149,79 @@
         "baseRange": 0.4886,
         "prePoleSlope": -0.0265
       },
-      "rankChange": 12
+      "rankChange": -2
     },
     {
-      "ticker": "ARLO",
-      "name": "Arlo Technologies, Inc.",
+      "ticker": "ANF",
+      "name": "Abercrombie & Fitch Co.",
       "exchange": "NYSE",
-      "price": 14.72,
-      "setupType": "first-stage",
+      "price": 185.14,
+      "setupType": "continuation",
       "score": 62,
       "subscores": {
-        "pole": 18.5,
+        "pole": 21.8,
         "flag": 25,
-        "base": 18,
-        "context": 0
+        "context": 15
       },
       "breakdown": {
-        "poleMagnitude": 7.5,
-        "poleVelocity": 7,
-        "poleVolume": 4,
-        "flagContraction": 15,
-        "flagEntry": 5,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 2,
-        "basePoleRatio": 1,
+        "poleMagnitude": 7.8,
+        "poleVelocity": 4,
+        "poleVolume": 10,
+        "flagPullback": 14,
+        "flagContraction": 7,
+        "flagEntry": 4,
+        "ctxRs": 5,
+        "ctxTrend": 10,
         "ctxMarket": 0
       },
-      "stage": "forming",
-      "daysInFlag": 6,
+      "stage": "early",
+      "daysInFlag": 3,
       "pattern": {
-        "polePct": 0.249,
-        "poleDays": 15,
-        "poleStartDate": "2026-11-30",
-        "poleStartPrice": 12.49,
-        "recentHigh": 15.6,
-        "recentHighDate": "2026-12-21",
-        "pullbackPct": 0.0564,
-        "flagLow": 14.34,
+        "polePct": 0.2614,
+        "poleDays": 22,
+        "poleStartDate": "2026-11-24",
+        "poleStartPrice": 156.58,
+        "recentHigh": 197.51,
+        "recentHighDate": "2026-12-28",
+        "pullbackPct": 0.0626,
+        "flagLow": 182.21,
         "flagHigh": null,
-        "volumeContraction": 0.37,
-        "poleVolumeRatio": 2.47,
+        "volumeContraction": 0.52,
+        "poleVolumeRatio": 4.04,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0327,
-        "direction": "flat",
+        "distAbove20Ema": 0.0217,
+        "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 14.57,
-        "ema20": 14.25,
-        "ema50": 13.7,
+        "ema10": 184.97,
+        "ema20": 181.21,
+        "ema50": 169.64,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 14.25,
-        "stop": 13.26,
-        "target": 17.8,
+        "entry": 181.21,
+        "stop": 168.53,
+        "target": 204.89,
         "riskPct": 0.07,
-        "rewardPct": 0.249,
-        "rr": 3.6
+        "rewardPct": 0.1307,
+        "rr": 1.9
       },
-      "rsPercentile": 0.3151,
-      "return60dPct": 0.1692,
-      "chartUrl": "https://www.tradingview.com/symbols/NYSE-ARLO/",
+      "rsPercentile": 0.6944,
+      "return60dPct": 0.3094,
+      "chartUrl": "https://www.tradingview.com/symbols/NYSE-ANF/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.4294,
-        "prePoleSlope": -0.0534
+        "baseRange": 0.9096,
+        "prePoleSlope": 0.369
       },
-      "rankChange": 2
+      "rankChange": null
     },
     {
       "ticker": "FCN",
       "name": "FTI Consulting, Inc.",
       "exchange": "NYSE",
-      "price": 204.74,
+      "price": 203.92,
       "setupType": "first-stage",
       "score": 62,
       "subscores": {
@@ -6113,7 +6243,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.4423,
         "poleDays": 30,
@@ -6121,39 +6251,39 @@
         "poleStartPrice": 150.95,
         "recentHigh": 217.72,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0596,
-        "flagLow": 202.67,
+        "pullbackPct": 0.0634,
+        "flagLow": 201.24,
         "flagHigh": null,
-        "volumeContraction": 0.65,
+        "volumeContraction": 0.64,
         "poleVolumeRatio": 3.03,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0081,
+        "distAbove20Ema": -0.0109,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 206.63,
-        "ema20": 206.41,
-        "ema50": 195.85,
+        "ema10": 206.14,
+        "ema20": 206.17,
+        "ema50": 196.16,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 206.41,
-        "stop": 200.64,
-        "target": 297.71,
-        "riskPct": 0.0279,
+        "entry": 206.17,
+        "stop": 199.23,
+        "target": 297.37,
+        "riskPct": 0.0337,
         "rewardPct": 0.4423,
-        "rr": 15.8
+        "rr": 13.1
       },
-      "rsPercentile": 0.9178,
-      "return60dPct": 0.4834,
+      "rsPercentile": 0.9167,
+      "return60dPct": 0.4819,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-FCN/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.3553,
         "prePoleSlope": -0.0821
       },
-      "rankChange": 3
+      "rankChange": -1
     },
     {
       "ticker": "TFX",
@@ -6213,7 +6343,7 @@
         "rewardPct": 0.309,
         "rr": 8.6
       },
-      "rsPercentile": 0.6438,
+      "rsPercentile": 0.6389,
       "return60dPct": 0.273,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-TFX/",
       "base": {
@@ -6221,7 +6351,7 @@
         "baseRange": 0.2256,
         "prePoleSlope": -0.0063
       },
-      "rankChange": 4
+      "rankChange": -1
     },
     {
       "ticker": "SONO",
@@ -6279,7 +6409,7 @@
         "rewardPct": 0.1414,
         "rr": 5.1
       },
-      "rsPercentile": 0.1096,
+      "rsPercentile": 0.0833,
       "return60dPct": 0.1079,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-SONO/",
       "base": {
@@ -6287,13 +6417,13 @@
         "baseRange": 0.3735,
         "prePoleSlope": 0.1039
       },
-      "rankChange": 4
+      "rankChange": -2
     },
     {
       "ticker": "EW",
       "name": "Edwards Lifesciences Corporation",
       "exchange": "NYSE",
-      "price": 104.26,
+      "price": 103.63,
       "setupType": "first-stage",
       "score": 61,
       "subscores": {
@@ -6315,7 +6445,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2394,
         "poleDays": 23,
@@ -6323,39 +6453,39 @@
         "poleStartPrice": 87.9,
         "recentHigh": 108.94,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.043,
-        "flagLow": 103.91,
+        "pullbackPct": 0.0487,
+        "flagLow": 102.92,
         "flagHigh": null,
-        "volumeContraction": 0.69,
+        "volumeContraction": 0.67,
         "poleVolumeRatio": 3.58,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0095,
+        "distAbove20Ema": -0.014,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 105.45,
-        "ema20": 105.26,
-        "ema50": 101.96,
+        "ema10": 105.12,
+        "ema20": 105.1,
+        "ema50": 102.03,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 105.26,
-        "stop": 102.87,
-        "target": 130.45,
-        "riskPct": 0.0227,
+        "entry": 105.1,
+        "stop": 102.03,
+        "target": 130.26,
+        "riskPct": 0.0293,
         "rewardPct": 0.2394,
-        "rr": 10.6
+        "rr": 8.2
       },
-      "rsPercentile": 0.3836,
-      "return60dPct": 0.1952,
+      "rsPercentile": 0.3611,
+      "return60dPct": 0.1983,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-EW/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.1864,
         "prePoleSlope": 0.0164
       },
-      "rankChange": 29
+      "rankChange": -1
     },
     {
       "ticker": "MIR",
@@ -6415,7 +6545,7 @@
         "rewardPct": 0.2856,
         "rr": 4.1
       },
-      "rsPercentile": 0.411,
+      "rsPercentile": 0.3472,
       "return60dPct": 0.1967,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-MIR/",
       "base": {
@@ -6423,7 +6553,7 @@
         "baseRange": 0.401,
         "prePoleSlope": 0.0467
       },
-      "rankChange": 15
+      "rankChange": -1
     },
     {
       "ticker": "MRCY",
@@ -6483,7 +6613,7 @@
         "rewardPct": 0.207,
         "rr": 8.9
       },
-      "rsPercentile": 0.0411,
+      "rsPercentile": 0.0417,
       "return60dPct": 0.0435,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-MRCY/",
       "base": {
@@ -6491,7 +6621,7 @@
         "baseRange": 0.7924,
         "prePoleSlope": -0.1864
       },
-      "rankChange": -9
+      "rankChange": -1
     },
     {
       "ticker": "TKO",
@@ -6551,7 +6681,7 @@
         "rewardPct": 0.2387,
         "rr": 3.4
       },
-      "rsPercentile": 0.5479,
+      "rsPercentile": 0.5417,
       "return60dPct": 0.2474,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-TKO/",
       "base": {
@@ -6559,7 +6689,7 @@
         "baseRange": 0.1934,
         "prePoleSlope": -0.0283
       },
-      "rankChange": null
+      "rankChange": -1
     },
     {
       "ticker": "TRUP",
@@ -6619,7 +6749,7 @@
         "rewardPct": 0.2417,
         "rr": 3.5
       },
-      "rsPercentile": 0.9589,
+      "rsPercentile": 0.9583,
       "return60dPct": 0.566,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-TRUP/",
       "base": {
@@ -6627,73 +6757,7 @@
         "baseRange": 0.7628,
         "prePoleSlope": 0.0965
       },
-      "rankChange": 26
-    },
-    {
-      "ticker": "CHYM",
-      "name": "Chime Financial, Inc.",
-      "exchange": "NASDAQ",
-      "price": 32.97,
-      "setupType": "continuation",
-      "score": 60,
-      "subscores": {
-        "pole": 22.3,
-        "flag": 28,
-        "context": 10
-      },
-      "breakdown": {
-        "poleMagnitude": 8.3,
-        "poleVelocity": 4,
-        "poleVolume": 10,
-        "flagPullback": 20,
-        "flagContraction": 7,
-        "flagEntry": 1,
-        "ctxRs": 0,
-        "ctxTrend": 10,
-        "ctxMarket": 0
-      },
-      "stage": "prime",
-      "daysInFlag": 14,
-      "pattern": {
-        "polePct": 0.2756,
-        "poleDays": 24,
-        "poleStartDate": "2026-11-04",
-        "poleStartPrice": 28.96,
-        "recentHigh": 36.94,
-        "recentHighDate": "2026-12-09",
-        "pullbackPct": 0.1075,
-        "flagLow": 31.89,
-        "flagHigh": null,
-        "volumeContraction": 0.65,
-        "poleVolumeRatio": 7.33,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0174,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 33.45,
-        "ema20": 33.55,
-        "ema50": 32.59,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 33.55,
-        "stop": 32.59,
-        "target": 38.18,
-        "riskPct": 0.0286,
-        "rewardPct": 0.1378,
-        "rr": 4.8
-      },
-      "rsPercentile": 0.2877,
-      "return60dPct": 0.1654,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CHYM/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.8133,
-        "prePoleSlope": 0.285
-      },
-      "rankChange": null
+      "rankChange": -1
     },
     {
       "ticker": "NABL",
@@ -6751,7 +6815,7 @@
         "rewardPct": 0.1471,
         "rr": 3.9
       },
-      "rsPercentile": 0.4658,
+      "rsPercentile": 0.4306,
       "return60dPct": 0.2195,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-NABL/",
       "base": {
@@ -6759,75 +6823,7 @@
         "baseRange": 0.7819,
         "prePoleSlope": 0.108
       },
-      "rankChange": 0
-    },
-    {
-      "ticker": "CAR",
-      "name": "Avis Budget Group, Inc.",
-      "exchange": "NASDAQ",
-      "price": 140.5,
-      "setupType": "first-stage",
-      "score": 60,
-      "subscores": {
-        "pole": 21.5,
-        "flag": 20,
-        "base": 18,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 10.5,
-        "poleVelocity": 7,
-        "poleVolume": 4,
-        "flagContraction": 5,
-        "flagEntry": 10,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 2,
-        "basePoleRatio": 1,
-        "ctxMarket": 0
-      },
-      "stage": "late",
-      "daysInFlag": 20,
-      "pattern": {
-        "polePct": 0.3503,
-        "poleDays": 18,
-        "poleStartDate": "2026-11-04",
-        "poleStartPrice": 110.74,
-        "recentHigh": 149.53,
-        "recentHighDate": "2026-12-01",
-        "pullbackPct": 0.0604,
-        "flagLow": 128.52,
-        "flagHigh": null,
-        "volumeContraction": 0.99,
-        "poleVolumeRatio": 2.31,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0127,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 140.89,
-        "ema20": 138.74,
-        "ema50": 132.51,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 138.74,
-        "stop": 132.51,
-        "target": 187.34,
-        "riskPct": 0.0449,
-        "rewardPct": 0.3503,
-        "rr": 7.8
-      },
-      "rsPercentile": 0.6849,
-      "return60dPct": 0.3012,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CAR/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.7587,
-        "prePoleSlope": -0.2788
-      },
-      "rankChange": 1
+      "rankChange": -1
     },
     {
       "ticker": "VSTS",
@@ -6887,7 +6883,7 @@
         "rewardPct": 0.2839,
         "rr": 8.6
       },
-      "rsPercentile": 0.274,
+      "rsPercentile": 0.2639,
       "return60dPct": 0.1638,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-VSTS/",
       "base": {
@@ -6895,13 +6891,13 @@
         "baseRange": 0.3426,
         "prePoleSlope": 0.0538
       },
-      "rankChange": -2
+      "rankChange": 0
     },
     {
       "ticker": "G",
       "name": "Genpact Limited",
       "exchange": "NYSE",
-      "price": 43.27,
+      "price": 43.35,
       "setupType": "continuation",
       "score": 59,
       "subscores": {
@@ -6921,7 +6917,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.224,
         "poleDays": 26,
@@ -6929,45 +6925,45 @@
         "poleStartPrice": 38.35,
         "recentHigh": 46.94,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0782,
+        "pullbackPct": 0.0765,
         "flagLow": 40.72,
         "flagHigh": null,
-        "volumeContraction": 0.91,
+        "volumeContraction": 0.89,
         "poleVolumeRatio": 1.87,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0009,
+        "distAbove20Ema": 0.0025,
         "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 43.19,
-        "ema20": 43.23,
-        "ema50": 41.97,
+        "ema10": 43.22,
+        "ema20": 43.24,
+        "ema50": 42.02,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 43.23,
-        "stop": 41.97,
-        "target": 48.07,
-        "riskPct": 0.0292,
+        "entry": 43.24,
+        "stop": 42.02,
+        "target": 48.08,
+        "riskPct": 0.0282,
         "rewardPct": 0.112,
-        "rr": 3.8
+        "rr": 4
       },
-      "rsPercentile": 0.6575,
-      "return60dPct": 0.2909,
+      "rsPercentile": 0.6667,
+      "return60dPct": 0.296,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-G/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.5609,
         "prePoleSlope": 0.1227
       },
-      "rankChange": -3
+      "rankChange": -1
     },
     {
       "ticker": "AAON",
       "name": "AAON, Inc.",
       "exchange": "NASDAQ",
-      "price": 83.62,
+      "price": 82.03,
       "setupType": "first-stage",
       "score": 59,
       "subscores": {
@@ -6988,8 +6984,8 @@
         "basePoleRatio": 1,
         "ctxMarket": 0
       },
-      "stage": "prime",
-      "daysInFlag": 14,
+      "stage": "late",
+      "daysInFlag": 15,
       "pattern": {
         "polePct": 0.2456,
         "poleDays": 3,
@@ -6997,59 +6993,59 @@
         "poleStartPrice": 74.6,
         "recentHigh": 92.92,
         "recentHighDate": "2026-12-09",
-        "pullbackPct": 0.1001,
-        "flagLow": 81.36,
+        "pullbackPct": 0.1172,
+        "flagLow": 80.91,
         "flagHigh": null,
-        "volumeContraction": 0.42,
+        "volumeContraction": 0.41,
         "poleVolumeRatio": 1.87,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0104,
+        "distAbove20Ema": -0.0265,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 85.75,
-        "ema20": 84.5,
+        "ema10": 85.07,
+        "ema20": 84.26,
         "ema50": 81.88,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 84.5,
+        "entry": 84.26,
         "stop": 81.88,
-        "target": 105.25,
-        "riskPct": 0.031,
+        "target": 104.96,
+        "riskPct": 0.0282,
         "rewardPct": 0.2456,
-        "rr": 7.9
+        "rr": 8.7
       },
       "rsPercentile": 0,
-      "return60dPct": -0.0087,
+      "return60dPct": -0.0686,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-AAON/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.8361,
         "prePoleSlope": -0.1446
       },
-      "rankChange": -16
+      "rankChange": 0
     },
     {
-      "ticker": "AHCO",
-      "name": "AdaptHealth Corp.",
-      "exchange": "NCM",
-      "price": 7.64,
+      "ticker": "ACHC",
+      "name": "Acadia Healthcare Company, Inc.",
+      "exchange": "NASDAQ",
+      "price": 35.22,
       "setupType": "first-stage",
       "score": 59,
       "subscores": {
-        "pole": 15.7,
-        "flag": 25,
+        "pole": 18.7,
+        "flag": 22,
         "base": 18,
         "context": 0
       },
       "breakdown": {
-        "poleMagnitude": 7.7,
+        "poleMagnitude": 9.7,
         "poleVelocity": 4,
-        "poleVolume": 4,
-        "flagContraction": 10,
-        "flagEntry": 10,
+        "poleVolume": 5,
+        "flagContraction": 15,
+        "flagEntry": 2,
         "flagPullback": 5,
         "baseLength": 15,
         "baseTightness": 2,
@@ -7057,45 +7053,45 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
-        "polePct": 0.2563,
-        "poleDays": 21,
-        "poleStartDate": "2026-11-04",
-        "poleStartPrice": 6.36,
-        "recentHigh": 7.99,
+        "polePct": 0.3229,
+        "poleDays": 24,
+        "poleStartDate": "2026-10-30",
+        "poleStartPrice": 29.02,
+        "recentHigh": 38.39,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0438,
-        "flagLow": 7.05,
+        "pullbackPct": 0.0826,
+        "flagLow": 32.42,
         "flagHigh": null,
-        "volumeContraction": 0.58,
-        "poleVolumeRatio": 2.45,
+        "volumeContraction": 0.48,
+        "poleVolumeRatio": 3.66,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0071,
+        "distAbove20Ema": -0.0114,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 7.67,
-        "ema20": 7.59,
-        "ema50": 7.31,
+        "ema10": 35.86,
+        "ema20": 35.63,
+        "ema50": 34.54,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 7.59,
-        "stop": 7.31,
-        "target": 9.53,
-        "riskPct": 0.0363,
-        "rewardPct": 0.2563,
-        "rr": 7.1
+        "entry": 35.63,
+        "stop": 34.54,
+        "target": 47.13,
+        "riskPct": 0.0306,
+        "rewardPct": 0.3229,
+        "rr": 10.5
       },
-      "rsPercentile": 0.7671,
-      "return60dPct": 0.331,
-      "chartUrl": "https://www.tradingview.com/symbols/NCM-AHCO/",
+      "rsPercentile": 0.4167,
+      "return60dPct": 0.2128,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-ACHC/",
       "base": {
         "baseDays": 90,
-        "baseRange": 1.2457,
-        "prePoleSlope": -0.3426
+        "baseRange": 0.4911,
+        "prePoleSlope": 0.0038
       },
       "rankChange": null
     },
@@ -7157,7 +7153,7 @@
         "rewardPct": 0.2809,
         "rr": 9.3
       },
-      "rsPercentile": 0.6164,
+      "rsPercentile": 0.625,
       "return60dPct": 0.2665,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-LIVN/",
       "base": {
@@ -7165,79 +7161,13 @@
         "baseRange": 0.1572,
         "prePoleSlope": 0.0025
       },
-      "rankChange": -17
-    },
-    {
-      "ticker": "AZTA",
-      "name": "Azenta, Inc.",
-      "exchange": "NASDAQ",
-      "price": 49.85,
-      "setupType": "continuation",
-      "score": 58,
-      "subscores": {
-        "pole": 22.9,
-        "flag": 25,
-        "context": 10
-      },
-      "breakdown": {
-        "poleMagnitude": 11.9,
-        "poleVelocity": 4,
-        "poleVolume": 7,
-        "flagPullback": 14,
-        "flagContraction": 7,
-        "flagEntry": 4,
-        "ctxRs": 0,
-        "ctxTrend": 10,
-        "ctxMarket": 0
-      },
-      "stage": "forming",
-      "daysInFlag": 6,
-      "pattern": {
-        "polePct": 0.3962,
-        "poleDays": 30,
-        "poleStartDate": "2026-11-06",
-        "poleStartPrice": 37.23,
-        "recentHigh": 51.98,
-        "recentHighDate": "2026-12-21",
-        "pullbackPct": 0.041,
-        "flagLow": 49.05,
-        "flagHigh": null,
-        "volumeContraction": 0.54,
-        "poleVolumeRatio": 2.43,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0205,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 49.76,
-        "ema20": 48.85,
-        "ema50": 45.42,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 48.85,
-        "stop": 45.43,
-        "target": 58.52,
-        "riskPct": 0.07,
-        "rewardPct": 0.1981,
-        "rr": 2.8
-      },
-      "rsPercentile": 0.3014,
-      "return60dPct": 0.1666,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-AZTA/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.9138,
-        "prePoleSlope": 0.2991
-      },
-      "rankChange": -3
+      "rankChange": 0
     },
     {
       "ticker": "BMRN",
       "name": "BioMarin Pharmaceutical Inc.",
       "exchange": "NASDAQ",
-      "price": 63.71,
+      "price": 63.79,
       "setupType": "first-stage",
       "score": 58,
       "subscores": {
@@ -7259,7 +7189,7 @@
         "ctxMarket": 0
       },
       "stage": "prime",
-      "daysInFlag": 11,
+      "daysInFlag": 12,
       "pattern": {
         "polePct": 0.2166,
         "poleDays": 18,
@@ -7267,45 +7197,45 @@
         "poleStartPrice": 57.33,
         "recentHigh": 69.75,
         "recentHighDate": "2026-12-14",
-        "pullbackPct": 0.0866,
+        "pullbackPct": 0.0854,
         "flagLow": 62.72,
         "flagHigh": null,
-        "volumeContraction": 0.56,
+        "volumeContraction": 0.54,
         "poleVolumeRatio": 2.87,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0109,
+        "distAbove20Ema": -0.0087,
         "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 64.34,
-        "ema20": 64.41,
-        "ema50": 62.94,
+        "ema10": 64.24,
+        "ema20": 64.35,
+        "ema50": 62.97,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 64.41,
-        "stop": 62.94,
-        "target": 78.36,
-        "riskPct": 0.0229,
+        "entry": 64.35,
+        "stop": 62.97,
+        "target": 78.29,
+        "riskPct": 0.0215,
         "rewardPct": 0.2166,
-        "rr": 9.5
+        "rr": 10.1
       },
-      "rsPercentile": 0.0959,
-      "return60dPct": 0.1072,
+      "rsPercentile": 0.1944,
+      "return60dPct": 0.1346,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-BMRN/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.365,
         "prePoleSlope": -0.058
       },
-      "rankChange": -1
+      "rankChange": 0
     },
     {
       "ticker": "GEO",
       "name": "The GEO Group, Inc.",
       "exchange": "NYSE",
-      "price": 32.4,
+      "price": 32.32,
       "setupType": "first-stage",
       "score": 58,
       "subscores": {
@@ -7327,7 +7257,7 @@
         "ctxMarket": 0
       },
       "stage": "prime",
-      "daysInFlag": 8,
+      "daysInFlag": 9,
       "pattern": {
         "polePct": 0.2275,
         "poleDays": 15,
@@ -7335,39 +7265,39 @@
         "poleStartPrice": 28.66,
         "recentHigh": 35.18,
         "recentHighDate": "2026-12-17",
-        "pullbackPct": 0.079,
+        "pullbackPct": 0.0813,
         "flagLow": 32.14,
         "flagHigh": null,
-        "volumeContraction": 0.63,
+        "volumeContraction": 0.61,
         "poleVolumeRatio": 4.39,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0246,
+        "distAbove20Ema": -0.0245,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 33.42,
-        "ema20": 33.22,
+        "ema10": 33.22,
+        "ema20": 33.13,
         "ema50": 32.16,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 33.22,
+        "entry": 33.13,
         "stop": 32.16,
-        "target": 40.77,
-        "riskPct": 0.0318,
+        "target": 40.67,
+        "riskPct": 0.0291,
         "rewardPct": 0.2275,
-        "rr": 7.1
+        "rr": 7.8
       },
-      "rsPercentile": 0.0137,
-      "return60dPct": 0.0019,
+      "rsPercentile": 0.0694,
+      "return60dPct": 0.0795,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-GEO/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.3612,
         "prePoleSlope": 0.0006
       },
-      "rankChange": -15
+      "rankChange": 0
     },
     {
       "ticker": "TPC",
@@ -7427,7 +7357,7 @@
         "rewardPct": 0.2245,
         "rr": 3.2
       },
-      "rsPercentile": 0.1644,
+      "rsPercentile": 0.125,
       "return60dPct": 0.1197,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-TPC/",
       "base": {
@@ -7435,13 +7365,79 @@
         "baseRange": 0.3675,
         "prePoleSlope": 0.0134
       },
-      "rankChange": null
+      "rankChange": 0
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "exchange": "NASDAQ",
+      "price": 186.96,
+      "setupType": "continuation",
+      "score": 57,
+      "subscores": {
+        "pole": 16,
+        "flag": 21,
+        "context": 20
+      },
+      "breakdown": {
+        "poleMagnitude": 8,
+        "poleVelocity": 4,
+        "poleVolume": 4,
+        "flagPullback": 10,
+        "flagContraction": 7,
+        "flagEntry": 4,
+        "ctxRs": 10,
+        "ctxTrend": 10,
+        "ctxMarket": 0
+      },
+      "stage": "prime",
+      "daysInFlag": 8,
+      "pattern": {
+        "polePct": 0.2669,
+        "poleDays": 28,
+        "poleStartDate": "2026-11-09",
+        "poleStartPrice": 151.04,
+        "recentHigh": 191.35,
+        "recentHighDate": "2026-12-18",
+        "pullbackPct": 0.0229,
+        "flagLow": 179.22,
+        "flagHigh": null,
+        "volumeContraction": 0.51,
+        "poleVolumeRatio": 1.85,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": 0.0306,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 185.28,
+        "ema20": 181.41,
+        "ema50": 172.05,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 181.41,
+        "stop": 177.43,
+        "target": 205.62,
+        "riskPct": 0.022,
+        "rewardPct": 0.1334,
+        "rr": 6.1
+      },
+      "rsPercentile": 0.8333,
+      "return60dPct": 0.378,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CDW/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.5263,
+        "prePoleSlope": 0.1061
+      },
+      "rankChange": 3
     },
     {
       "ticker": "DOCU",
       "name": "DocuSign, Inc.",
       "exchange": "NASDAQ",
-      "price": 82.49,
+      "price": 82.63,
       "setupType": "continuation",
       "score": 57,
       "subscores": {
@@ -7461,7 +7457,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2588,
         "poleDays": 9,
@@ -7469,39 +7465,39 @@
         "poleStartPrice": 74.15,
         "recentHigh": 93.34,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.1162,
+        "pullbackPct": 0.1147,
         "flagLow": 77.74,
         "flagHigh": null,
-        "volumeContraction": 0.76,
+        "volumeContraction": 0.74,
         "poleVolumeRatio": 3.71,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0204,
+        "distAbove20Ema": 0.02,
         "direction": "ascending",
         "atr14": null
       },
       "ema": {
-        "ema10": 80.95,
-        "ema20": 80.84,
-        "ema50": 78.83,
+        "ema10": 81.26,
+        "ema20": 81.01,
+        "ema50": 78.97,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 80.84,
-        "stop": 78.83,
-        "target": 91.3,
-        "riskPct": 0.0249,
+        "entry": 81.01,
+        "stop": 78.97,
+        "target": 91.49,
+        "riskPct": 0.0251,
         "rewardPct": 0.1294,
         "rr": 5.2
       },
-      "rsPercentile": 0.3425,
-      "return60dPct": 0.1779,
+      "rsPercentile": 0.4028,
+      "return60dPct": 0.2112,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-DOCU/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.8445,
         "prePoleSlope": 0.3486
       },
-      "rankChange": -9
+      "rankChange": -1
     },
     {
       "ticker": "SPHR",
@@ -7561,7 +7557,7 @@
         "rewardPct": 0.2485,
         "rr": 7.8
       },
-      "rsPercentile": 0.726,
+      "rsPercentile": 0.7361,
       "return60dPct": 0.3204,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-SPHR/",
       "base": {
@@ -7569,7 +7565,7 @@
         "baseRange": 0.8483,
         "prePoleSlope": -0.188
       },
-      "rankChange": 18
+      "rankChange": 0
     },
     {
       "ticker": "UPS",
@@ -7629,7 +7625,7 @@
         "rewardPct": 0.2256,
         "rr": 9.7
       },
-      "rsPercentile": 0.4795,
+      "rsPercentile": 0.4583,
       "return60dPct": 0.2249,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-UPS/",
       "base": {
@@ -7637,13 +7633,13 @@
         "baseRange": 0.2934,
         "prePoleSlope": -0.0938
       },
-      "rankChange": 26
+      "rankChange": 0
     },
     {
       "ticker": "ACM",
       "name": "AECOM",
       "exchange": "NYSE",
-      "price": 79.7,
+      "price": 79,
       "setupType": "first-stage",
       "score": 56,
       "subscores": {
@@ -7665,7 +7661,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 15,
+      "daysInFlag": 16,
       "pattern": {
         "polePct": 0.4208,
         "poleDays": 28,
@@ -7673,45 +7669,45 @@
         "poleStartPrice": 61.19,
         "recentHigh": 86.94,
         "recentHighDate": "2026-12-08",
-        "pullbackPct": 0.0833,
-        "flagLow": 79.23,
+        "pullbackPct": 0.0913,
+        "flagLow": 78.42,
         "flagHigh": null,
-        "volumeContraction": 0.76,
+        "volumeContraction": 0.73,
         "poleVolumeRatio": 2.38,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0163,
+        "distAbove20Ema": -0.0226,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 81.16,
-        "ema20": 81.02,
-        "ema50": 76.92,
+        "ema10": 80.77,
+        "ema20": 80.83,
+        "ema50": 77,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 81.02,
-        "stop": 78.44,
-        "target": 115.12,
-        "riskPct": 0.0319,
+        "entry": 80.83,
+        "stop": 77.64,
+        "target": 114.85,
+        "riskPct": 0.0395,
         "rewardPct": 0.4208,
-        "rr": 13.2
+        "rr": 10.6
       },
-      "rsPercentile": 0.7808,
-      "return60dPct": 0.3337,
+      "rsPercentile": 0.7083,
+      "return60dPct": 0.3132,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-ACM/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.3628,
         "prePoleSlope": -0.1354
       },
-      "rankChange": 4
+      "rankChange": 0
     },
     {
       "ticker": "DD",
       "name": "DuPont de Nemours, Inc.",
       "exchange": "NYSE",
-      "price": 151.81,
+      "price": 150.28,
       "setupType": "first-stage",
       "score": 56,
       "subscores": {
@@ -7733,7 +7729,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.239,
         "poleDays": 30,
@@ -7741,39 +7737,39 @@
         "poleStartPrice": 131.23,
         "recentHigh": 162.6,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0664,
+        "pullbackPct": 0.0758,
         "flagLow": 147.35,
         "flagHigh": null,
-        "volumeContraction": 0.78,
+        "volumeContraction": 0.76,
         "poleVolumeRatio": 3.22,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0038,
-        "direction": "flat",
+        "distAbove20Ema": -0.0126,
+        "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 152.3,
-        "ema20": 152.39,
-        "ema50": 149.19,
+        "ema10": 151.93,
+        "ema20": 152.19,
+        "ema50": 149.23,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 152.39,
-        "stop": 149.19,
-        "target": 188.82,
-        "riskPct": 0.021,
+        "entry": 152.19,
+        "stop": 141.54,
+        "target": 188.57,
+        "riskPct": 0.07,
         "rewardPct": 0.239,
-        "rr": 11.4
+        "rr": 3.4
       },
-      "rsPercentile": 0.2192,
-      "return60dPct": 0.1616,
+      "rsPercentile": 0.1528,
+      "return60dPct": 0.1276,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-DD/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.2168,
         "prePoleSlope": -0.0463
       },
-      "rankChange": -21
+      "rankChange": 0
     },
     {
       "ticker": "PI",
@@ -7833,7 +7829,7 @@
         "rewardPct": 0.3272,
         "rr": 9.1
       },
-      "rsPercentile": 0.0274,
+      "rsPercentile": 0.0278,
       "return60dPct": 0.0401,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-PI/",
       "base": {
@@ -7841,7 +7837,7 @@
         "baseRange": 0.6113,
         "prePoleSlope": 0.0766
       },
-      "rankChange": -15
+      "rankChange": 0
     },
     {
       "ticker": "SIRI",
@@ -7901,7 +7897,7 @@
         "rewardPct": 0.2656,
         "rr": 8.3
       },
-      "rsPercentile": 0.5616,
+      "rsPercentile": 0.5556,
       "return60dPct": 0.2557,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-SIRI/",
       "base": {
@@ -7909,7 +7905,7 @@
         "baseRange": 0.2904,
         "prePoleSlope": -0.0637
       },
-      "rankChange": 17
+      "rankChange": 0
     },
     {
       "ticker": "SAIC",
@@ -7967,7 +7963,7 @@
         "rewardPct": 0.1621,
         "rr": 8
       },
-      "rsPercentile": 0.4384,
+      "rsPercentile": 0.3889,
       "return60dPct": 0.2058,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-SAIC/",
       "base": {
@@ -7975,143 +7971,7 @@
         "baseRange": 0.4507,
         "prePoleSlope": 0.165
       },
-      "rankChange": 0
-    },
-    {
-      "ticker": "CELH",
-      "name": "Celsius Holdings, Inc.",
-      "exchange": "NCM",
-      "price": 32.68,
-      "setupType": "first-stage",
-      "score": 55,
-      "subscores": {
-        "pole": 20.3,
-        "flag": 17,
-        "base": 18,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 8.3,
-        "poleVelocity": 7,
-        "poleVolume": 5,
-        "flagContraction": 10,
-        "flagEntry": 2,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 2,
-        "basePoleRatio": 1,
-        "ctxMarket": 0
-      },
-      "stage": "prime",
-      "daysInFlag": 11,
-      "pattern": {
-        "polePct": 0.2766,
-        "poleDays": 11,
-        "poleStartDate": "2026-11-27",
-        "poleStartPrice": 29.14,
-        "recentHigh": 37.2,
-        "recentHighDate": "2026-12-14",
-        "pullbackPct": 0.1215,
-        "flagLow": 32.56,
-        "flagHigh": null,
-        "volumeContraction": 0.61,
-        "poleVolumeRatio": 2.91,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0307,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 33.89,
-        "ema20": 33.71,
-        "ema50": 32.38,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 33.71,
-        "stop": 32.38,
-        "target": 43.04,
-        "riskPct": 0.0396,
-        "rewardPct": 0.2766,
-        "rr": 7
-      },
-      "rsPercentile": 0.3699,
-      "return60dPct": 0.1875,
-      "chartUrl": "https://www.tradingview.com/symbols/NCM-CELH/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.5344,
-        "prePoleSlope": -0.0312
-      },
-      "rankChange": 5
-    },
-    {
-      "ticker": "FTV",
-      "name": "Fortive Corporation",
-      "exchange": "NYSE",
-      "price": 64.19,
-      "setupType": "first-stage",
-      "score": 55,
-      "subscores": {
-        "pole": 15.1,
-        "flag": 12,
-        "base": 28,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 6.1,
-        "poleVelocity": 4,
-        "poleVolume": 5,
-        "flagContraction": 5,
-        "flagEntry": 2,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 11,
-        "basePoleRatio": 2,
-        "ctxMarket": 0
-      },
-      "stage": "late",
-      "daysInFlag": 17,
-      "pattern": {
-        "polePct": 0.2017,
-        "poleDays": 30,
-        "poleStartDate": "2026-10-22",
-        "poleStartPrice": 57.32,
-        "recentHigh": 68.88,
-        "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0681,
-        "flagLow": 61.52,
-        "flagHigh": null,
-        "volumeContraction": 0.78,
-        "poleVolumeRatio": 3.02,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0093,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 64.58,
-        "ema20": 64.79,
-        "ema50": 64.13,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 64.79,
-        "stop": 60.26,
-        "target": 77.86,
-        "riskPct": 0.07,
-        "rewardPct": 0.2017,
-        "rr": 2.9
-      },
-      "rsPercentile": 0.1507,
-      "return60dPct": 0.1187,
-      "chartUrl": "https://www.tradingview.com/symbols/NYSE-FTV/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.1926,
-        "prePoleSlope": -0.0521
-      },
-      "rankChange": -23
+      "rankChange": -1
     },
     {
       "ticker": "KD",
@@ -8171,7 +8031,7 @@
         "rewardPct": 0.251,
         "rr": 4.8
       },
-      "rsPercentile": 0.9315,
+      "rsPercentile": 0.9306,
       "return60dPct": 0.507,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-KD/",
       "base": {
@@ -8179,7 +8039,7 @@
         "baseRange": 0.42,
         "prePoleSlope": 0.0304
       },
-      "rankChange": 20
+      "rankChange": 2
     },
     {
       "ticker": "UNFI",
@@ -8239,7 +8099,7 @@
         "rewardPct": 0.2424,
         "rr": 7.5
       },
-      "rsPercentile": 0.3562,
+      "rsPercentile": 0.3056,
       "return60dPct": 0.1829,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-UNFI/",
       "base": {
@@ -8247,13 +8107,13 @@
         "baseRange": 0.2569,
         "prePoleSlope": 0.0099
       },
-      "rankChange": -24
+      "rankChange": 2
     },
     {
       "ticker": "CERT",
       "name": "Certara, Inc.",
       "exchange": "NASDAQ",
-      "price": 10.72,
+      "price": 10.64,
       "setupType": "continuation",
       "score": 54,
       "subscores": {
@@ -8273,7 +8133,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 19,
+      "daysInFlag": 20,
       "pattern": {
         "polePct": 0.2668,
         "poleDays": 30,
@@ -8281,103 +8141,169 @@
         "poleStartPrice": 9.37,
         "recentHigh": 11.87,
         "recentHighDate": "2026-12-02",
-        "pullbackPct": 0.0969,
+        "pullbackPct": 0.1036,
         "flagLow": 9.85,
         "flagHigh": null,
-        "volumeContraction": 0.81,
+        "volumeContraction": 0.79,
         "poleVolumeRatio": 2.22,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0062,
+        "distAbove20Ema": -0.0123,
         "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 10.76,
-        "ema20": 10.79,
-        "ema50": 10.58,
+        "ema10": 10.74,
+        "ema20": 10.77,
+        "ema50": 10.59,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 10.79,
-        "stop": 10.03,
-        "target": 12.23,
+        "entry": 10.77,
+        "stop": 10.02,
+        "target": 12.21,
         "riskPct": 0.07,
         "rewardPct": 0.1334,
         "rr": 1.9
       },
-      "rsPercentile": 0.0685,
-      "return60dPct": 0.0645,
+      "rsPercentile": 0.2083,
+      "return60dPct": 0.1478,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CERT/",
       "base": {
         "baseDays": 90,
         "baseRange": 1.0524,
         "prePoleSlope": 0.349
       },
-      "rankChange": -2
+      "rankChange": -1
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
+      "ticker": "CHYM",
+      "name": "Chime Financial, Inc.",
       "exchange": "NASDAQ",
-      "price": 189.61,
+      "price": 32.75,
       "setupType": "continuation",
-      "score": 52,
+      "score": 54,
       "subscores": {
-        "pole": 16,
-        "flag": 16,
-        "context": 20
+        "pole": 22.3,
+        "flag": 22,
+        "context": 10
       },
       "breakdown": {
-        "poleMagnitude": 8,
+        "poleMagnitude": 8.3,
         "poleVelocity": 4,
+        "poleVolume": 10,
+        "flagPullback": 14,
+        "flagContraction": 7,
+        "flagEntry": 1,
+        "ctxRs": 0,
+        "ctxTrend": 10,
+        "ctxMarket": 0
+      },
+      "stage": "late",
+      "daysInFlag": 15,
+      "pattern": {
+        "polePct": 0.2756,
+        "poleDays": 24,
+        "poleStartDate": "2026-11-04",
+        "poleStartPrice": 28.96,
+        "recentHigh": 36.94,
+        "recentHighDate": "2026-12-09",
+        "pullbackPct": 0.1134,
+        "flagLow": 31.89,
+        "flagHigh": null,
+        "volumeContraction": 0.63,
+        "poleVolumeRatio": 7.33,
+        "flagBackHalfRatio": null,
+        "distAbove20Ema": -0.0217,
+        "direction": "descending",
+        "atr14": null
+      },
+      "ema": {
+        "ema10": 33.32,
+        "ema20": 33.48,
+        "ema50": 32.6,
+        "ema50Rising": true
+      },
+      "levels": {
+        "entry": 33.48,
+        "stop": 32.6,
+        "target": 38.09,
+        "riskPct": 0.0262,
+        "rewardPct": 0.1378,
+        "rr": 5.3
+      },
+      "rsPercentile": 0.3194,
+      "return60dPct": 0.1844,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CHYM/",
+      "base": {
+        "baseDays": 90,
+        "baseRange": 0.8133,
+        "prePoleSlope": 0.285
+      },
+      "rankChange": -8
+    },
+    {
+      "ticker": "DUOL",
+      "name": "Duolingo, Inc.",
+      "exchange": "NASDAQ",
+      "price": 173.78,
+      "setupType": "continuation",
+      "score": 54,
+      "subscores": {
+        "pole": 19.5,
+        "flag": 24,
+        "context": 10
+      },
+      "breakdown": {
+        "poleMagnitude": 8.5,
+        "poleVelocity": 7,
         "poleVolume": 4,
-        "flagPullback": 6,
+        "flagPullback": 14,
         "flagContraction": 7,
         "flagEntry": 3,
-        "ctxRs": 10,
+        "ctxRs": 0,
         "ctxTrend": 10,
         "ctxMarket": 0
       },
       "stage": "prime",
-      "daysInFlag": 7,
+      "daysInFlag": 8,
       "pattern": {
-        "polePct": 0.2669,
-        "poleDays": 28,
-        "poleStartDate": "2026-11-09",
-        "poleStartPrice": 151.04,
-        "recentHigh": 191.35,
+        "polePct": 0.2823,
+        "poleDays": 16,
+        "poleStartDate": "2026-11-25",
+        "poleStartPrice": 141.93,
+        "recentHigh": 182,
         "recentHighDate": "2026-12-18",
-        "pullbackPct": 0.0091,
-        "flagLow": 179.22,
+        "pullbackPct": 0.0452,
+        "flagLow": 166.26,
         "flagHigh": null,
-        "volumeContraction": 0.52,
-        "poleVolumeRatio": 1.85,
+        "volumeContraction": 0.69,
+        "poleVolumeRatio": 1.59,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0486,
+        "distAbove20Ema": 0.0386,
         "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 184.91,
-        "ema20": 180.83,
-        "ema50": 171.44,
+        "ema10": 170.61,
+        "ema20": 167.31,
+        "ema50": 159.63,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 180.83,
-        "stop": 168.17,
-        "target": 204.96,
+        "entry": 167.31,
+        "stop": 155.6,
+        "target": 190.93,
         "riskPct": 0.07,
-        "rewardPct": 0.1334,
-        "rr": 1.9
+        "rewardPct": 0.1412,
+        "rr": 2
       },
-      "rsPercentile": 0.8767,
-      "return60dPct": 0.4158,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CDW/",
+      "rsPercentile": 0.2917,
+      "return60dPct": 0.1732,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-DUOL/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.5263,
-        "prePoleSlope": 0.1061
+        "baseRange": 0.5672,
+        "prePoleSlope": 0.1003
       },
       "rankChange": 0
     },
@@ -8385,7 +8311,7 @@
       "ticker": "CRVL",
       "name": "CorVel Corporation",
       "exchange": "NASDAQ",
-      "price": 86.1,
+      "price": 85.17,
       "setupType": "continuation",
       "score": 52,
       "subscores": {
@@ -8405,7 +8331,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2003,
         "poleDays": 22,
@@ -8413,39 +8339,39 @@
         "poleStartPrice": 79.19,
         "recentHigh": 95.05,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0942,
+        "pullbackPct": 0.1039,
         "flagLow": 83.32,
         "flagHigh": null,
-        "volumeContraction": 0.93,
+        "volumeContraction": 0.92,
         "poleVolumeRatio": 2.37,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0037,
-        "direction": "ascending",
+        "distAbove20Ema": -0.0131,
+        "direction": "flat",
         "atr14": null
       },
       "ema": {
-        "ema10": 85.61,
-        "ema20": 86.42,
-        "ema50": 84.92,
+        "ema10": 85.53,
+        "ema20": 86.3,
+        "ema50": 84.93,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 86.42,
-        "stop": 80.37,
-        "target": 95.08,
+        "entry": 86.3,
+        "stop": 80.26,
+        "target": 94.95,
         "riskPct": 0.07,
         "rewardPct": 0.1001,
         "rr": 1.4
       },
-      "rsPercentile": 0.1918,
-      "return60dPct": 0.1329,
+      "rsPercentile": 0.1389,
+      "return60dPct": 0.1232,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CRVL/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.4558,
         "prePoleSlope": 0.2495
       },
-      "rankChange": 0
+      "rankChange": -2
     },
     {
       "ticker": "ICE",
@@ -8505,7 +8431,7 @@
         "rewardPct": 0.2018,
         "rr": 7.5
       },
-      "rsPercentile": 0.3288,
+      "rsPercentile": 0.2778,
       "return60dPct": 0.1709,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-ICE/",
       "base": {
@@ -8513,7 +8439,7 @@
         "baseRange": 0.3522,
         "prePoleSlope": 0.0808
       },
-      "rankChange": 25
+      "rankChange": 2
     },
     {
       "ticker": "LOAR",
@@ -8573,7 +8499,7 @@
         "rewardPct": 0.2221,
         "rr": 6.2
       },
-      "rsPercentile": 0.5205,
+      "rsPercentile": 0.5,
       "return60dPct": 0.2369,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-LOAR/",
       "base": {
@@ -8581,7 +8507,7 @@
         "baseRange": 0.3646,
         "prePoleSlope": -0.0526
       },
-      "rankChange": null
+      "rankChange": 2
     },
     {
       "ticker": "VNT",
@@ -8641,7 +8567,7 @@
         "rewardPct": 0.4157,
         "rr": 9.3
       },
-      "rsPercentile": 0.7123,
+      "rsPercentile": 0.7222,
       "return60dPct": 0.32,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-VNT/",
       "base": {
@@ -8649,73 +8575,75 @@
         "baseRange": 0.3158,
         "prePoleSlope": 0.0606
       },
-      "rankChange": -7
+      "rankChange": 2
     },
     {
-      "ticker": "DUOL",
-      "name": "Duolingo, Inc.",
-      "exchange": "NASDAQ",
-      "price": 171.07,
-      "setupType": "continuation",
+      "ticker": "AHCO",
+      "name": "AdaptHealth Corp.",
+      "exchange": "NCM",
+      "price": 7.4,
+      "setupType": "first-stage",
       "score": 51,
       "subscores": {
-        "pole": 19.5,
-        "flag": 21,
-        "context": 10
+        "pole": 15.7,
+        "flag": 17,
+        "base": 18,
+        "context": 0
       },
       "breakdown": {
-        "poleMagnitude": 8.5,
-        "poleVelocity": 7,
+        "poleMagnitude": 7.7,
+        "poleVelocity": 4,
         "poleVolume": 4,
-        "flagPullback": 14,
-        "flagContraction": 4,
-        "flagEntry": 3,
-        "ctxRs": 0,
-        "ctxTrend": 10,
+        "flagContraction": 10,
+        "flagEntry": 2,
+        "flagPullback": 5,
+        "baseLength": 15,
+        "baseTightness": 2,
+        "basePoleRatio": 1,
         "ctxMarket": 0
       },
-      "stage": "prime",
-      "daysInFlag": 7,
+      "stage": "late",
+      "daysInFlag": 18,
       "pattern": {
-        "polePct": 0.2823,
-        "poleDays": 16,
-        "poleStartDate": "2026-11-25",
-        "poleStartPrice": 141.93,
-        "recentHigh": 182,
-        "recentHighDate": "2026-12-18",
-        "pullbackPct": 0.0601,
-        "flagLow": 166.26,
+        "polePct": 0.2563,
+        "poleDays": 21,
+        "poleStartDate": "2026-11-04",
+        "poleStartPrice": 6.36,
+        "recentHigh": 7.99,
+        "recentHighDate": "2026-12-04",
+        "pullbackPct": 0.0738,
+        "flagLow": 7.05,
         "flagHigh": null,
-        "volumeContraction": 0.71,
-        "poleVolumeRatio": 1.59,
+        "volumeContraction": 0.57,
+        "poleVolumeRatio": 2.45,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0266,
-        "direction": "flat",
+        "distAbove20Ema": -0.0223,
+        "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 169.91,
-        "ema20": 166.63,
-        "ema50": 159.05,
+        "ema10": 7.62,
+        "ema20": 7.57,
+        "ema50": 7.31,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 166.63,
-        "stop": 154.97,
-        "target": 190.16,
-        "riskPct": 0.07,
-        "rewardPct": 0.1412,
-        "rr": 2
+        "entry": 7.57,
+        "stop": 7.31,
+        "target": 9.51,
+        "riskPct": 0.0335,
+        "rewardPct": 0.2563,
+        "rr": 7.6
       },
-      "rsPercentile": 0.2603,
-      "return60dPct": 0.163,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-DUOL/",
+      "rsPercentile": 0.6528,
+      "return60dPct": 0.2825,
+      "chartUrl": "https://www.tradingview.com/symbols/NCM-AHCO/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.5672,
-        "prePoleSlope": 0.1003
+        "baseRange": 1.2457,
+        "prePoleSlope": -0.3426
       },
-      "rankChange": -3
+      "rankChange": -16
     },
     {
       "ticker": "PRVA",
@@ -8775,7 +8703,7 @@
         "rewardPct": 0.2366,
         "rr": 6.2
       },
-      "rsPercentile": 0.6027,
+      "rsPercentile": 0.5972,
       "return60dPct": 0.2618,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-PRVA/",
       "base": {
@@ -8783,7 +8711,7 @@
         "baseRange": 0.5237,
         "prePoleSlope": -0.1064
       },
-      "rankChange": 8
+      "rankChange": 1
     },
     {
       "ticker": "TGTX",
@@ -8843,7 +8771,7 @@
         "rewardPct": 0.3835,
         "rr": 14.1
       },
-      "rsPercentile": 0.5342,
+      "rsPercentile": 0.5278,
       "return60dPct": 0.2456,
       "chartUrl": "https://www.tradingview.com/symbols/NCM-TGTX/",
       "base": {
@@ -8851,7 +8779,7 @@
         "baseRange": 0.3072,
         "prePoleSlope": 0.0735
       },
-      "rankChange": 9
+      "rankChange": 1
     },
     {
       "ticker": "LFST",
@@ -8909,7 +8837,7 @@
         "rewardPct": 0.1124,
         "rr": 3.2
       },
-      "rsPercentile": 0.2329,
+      "rsPercentile": 0.2361,
       "return60dPct": 0.1617,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-LFST/",
       "base": {
@@ -8917,13 +8845,13 @@
         "baseRange": 0.5536,
         "prePoleSlope": 0.164
       },
-      "rankChange": -14
+      "rankChange": -1
     },
     {
       "ticker": "GEHC",
       "name": "GE HealthCare Technologies Inc.",
       "exchange": "NASDAQ",
-      "price": 79.27,
+      "price": 79.07,
       "setupType": "first-stage",
       "score": 50,
       "subscores": {
@@ -8945,7 +8873,7 @@
         "ctxMarket": 0
       },
       "stage": "late",
-      "daysInFlag": 17,
+      "daysInFlag": 18,
       "pattern": {
         "polePct": 0.2309,
         "poleDays": 30,
@@ -8953,39 +8881,39 @@
         "poleStartPrice": 69.31,
         "recentHigh": 85.32,
         "recentHighDate": "2026-12-04",
-        "pullbackPct": 0.0709,
+        "pullbackPct": 0.0732,
         "flagLow": 75.06,
         "flagHigh": null,
-        "volumeContraction": 0.8,
+        "volumeContraction": 0.79,
         "poleVolumeRatio": 2.96,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0026,
-        "direction": "flat",
+        "distAbove20Ema": -0.0046,
+        "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 79.23,
-        "ema20": 79.47,
-        "ema50": 78.23,
+        "ema10": 79.2,
+        "ema20": 79.44,
+        "ema50": 78.27,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 79.47,
-        "stop": 73.91,
-        "target": 97.83,
+        "entry": 79.44,
+        "stop": 73.88,
+        "target": 97.78,
         "riskPct": 0.07,
         "rewardPct": 0.2309,
         "rr": 3.3
       },
-      "rsPercentile": 0.4521,
-      "return60dPct": 0.2058,
+      "rsPercentile": 0.4444,
+      "return60dPct": 0.2208,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-GEHC/",
       "base": {
         "baseDays": 90,
         "baseRange": 0.2615,
         "prePoleSlope": 0.0474
       },
-      "rankChange": -18
+      "rankChange": 1
     },
     {
       "ticker": "ITRI",
@@ -9045,7 +8973,7 @@
         "rewardPct": 0.2503,
         "rr": 3.6
       },
-      "rsPercentile": 0.1233,
+      "rsPercentile": 0.0972,
       "return60dPct": 0.1127,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-ITRI/",
       "base": {
@@ -9053,7 +8981,7 @@
         "baseRange": 0.3615,
         "prePoleSlope": 0.0227
       },
-      "rankChange": -18
+      "rankChange": 1
     },
     {
       "ticker": "OMC",
@@ -9113,7 +9041,7 @@
         "rewardPct": 0.2358,
         "rr": 10.6
       },
-      "rsPercentile": 0.3973,
+      "rsPercentile": 0.3333,
       "return60dPct": 0.196,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-OMC/",
       "base": {
@@ -9121,7 +9049,7 @@
         "baseRange": 0.2524,
         "prePoleSlope": 0.009
       },
-      "rankChange": 15
+      "rankChange": 1
     },
     {
       "ticker": "UPBD",
@@ -9181,7 +9109,7 @@
         "rewardPct": 0.4772,
         "rr": 15
       },
-      "rsPercentile": 0.9863,
+      "rsPercentile": 0.9861,
       "return60dPct": 0.9564,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-UPBD/",
       "base": {
@@ -9189,7 +9117,7 @@
         "baseRange": 0.5481,
         "prePoleSlope": -0.0995
       },
-      "rankChange": 7
+      "rankChange": 1
     },
     {
       "ticker": "WD",
@@ -9249,7 +9177,7 @@
         "rewardPct": 0.3203,
         "rr": 4.6
       },
-      "rsPercentile": 0.8219,
+      "rsPercentile": 0.8194,
       "return60dPct": 0.3675,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-WD/",
       "base": {
@@ -9257,73 +9185,73 @@
         "baseRange": 0.6771,
         "prePoleSlope": -0.1989
       },
-      "rankChange": null
+      "rankChange": 1
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets, Inc.",
-      "exchange": "BTS",
-      "price": 382.36,
+      "ticker": "CMCSA",
+      "name": "Comcast Corporation",
+      "exchange": "NASDAQ",
+      "price": 27.28,
       "setupType": "first-stage",
       "score": 49,
       "subscores": {
-        "pole": 15.9,
-        "flag": 15,
-        "base": 18,
+        "pole": 12.8,
+        "flag": 14,
+        "base": 22,
         "context": 0
       },
       "breakdown": {
-        "poleMagnitude": 7.9,
+        "poleMagnitude": 6.8,
         "poleVelocity": 4,
-        "poleVolume": 4,
-        "flagContraction": 10,
-        "flagEntry": 2,
-        "flagPullback": 3,
+        "poleVolume": 2,
+        "flagContraction": 5,
+        "flagEntry": 8,
+        "flagPullback": 1,
         "baseLength": 15,
-        "baseTightness": 2,
+        "baseTightness": 6,
         "basePoleRatio": 1,
         "ctxMarket": 0
       },
-      "stage": "prime",
-      "daysInFlag": 14,
+      "stage": "late",
+      "daysInFlag": 15,
       "pattern": {
-        "polePct": 0.2636,
-        "poleDays": 28,
-        "poleStartDate": "2026-10-29",
-        "poleStartPrice": 309.72,
-        "recentHigh": 391.37,
+        "polePct": 0.2252,
+        "poleDays": 27,
+        "poleStartDate": "2026-10-30",
+        "poleStartPrice": 22.6,
+        "recentHigh": 27.69,
         "recentHighDate": "2026-12-09",
-        "pullbackPct": 0.023,
-        "flagLow": 360.11,
+        "pullbackPct": 0.0148,
+        "flagLow": 24.94,
         "flagHigh": null,
-        "volumeContraction": 0.67,
-        "poleVolumeRatio": 2.07,
+        "volumeContraction": 0.91,
+        "poleVolumeRatio": 1.84,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0292,
-        "direction": "ascending",
+        "distAbove20Ema": 0.0283,
+        "direction": "descending",
         "atr14": null
       },
       "ema": {
-        "ema10": 375.01,
-        "ema20": 371.51,
-        "ema50": 355.73,
+        "ema10": 27.01,
+        "ema20": 26.53,
+        "ema50": 25.5,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 371.51,
-        "stop": 356.51,
-        "target": 469.45,
-        "riskPct": 0.0404,
-        "rewardPct": 0.2636,
-        "rr": 6.5
+        "entry": 26.53,
+        "stop": 25.5,
+        "target": 32.5,
+        "riskPct": 0.0388,
+        "rewardPct": 0.2252,
+        "rr": 5.8
       },
-      "rsPercentile": 0.8356,
-      "return60dPct": 0.378,
-      "chartUrl": "https://www.tradingview.com/symbols/BTS-CBOE/",
+      "rsPercentile": 0.6111,
+      "return60dPct": 0.2653,
+      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CMCSA/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.5024,
-        "prePoleSlope": 0.0416
+        "baseRange": 0.3354,
+        "prePoleSlope": -0.0567
       },
       "rankChange": 6
     },
@@ -9385,7 +9313,7 @@
         "rewardPct": 0.2076,
         "rr": 3
       },
-      "rsPercentile": 0.2055,
+      "rsPercentile": 0.2222,
       "return60dPct": 0.1608,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-JLL/",
       "base": {
@@ -9393,7 +9321,7 @@
         "baseRange": 0.3747,
         "prePoleSlope": -0.0087
       },
-      "rankChange": -19
+      "rankChange": 1
     },
     {
       "ticker": "LNG",
@@ -9451,7 +9379,7 @@
         "rewardPct": 0.103,
         "rr": 4.5
       },
-      "rsPercentile": 0.1781,
+      "rsPercentile": 0.1806,
       "return60dPct": 0.1327,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-LNG/",
       "base": {
@@ -9459,75 +9387,7 @@
         "baseRange": 0.3716,
         "prePoleSlope": 0.1112
       },
-      "rankChange": -2
-    },
-    {
-      "ticker": "EYE",
-      "name": "National Vision Holdings, Inc.",
-      "exchange": "NASDAQ",
-      "price": 18.18,
-      "setupType": "first-stage",
-      "score": 48,
-      "subscores": {
-        "pole": 18.1,
-        "flag": 12,
-        "base": 18,
-        "context": 0
-      },
-      "breakdown": {
-        "poleMagnitude": 6.1,
-        "poleVelocity": 10,
-        "poleVolume": 2,
-        "flagContraction": 5,
-        "flagEntry": 2,
-        "flagPullback": 5,
-        "baseLength": 15,
-        "baseTightness": 2,
-        "basePoleRatio": 1,
-        "ctxMarket": 0
-      },
-      "stage": "prime",
-      "daysInFlag": 11,
-      "pattern": {
-        "polePct": 0.2038,
-        "poleDays": 8,
-        "poleStartDate": "2026-12-02",
-        "poleStartPrice": 16.43,
-        "recentHigh": 19.78,
-        "recentHighDate": "2026-12-14",
-        "pullbackPct": 0.0809,
-        "flagLow": 16.75,
-        "flagHigh": null,
-        "volumeContraction": 0.82,
-        "poleVolumeRatio": 1.79,
-        "flagBackHalfRatio": null,
-        "distAbove20Ema": -0.0093,
-        "direction": "descending",
-        "atr14": null
-      },
-      "ema": {
-        "ema10": 18.45,
-        "ema20": 18.35,
-        "ema50": 18.06,
-        "ema50Rising": true
-      },
-      "levels": {
-        "entry": 18.35,
-        "stop": 17.07,
-        "target": 22.09,
-        "riskPct": 0.07,
-        "rewardPct": 0.2038,
-        "rr": 2.9
-      },
-      "rsPercentile": 0.0822,
-      "return60dPct": 0.1005,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-EYE/",
-      "base": {
-        "baseDays": 90,
-        "baseRange": 0.6019,
-        "prePoleSlope": -0.0847
-      },
-      "rankChange": -15
+      "rankChange": -1
     },
     {
       "ticker": "RELY",
@@ -9587,7 +9447,7 @@
         "rewardPct": 0.2601,
         "rr": 3.7
       },
-      "rsPercentile": 0.2466,
+      "rsPercentile": 0.25,
       "return60dPct": 0.1629,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-RELY/",
       "base": {
@@ -9595,7 +9455,7 @@
         "baseRange": 0.4341,
         "prePoleSlope": -0.0614
       },
-      "rankChange": null
+      "rankChange": 2
     },
     {
       "ticker": "RYAN",
@@ -9655,7 +9515,7 @@
         "rewardPct": 0.2317,
         "rr": 3.3
       },
-      "rsPercentile": 0.4932,
+      "rsPercentile": 0.4722,
       "return60dPct": 0.2256,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-RYAN/",
       "base": {
@@ -9663,75 +9523,75 @@
         "baseRange": 0.4209,
         "prePoleSlope": 0.017
       },
-      "rankChange": -5
+      "rankChange": 2
     },
     {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation",
-      "exchange": "NASDAQ",
-      "price": 27.37,
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets, Inc.",
+      "exchange": "BTS",
+      "price": 384.87,
       "setupType": "first-stage",
-      "score": 46,
+      "score": 47,
       "subscores": {
-        "pole": 12.8,
-        "flag": 11,
-        "base": 22,
+        "pole": 15.9,
+        "flag": 13,
+        "base": 18,
         "context": 0
       },
       "breakdown": {
-        "poleMagnitude": 6.8,
+        "poleMagnitude": 7.9,
         "poleVelocity": 4,
-        "poleVolume": 2,
-        "flagContraction": 5,
-        "flagEntry": 5,
+        "poleVolume": 4,
+        "flagContraction": 10,
+        "flagEntry": 2,
         "flagPullback": 1,
         "baseLength": 15,
-        "baseTightness": 6,
+        "baseTightness": 2,
         "basePoleRatio": 1,
         "ctxMarket": 0
       },
-      "stage": "prime",
-      "daysInFlag": 14,
+      "stage": "late",
+      "daysInFlag": 15,
       "pattern": {
-        "polePct": 0.2252,
-        "poleDays": 27,
-        "poleStartDate": "2026-10-30",
-        "poleStartPrice": 22.6,
-        "recentHigh": 27.69,
+        "polePct": 0.2636,
+        "poleDays": 28,
+        "poleStartDate": "2026-10-29",
+        "poleStartPrice": 309.72,
+        "recentHigh": 391.37,
         "recentHighDate": "2026-12-09",
-        "pullbackPct": 0.0116,
-        "flagLow": 24.94,
+        "pullbackPct": 0.0166,
+        "flagLow": 360.11,
         "flagHigh": null,
-        "volumeContraction": 0.94,
-        "poleVolumeRatio": 1.84,
+        "volumeContraction": 0.66,
+        "poleVolumeRatio": 2.07,
         "flagBackHalfRatio": null,
-        "distAbove20Ema": 0.0348,
-        "direction": "flat",
+        "distAbove20Ema": 0.0324,
+        "direction": "ascending",
         "atr14": null
       },
       "ema": {
-        "ema10": 26.95,
-        "ema20": 26.45,
-        "ema50": 25.43,
+        "ema10": 376.8,
+        "ema20": 372.78,
+        "ema50": 356.87,
         "ema50Rising": true
       },
       "levels": {
-        "entry": 26.45,
-        "stop": 25.43,
-        "target": 32.41,
-        "riskPct": 0.0386,
-        "rewardPct": 0.2252,
-        "rr": 5.8
+        "entry": 372.78,
+        "stop": 356.87,
+        "target": 471.06,
+        "riskPct": 0.0427,
+        "rewardPct": 0.2636,
+        "rr": 6.2
       },
-      "rsPercentile": 0.6301,
-      "return60dPct": 0.2689,
-      "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-CMCSA/",
+      "rsPercentile": 0.8472,
+      "return60dPct": 0.3834,
+      "chartUrl": "https://www.tradingview.com/symbols/BTS-CBOE/",
       "base": {
         "baseDays": 90,
-        "baseRange": 0.3354,
-        "prePoleSlope": -0.0567
+        "baseRange": 0.5024,
+        "prePoleSlope": 0.0416
       },
-      "rankChange": 12
+      "rankChange": -3
     },
     {
       "ticker": "ROIV",
@@ -9791,7 +9651,7 @@
         "rewardPct": 0.3397,
         "rr": 9.6
       },
-      "rsPercentile": 0.4247,
+      "rsPercentile": 0.375,
       "return60dPct": 0.2032,
       "chartUrl": "https://www.tradingview.com/symbols/NASDAQ-ROIV/",
       "base": {
@@ -9799,7 +9659,7 @@
         "baseRange": 0.3089,
         "prePoleSlope": 0.0817
       },
-      "rankChange": 7
+      "rankChange": 2
     },
     {
       "ticker": "SARO",
@@ -9859,7 +9719,7 @@
         "rewardPct": 0.3399,
         "rr": 8.6
       },
-      "rsPercentile": 0.7397,
+      "rsPercentile": 0.7639,
       "return60dPct": 0.3219,
       "chartUrl": "https://www.tradingview.com/symbols/NYSE-SARO/",
       "base": {
@@ -9867,7 +9727,7 @@
         "baseRange": 0.6176,
         "prePoleSlope": -0.1868
       },
-      "rankChange": 11
+      "rankChange": 2
     }
   ],
   "fiftyTwoWeekCandidates": []
